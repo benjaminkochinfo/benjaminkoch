@@ -1,0 +1,14 @@
+id: us-gdp-q3-29nov
+kind: hbar
+kicker: "Money · Podium vs Print"
+title: "US Q3 growth: 3.4% first, 4.3% on revision"
+subtitle: "US real GDP growth, annualised quarterly rate, %: second quarter 2026, and the advance and second estimates for the third quarter 2026 (Commerce Department, as reported)"
+unit: "%"
+label_decimals: 1
+rows:
+  - {label: "Q2 2026", value: 2.2}
+  - {label: "Q3 2026, advance estimate", value: 3.4}
+  - {label: "Q3 2026, second estimate (25 Nov)", value: 4.3}
+licence: reported
+source_line: "US Commerce Department (Bureau of Economic Analysis) GDP estimates as reported by CNBC (26 Nov 2026) and Reuters (27 Nov 2026) · retrieved 29 Nov 2026"
+alt: "Bar chart of US real GDP growth at an annualised rate. The second quarter of 2026 grew 2.2 percent. The advance estimate for the third quarter was 3.4 percent; the second estimate, published on 25 November 2026, revised it up to 4.3 percent. The third quarter is the latest quarter."

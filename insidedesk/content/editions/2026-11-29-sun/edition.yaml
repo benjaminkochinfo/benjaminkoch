@@ -1,0 +1,56 @@
+date: "2026-11-29"
+slot: sun
+published: "2026-11-29T10:00:00+01:00"
+title: "Plus 5% on the screens, $365.3 billion through the ports"
+standfirst: "A week after the correction, America’s indexes had their best week in years, and the quieter record was a customs total: imported machines for the AI build-out. Also this Sunday: a revision a president called an error, a Hamburg court that knew its limits, Taiwan’s count and Spain’s vote, a blockade read as a ledger, black ice for the first Advent, and the rules behind your prescriptions."
+closing:
+  title: "Before you close the tab"
+  published: "2026-11-29T10:00:00+01:00"
+  habit: {text: "Today is the first Sunday of Advent. Take four envelopes, write one Sunday's date on each, and put one small piece of paperwork you have been avoiding into each: a renewal letter, a form, a receipt to file. Open one envelope each Sunday until Christmas, and do only what is inside. Four small tasks, done on time, are worth more than one heroic afternoon in January.", note: "A habit, not advice."}
+  went_right: {text: "Bulgaria has built a grid-scale battery fleet from almost nothing in 2024 to 16 GWh by August 2026, and in the first half of this year batteries routinely supplied 28% of its electricity demand at the 8pm evening peak, up from 4% a year earlier, Euronews reports from an Ember analysis [1]. Fossil power's share of that peak fell from 35% to 31%, and Bulgaria saw less extreme price spikes than its neighbours during the summer 2026 heatwave, with strong battery discharge one of the main drivers [1]. Procurement rules, grid connections and a lot of steel boxes: a quiet piece of engineering that made a hot summer cheaper."}
+  sentence: "The screens had their best week in years, the ports counted a record in imported machines, Taiwan finished counting and Spain started voting."
+  euros: {text: "Sunday's German wholesale electricity price averages €190.01 a megawatt hour, about 19.0 cents a kilowatt hour before grid fees, taxes and margins [2]. Desk arithmetic: a household on a dynamic tariff that uses 8 kWh today pays about €1.52 for the energy part at the average. Running a 1 kWh dishwasher cycle at the day's low, €127.50 at 06:30, rather than the peak, €247.16 at 17:45, saves about 12 cents [2]. On a fixed tariff, nothing on this week's bill changes.", note: "Desk arithmetic on the cited figures."}
+  small_words: {term: "Negative outlook", text: "A note a rating agency adds next to a rating to say which way it is more likely to move next. On Friday S&P kept France at A+ but changed the outlook from stable to negative [3]. It is not a downgrade; it is a dated warning that the agency will look again, and that the next step is more likely down than up."}
+  sources:
+    - {n: 1, title: "Italy is turning into a solar powerhouse. But what happens when the sun goes down?", publisher: "Euronews (Liam Gilliver)", url: "https://www.euronews.com/2026/11/28/italy-is-turning-into-a-solar-powerhouse-but-what-happens-when-the-sun-goes-down", date: "28 Nov 2026, 07:02 CET"}
+    - {n: 2, title: "Day-ahead auction prices DE-LU, delivery days 28 and 29 Nov 2026", publisher: "Fraunhofer ISE Energy-Charts (data: Bundesnetzagentur | SMARD.de)", url: "https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-28&end=2026-11-30", date: "retrieved 29 Nov 2026, 09:19 CET"}
+    - {n: 3, title: "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'", publisher: "Euronews (Romain Gutkind)", url: "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning", date: "28 Nov 2026, 14:22 CET"}
+articles:
+  - the-sunday-long-read-plus-5-on-the-screens-365-3
+  - podium-vs-print-a-record-setting-error-and-4-3
+  - 18-votes-to-3-a-hamburg-court-keeps-the-oil
+  - the-sunday-sequence-22-mayors-39-million-voters
+  - 158-redirected-six-disabled-the-blockade-as-a
+  - 190-01-for-the-first-advent-sunday-the-cold-weeks
+  - minus-8-at-dawn-freezing-rain-by-noon-germanys
+  - eight-years-plus-one-europe-votes-on-the-rules
+  - dozens-of-documents-one-icloud-openai-and-apple
+  - the-annex-61-of-the-young-fear-a-mental-illness
+  - ordinary-ledger-9-7-billion-by-teatime-47-5
+epaper:
+  available: "2026-11-29T10:00:00+01:00"
+  spread_chars: 1400
+  extras:
+  - meta-3-amazon-4-anthropic-11-who-carried-friday
+  - scorecard-three-things-we-said-to-watch-last
+  - a-kept-outlook-negative-france-gets-its-third
+  - multiple-hikes-the-rate-story-the-bounce-ignored
+  - nearly-one-point-of-growth-what-el-ni-o-costs-peru
+  - iraq-asks-for-more-venezuela-was-told-to-go-opec
+  - from-5-to-10-how-taiwans-local-map-shifted
+  - 75-the-turnout-figure-s-nchez-is-counting-on
+  - 4-kilowatts-1-kilometre-a-lasers-first-jet-drone
+  - a-depot-next-to-a-school-seven-dead-in-kunar
+  - 2-8-in-italy-28-in-bulgaria-batteries-at-8pm
+  - a-worker-killed-at-jazan-the-refinery-behind-the
+  - 143-mm-in-a-day-in-piura-the-pacific-coast-floods
+  - 15-minutes-the-avalanche-seasons-first-number
+  - 10-plants-22-of-switzerland-listening-to-the
+  - 1-708-people-all-ages-a-new-rabies-vaccine-in-the
+  - a-new-chief-compliance-officer-the-line-in
+  - plus-80-in-a-year-the-machines-arrive-by-ship
+  - 15-trials-2-003-students-loneliness-can-be-taught
+  - like-young-couples-why-first-jobs-break-up
+  - 7-3-in-germany-23-9-in-spain-the-apprenticeship
+  - 83-billion-worldwide-the-second-meter-on-black
+  updates: []

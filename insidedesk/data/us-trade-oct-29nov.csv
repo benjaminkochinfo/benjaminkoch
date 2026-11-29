@@ -1,0 +1,10 @@
+# Inside Desk chart data: us-trade-oct-29nov
+"# Source: US Census Bureau advance international trade in goods, October 2026, published 27 Nov 2026, as reported by Reuters (Lucia Mutikani) · September values: desk arithmetic (October level minus reported change: imports +$21.1bn, exports +$6.7bn, deficit +$14.4bn) · retrieved 29 Nov 2026"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+"Imports, September",344.2,yes,desk arithmetic
+"Imports, October",365.3,no,
+"Exports, September",209.1,yes,desk arithmetic
+"Exports, October",215.8,no,
+"Deficit, September",135.1,yes,desk arithmetic
+"Deficit, October",149.5,no,

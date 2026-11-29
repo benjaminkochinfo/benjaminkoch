@@ -1,0 +1,7 @@
+# Inside Desk chart data: us-gdp-q3-29nov
+# Source: US Commerce Department (Bureau of Economic Analysis) GDP estimates as reported by CNBC (26 Nov 2026) and Reuters (27 Nov 2026) · retrieved 29 Nov 2026
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+Q2 2026,2.2,no,
+"Q3 2026, advance estimate",3.4,no,
+"Q3 2026, second estimate (25 Nov)",4.3,no,

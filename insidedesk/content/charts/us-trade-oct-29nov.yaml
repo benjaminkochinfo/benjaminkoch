@@ -1,0 +1,17 @@
+id: us-trade-oct-29nov
+kind: hbar
+kicker: "Markets · The Sunday long read"
+title: "US goods imports $365.3bn, a record; gap $149.5bn"
+subtitle: "US goods trade, billions of dollars, September and October 2026 (Census Bureau advance figures as reported). Hatched September bars are desk arithmetic from the reported monthly changes"
+unit: "bn"
+label_decimals: 1
+rows:
+  - {label: "Imports, September", value: 344.2, derived: true, note: "desk arithmetic"}
+  - {label: "Imports, October", value: 365.3}
+  - {label: "Exports, September", value: 209.1, derived: true, note: "desk arithmetic"}
+  - {label: "Exports, October", value: 215.8}
+  - {label: "Deficit, September", value: 135.1, derived: true, note: "desk arithmetic"}
+  - {label: "Deficit, October", value: 149.5}
+licence: reported
+source_line: "US Census Bureau advance international trade in goods, October 2026, published 27 Nov 2026, as reported by Reuters (Lucia Mutikani) · September values: desk arithmetic (October level minus reported change: imports +$21.1bn, exports +$6.7bn, deficit +$14.4bn) · retrieved 29 Nov 2026"
+alt: "Bar chart of US goods trade in September and October 2026, in billions of dollars. Imports rose from about 344.2 in September (desk arithmetic) to 365.3 in October, the highest since the series began in 1992. Exports rose from about 209.1 to 215.8. The goods deficit widened from about 135.1 to 149.5, against 133 expected by economists polled by Reuters. October 2026 is the latest month."
