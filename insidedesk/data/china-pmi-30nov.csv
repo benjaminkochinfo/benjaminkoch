@@ -1,7 +1,7 @@
 # Inside Desk chart data: china-pmi-30nov
 "# Source: National Bureau of Statistics of China and China Federation of Logistics and Purchasing, 2026年11月中国采购经理指数运行情况, released 30 Nov 2026, 02:30 CET, table 1, retrieved 30 Nov 2026 · reported figures"
 # Licence: Figures as reported by the named organisations; facts cited with attribution.
-# Retrieved: 2026-11-30T06:30+01:00
+# Retrieved: 2026-11-30T08:34+01:00
 date,pmi,output,orders
 2025-11-01,49.2,50.0,49.2
 2025-12-01,50.1,51.7,50.8
