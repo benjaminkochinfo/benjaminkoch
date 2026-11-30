@@ -1,0 +1,56 @@
+date: "2026-11-30"
+slot: am
+published: "2026-11-30T08:30:00+01:00"   # set to the actual Berlin time when it goes live
+title: 'A third of the cargo for safe passage: OPEC+ waits, the committees don''t'
+standfirst: 'The oil producers keep their targets and put 2027 quotas off to June while freight and insurance take more than a third of a cargo''s value. Also: Asia''s chip rebound, China''s factories making more than they sell, a ''clever compromise'' on pensions, Nvidia''s week before Congress, Belgium''s antibiotic order, Kyiv''s contact-line offer, El Niño''s floods in Peru, and two Podium vs Print pieces.'
+closing:
+  title: Before you close the tab
+  published: '2026-11-30T08:30:00+01:00'
+  habit: {text: 'Pick one evening this week to switch off the news an hour earlier than usual, and use the hour for something with a beginning and an end: a meal cooked, a letter written, a walk around the block. The world will still be there in the morning, and so will you.', note: 'A habit, not advice.'}
+  went_right: {text: 'Belgium ran short of a last-resort antibiotic for resistant infections, and the dull machinery held. Hospitals counted stock every week and signed a declaration for every patient, use fell by an average of 44%, and an order placed in July brought 22,000 vials from India [1]. The medicines agency expects that order and the stocks already held to cover the country''s needs until mid-November 2027 [1].'}
+  sentence: The oil producers could not agree how much they are able to pump, so they set a date in June; meanwhile a third of every cargo's value goes on getting it safely to port.
+  euros: {text: 'Germany''s day-ahead power price for Monday runs from €179.80 per megawatt hour at 03:15 to €319.93 at 14:45 [2]. Desk arithmetic: that is 18.0 and 32.0 cents per kilowatt hour on the wholesale market. A 2 kWh load, a dishwasher cycle for example, costs about 64 cents of wholesale power in the 14:45 quarter-hour and about 36 cents in the small hours: a difference of about 28 cents. Only households on a dynamic tariff see this directly, and grid fees, levies, taxes and VAT come on top.', note: Desk arithmetic on the cited figures.}
+  small_words: {term: Maximum sustainable capacity, text: 'How much oil a country could produce and keep producing, not just for a day [3]. OPEC+ had independent consultants assess it for each member, as the reference for next year''s production baselines [3]. Iraq and Kazakhstan say their figures are too low, which is why the decision has moved to June [4].'}
+  sources:
+  - {n: 1, title: 'Belgium gets 22,000 vials of a scarce antibiotic from India', publisher: The Health Insights (CC BY 4.0), url: 'https://thehealthinsights.eu/news/belgium-aztreonam-imports-shortage', date: '29 Nov 2026, 04:12 CET'}
+  - {n: 2, title: 'Day-ahead auction prices, bidding zone DE-LU, delivery 30 Nov 2026 (data: Bundesnetzagentur | SMARD.de)', publisher: Fraunhofer ISE Energy-Charts, url: 'https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-30T00:00%2B01:00&end=2026-11-30T23:59%2B01:00', date: 'retrieved 30 Nov 2026, 05:26 CET'}
+  - {n: 3, title: '42nd OPEC and non-OPEC Ministerial Meeting, press statement', publisher: OPEC Secretariat, url: 'https://www.opec.org/pr-detail/628-29-november-2026.html', date: 29 Nov 2026}
+  - {n: 4, title: OPEC+ fails to make progress on key 2027 decisions as rifts emerge, publisher: CNBC, url: 'https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html', date: '29 Nov 2026, updated 21:09 CET'}
+articles:   # lead first, then one note per remaining desk. Rename slugs to the headline. Every desk is required.
+  - more-than-a-third-of-the-cargo-s-value-opec-waits
+  - chips-up-4-1-in-tokyo-asia-buys-the-rebound-new
+  - output-50-5-orders-49-4-china-s-factories-make
+  - podium-vs-print-a-clever-compromise-and-45-years
+  - the-annex-50-000-people-92-countries-and-an
+  - two-hikes-priced-at-95-and-99-europe-s-last
+  - ordinary-ledger-13-1-billion-on-black-friday-and
+  - podium-vs-print-a-keynote-slot-without-its
+  - 22-000-vials-from-india-belgium-s-answer-to-a
+  - stop-where-we-stand-kyiv-offers-the-line-moscow
+  - a-year-s-rain-in-a-day-el-ni-o-floods-peru-s-and
+epaper:     # keep this block last; update_epaper.py edits it
+  available: "2026-11-30T06:30:00+01:00"   # when the ePaper issue goes out (morning 06:30, evening 18:30, Sunday 10:00)
+  extras:
+    - 252-27-for-monday-germany-s-power-price-climbs
+    - four-million-barrels-a-day-still-missing-novak
+    - gold-up-1-the-yen-at-159-57-monday-s-quieter
+    - 57-basis-points-priced-75-forecast-a-gap-to-watch
+    - inputs-minus-7-3-points-china-s-november-price
+    - a-third-of-value-on-freight-and-cover-the
+    - 186-seats-of-350-spain-swings-right-with-vox-as
+    - before-christmas-says-the-chancellor-the-pension
+    - 403-days-per-100-workers-what-germany-s-sick
+    - hybrid-beats-fully-remote-in-one-global-survey
+    - lagarde-at-17-30-ueda-at-02-05-the-committees
+    - 4-936-on-the-ten-year-little-changed-for-the-month
+    - above-5-in-lima-el-ni-o-s-grocery-bill
+    - cyber-monday-a-record-expected-a-receipt-pending
+    - three-committees-a-board-inquiry-and-a-keynote
+    - rented-chips-closed-loophole
+    - from-2-million-to-4-9-million-america-s-rush-to
+    - 120-000-flu-doses-at-a-time-romania-s-run-on-the
+    - thirty-dead-claimed-at-a-drone-school-ukraine-s
+    - 450-million-for-radars-saab-s-order-from-kyiv
+    - over-3-inches-possible-los-angeles-braces-for
+    - 100-mm-after-a-dry-spell-israel-s-first-winter
+  updates: []

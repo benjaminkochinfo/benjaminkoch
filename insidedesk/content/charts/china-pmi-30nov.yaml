@@ -1,0 +1,66 @@
+id: china-pmi-30nov
+kind: line
+kicker: "Geo-economics · China"
+title: "China's factories: output 50.5, orders still 49.4"
+subtitle: "Official manufacturing PMI and two of its sub-indices, seasonally adjusted, Nov 2025 to Nov 2026; 50 separates expansion from contraction"
+unit: ""
+label_decimals: 1
+start: "2025-11-01"
+series:
+  - key: pmi
+    label: "Manufacturing PMI"
+    source:
+      type: static
+      values:
+        - ["2025-11-01", 49.2]
+        - ["2025-12-01", 50.1]
+        - ["2026-01-01", 49.3]
+        - ["2026-02-01", 49.0]
+        - ["2026-03-01", 50.4]
+        - ["2026-04-01", 50.3]
+        - ["2026-05-01", 50.0]
+        - ["2026-06-01", 50.3]
+        - ["2026-07-01", 49.2]
+        - ["2026-08-01", 49.8]
+        - ["2026-09-01", 50.1]
+        - ["2026-10-01", 49.3]
+        - ["2026-11-01", 49.4]
+  - key: output
+    label: "Production"
+    source:
+      type: static
+      values:
+        - ["2025-11-01", 50.0]
+        - ["2025-12-01", 51.7]
+        - ["2026-01-01", 50.6]
+        - ["2026-02-01", 49.6]
+        - ["2026-03-01", 51.4]
+        - ["2026-04-01", 51.5]
+        - ["2026-05-01", 51.2]
+        - ["2026-06-01", 51.4]
+        - ["2026-07-01", 49.9]
+        - ["2026-08-01", 50.4]
+        - ["2026-09-01", 51.7]
+        - ["2026-10-01", 49.8]
+        - ["2026-11-01", 50.5]
+  - key: orders
+    label: "New orders"
+    source:
+      type: static
+      values:
+        - ["2025-11-01", 49.2]
+        - ["2025-12-01", 50.8]
+        - ["2026-01-01", 49.2]
+        - ["2026-02-01", 48.6]
+        - ["2026-03-01", 51.6]
+        - ["2026-04-01", 50.6]
+        - ["2026-05-01", 49.9]
+        - ["2026-06-01", 51.2]
+        - ["2026-07-01", 48.5]
+        - ["2026-08-01", 50.6]
+        - ["2026-09-01", 50.5]
+        - ["2026-10-01", 49.4]
+        - ["2026-11-01", 49.4]
+licence: reported
+source_line: "National Bureau of Statistics of China and China Federation of Logistics and Purchasing, 2026年11月中国采购经理指数运行情况, released 30 Nov 2026, 02:30 CET, table 1, retrieved 30 Nov 2026 · reported figures"
+alt: "Line chart of China's official manufacturing purchasing managers' index and its production and new-orders sub-indices, monthly from November 2025 to November 2026. The headline index moved between 49.0 and 50.4, ending at 49.4 in November 2026 after 49.3 in October. Production rose to 50.5 in November from 49.8, back above the 50 line. New orders were unchanged at 49.4, below 50, as they were in July (48.5) and February (48.6)."

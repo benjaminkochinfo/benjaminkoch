@@ -1,0 +1,8 @@
+# Inside Desk chart data: tokyo-monday-30nov
+"# Source: Nikkei Inc., Nikkei Indexes, current values at 13:15 JST (05:15 CET) on 30 Nov 2026, retrieved 30 Nov 2026 · reported intraday figures"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+Nikkei Semiconductor rise,4.11,no,"17,559.95"
+Nikkei Asia300 (USD) rise,3.26,no,"2,183.67"
+Nikkei 225 rise,1.88,no,"59,814.10"
+JPX-Nikkei 400 rise,1.6,no,"35,364.76"

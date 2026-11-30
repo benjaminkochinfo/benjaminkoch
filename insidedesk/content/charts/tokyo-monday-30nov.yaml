@@ -1,0 +1,15 @@
+id: tokyo-monday-30nov
+kind: hbar
+kicker: "Markets · Asia"
+title: "Tokyo's Monday: chips +4.1%, Nikkei 225 +1.9% by 05:15"
+subtitle: "Rise in % during Monday 30 Nov 2026 trading at 13:15 Tokyo time (05:15 CET), with index level; every index shown was higher. Intraday figures, not closes"
+unit: "%"
+label_decimals: 2
+rows:
+  - {label: "Nikkei Semiconductor rise", value: 4.11, note: "17,559.95"}
+  - {label: "Nikkei Asia300 (USD) rise", value: 3.26, note: "2,183.67"}
+  - {label: "Nikkei 225 rise", value: 1.88, note: "59,814.10"}
+  - {label: "JPX-Nikkei 400 rise", value: 1.60, note: "35,364.76"}
+licence: reported
+source_line: "Nikkei Inc., Nikkei Indexes, current values at 13:15 JST (05:15 CET) on 30 Nov 2026, retrieved 30 Nov 2026 · reported intraday figures"
+alt: "Bar chart of index rises during Monday 30 November 2026 trading at 13:15 Tokyo time, 05:15 CET, every one higher: the Nikkei Semiconductor index up 4.11 percent at 17,559.95, the Nikkei Asia300 investable index in dollars up 3.26 percent at 2,183.67, the Nikkei 225 up 1.88 percent at 59,814.10 and the JPX-Nikkei 400 up 1.60 percent at 35,364.76. These are intraday figures published by Nikkei Inc., not closes."
