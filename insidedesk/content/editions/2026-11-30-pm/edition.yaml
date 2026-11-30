@@ -1,0 +1,55 @@
+date: "2026-11-30"
+slot: pm
+published: "2026-11-30T18:30:00+01:00"   # set to the actual Berlin time when it goes live
+title: 'Minus 0.5% in a month: a tax cut writes November''s inflation'
+standfirst: 'The import bill behind November''s 2.6% rose 12.2% in a year. Also: Lagarde''s last hearing, Spain''s 132 plus 52, a 15% tariff for the EU, Nvidia before Congress, England''s flu surge and two Decembers.'
+closing:
+  title: Before you close the tab
+  published: '2026-11-30T18:30:00+01:00'
+  habit: {text: 'Before the month turns, write down one bill you pay every month and what it was in November. Not to cut it, just to know it. When January''s prices arrive, you will have your own index of one, measured by you, and it will be calmer than any headline.', note: 'A habit, not advice.'}
+  went_right: {text: 'New HIV infections worldwide are down 42% since 2010 and AIDS-related deaths down 57%, UNAIDS says ahead of World AIDS Day. A prevention injection needed only twice a year has reached more than 50,000 people in nine sub-Saharan African countries, and its price for lower-income countries is set to fall to $40 a person a year from 2027 [1]. Medicine, procurement and patient clinic work, doing their slow job.'}
+  sentence: German prices fell half a per cent in November, mostly because petrol was taxed less; the import bill behind it is still 12% higher than a year ago, and the discount ends on New Year's Eve.
+  euros: {text: 'The fuel discount lowers the energy tax by 14.04 cents a litre from 1 October to 31 December [2]. Desk arithmetic: a household that fills a 50-litre tank four times a month saves about 50 × 4 × €0.1404 = €28.08 a month in energy tax, plus the VAT charged on it, as long as the discount is passed on at the pump. If it ends on schedule, that amount returns to the January fuel bill unless pump prices fall by the same margin.', note: Desk arithmetic on the cited figures.}
+  small_words: {term: Import price index, text: 'A measure of what German buyers pay for goods at the border, before they reach a shop [3]. In October it was 12.2% higher than a year earlier, driven by energy [3]. It often runs ahead of consumer prices, because a shop''s own costs arrive through such invoices months before the shelf price changes.'}
+  sources:
+  - {n: 1, title: 'World AIDS Day 2026: Ending AIDS starts with access', publisher: UNAIDS, url: 'https://www.unaids.org/en/2026-world-aids-day', date: retrieved 30 Nov 2026}
+  - {n: 2, title: 'Einzelhandelsumsatz im Oktober 2026 real um 0,5 % höher als im Vormonat, Pressemitteilung Nr. 415', publisher: Statistisches Bundesamt (Destatis), url: 'https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html', date: 30 Nov 2026}
+  - {n: 3, title: 'Importpreise im Oktober 2026: +12,2 % gegenüber Oktober 2025, Pressemitteilung Nr. 414', publisher: Statistisches Bundesamt (Destatis), url: 'https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_414_614.html', date: 30 Nov 2026}
+articles:   # lead first, then one note per remaining desk. Rename slugs to the headline. Every desk is required.
+  - minus-0-5-in-a-month-a-tax-cut-writes-november-s
+  - chips-up-rheinmetall-and-mtu-down-the-dax-gives
+  - 15-for-the-eu-14-economies-named-the-excess
+  - 132-plus-52-spain-counts-its-votes-then-its-homes
+  - 4-1-felt-2-6-measured-why-the-good-number-does
+  - 217-58-for-tuesday-the-power-price-eases-into
+  - ordinary-ledger-food-sales-down-3-2-online-up-6-1
+  - podium-vs-print-babe-ruth-and-a-chip-that-reports
+  - up-almost-80-in-a-week-england-s-flu-admissions
+  - seven-kilometres-from-poland-and-talks-in-kyiv-on
+  - 15-c-in-wales-minus-15-c-in-the-balkans-one
+epaper:     # keep this block last; update_epaper.py edits it
+  available: "2026-11-30T18:30:00+01:00"   # when the ePaper issue goes out (morning 06:30, evening 18:30, Sunday 10:00)
+  extras:
+    - kospi-6-2-nikkei-above-60-000-asia-s-monday
+    - 4-98-on-the-ten-year-58-800-for-bitcoin
+    - up-to-18-for-bangladesh-and-cambodia-the-small
+    - 450-million-people-and-the-largest-trade-network
+    - ten-seats-left-of-the-socialists-none-for-460-000
+    - independence-and-accountability-belong-together
+    - younger-people-feel-less-inflation-poorer-ones
+    - 11-0-expected-10-4-perceived-calm-about-jobs
+    - jet-fuel-126-7-the-dearest-line-on-the-import-bill
+    - brent-near-92-as-hormuz-stays-tense
+    - spain-4-1-germany-2-6-one-currency-two-novembers
+    - 6-5-unemployed-0-4-growth-lagarde-s-euro-area
+    - 14-04-cents-a-litre-until-31-december
+    - food-0-8-the-quiet-line
+    - memory-up-6-nvidia-down-2-the-chip-trade-splits
+    - lutnick-on-10-december
+    - 1-2-million-new-hiv-infections-and-access-as-the
+    - nearly-30-times-the-who-limit-in-manaus
+    - a-strike-on-the-rubicon-drone-unit-in-berdiansk
+    - a-pause-in-what-they-re-seeking
+    - snow-on-the-balkan-highlands-flood-risk-in-turkey
+    - 45-c-warning-in-western-australia
+  updates: []

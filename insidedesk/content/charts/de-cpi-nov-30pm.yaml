@@ -1,0 +1,39 @@
+id: de-cpi-nov-30pm
+kind: line
+kicker: "Money · Prices"
+title: "German inflation 2.6%, energy 9.6%: both easing"
+subtitle: "Germany, consumer price index, change on a year earlier, %, August to November 2026 (November provisional). Energy = household energy and motor fuels; core = excluding food and energy"
+unit: "%"
+label_decimals: 1
+start: "2026-08-01"
+series:
+  - key: energy
+    label: "Energy"
+    source:
+      type: static
+      values:
+        - ["2026-08-01", 10.5]
+        - ["2026-09-01", 15.1]
+        - ["2026-10-01", 12.7]
+        - ["2026-11-01", 9.6]
+  - key: cpi
+    label: "All items (CPI)"
+    source:
+      type: static
+      values:
+        - ["2026-08-01", 2.9]
+        - ["2026-09-01", 3.3]
+        - ["2026-10-01", 2.8]
+        - ["2026-11-01", 2.6]
+  - key: core
+    label: "Core (excl. food and energy)"
+    source:
+      type: static
+      values:
+        - ["2026-08-01", 2.4]
+        - ["2026-09-01", 2.4]
+        - ["2026-10-01", 2.1]
+        - ["2026-11-01", 2.2]
+licence: destatis
+source_line: "Statistisches Bundesamt (Destatis), press release no. 417, consumer prices November 2026 (provisional), published 30 Nov 2026; retrieved 30 Nov 2026 · dl-de/by-2-0"
+alt: "Line chart of German consumer price inflation, change on a year earlier, from August to November 2026, per Destatis. Energy inflation was 10.5 percent in August, peaked at 15.1 percent in September, then eased to 12.7 percent in October and 9.6 percent in November. All-items inflation was 2.9, 3.3, 2.8 and 2.6 percent. Core inflation, excluding food and energy, was 2.4, 2.4, 2.1 and 2.2 percent. November figures are provisional."
