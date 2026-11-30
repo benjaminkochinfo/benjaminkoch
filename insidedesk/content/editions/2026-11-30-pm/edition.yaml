@@ -27,29 +27,33 @@ articles:   # lead first, then one note per remaining desk. Rename slugs to the 
   - up-almost-80-in-a-week-england-s-flu-admissions
   - seven-kilometres-from-poland-and-talks-in-kyiv-on
   - 15-c-in-wales-minus-15-c-in-the-balkans-one
-epaper:     # keep this block last; update_epaper.py edits it
-  available: "2026-11-30T18:30:00+01:00"   # when the ePaper issue goes out (morning 06:30, evening 18:30, Sunday 10:00)
+epaper:
+  available: "2026-11-30T18:30:00+01:00"
   extras:
-    - kospi-6-2-nikkei-above-60-000-asia-s-monday
-    - 4-98-on-the-ten-year-58-800-for-bitcoin
-    - up-to-18-for-bangladesh-and-cambodia-the-small
-    - 450-million-people-and-the-largest-trade-network
-    - ten-seats-left-of-the-socialists-none-for-460-000
-    - independence-and-accountability-belong-together
-    - younger-people-feel-less-inflation-poorer-ones
-    - 11-0-expected-10-4-perceived-calm-about-jobs
-    - jet-fuel-126-7-the-dearest-line-on-the-import-bill
-    - brent-near-92-as-hormuz-stays-tense
-    - spain-4-1-germany-2-6-one-currency-two-novembers
-    - 6-5-unemployed-0-4-growth-lagarde-s-euro-area
-    - 14-04-cents-a-litre-until-31-december
-    - food-0-8-the-quiet-line
-    - memory-up-6-nvidia-down-2-the-chip-trade-splits
-    - lutnick-on-10-december
-    - 1-2-million-new-hiv-infections-and-access-as-the
-    - nearly-30-times-the-who-limit-in-manaus
-    - a-strike-on-the-rubicon-drone-unit-in-berdiansk
-    - a-pause-in-what-they-re-seeking
-    - snow-on-the-balkan-highlands-flood-risk-in-turkey
-    - 45-c-warning-in-western-australia
-  updates: []
+  - kospi-6-2-nikkei-above-60-000-asia-s-monday
+  - 4-98-on-the-ten-year-58-800-for-bitcoin
+  - up-to-18-for-bangladesh-and-cambodia-the-small
+  - 450-million-people-and-the-largest-trade-network
+  - ten-seats-left-of-the-socialists-none-for-460-000
+  - independence-and-accountability-belong-together
+  - younger-people-feel-less-inflation-poorer-ones
+  - 11-0-expected-10-4-perceived-calm-about-jobs
+  - jet-fuel-126-7-the-dearest-line-on-the-import-bill
+  - brent-near-92-as-hormuz-stays-tense
+  - spain-4-1-germany-2-6-one-currency-two-novembers
+  - 6-5-unemployed-0-4-growth-lagarde-s-euro-area
+  - 14-04-cents-a-litre-until-31-december
+  - food-0-8-the-quiet-line
+  - memory-up-6-nvidia-down-2-the-chip-trade-splits
+  - lutnick-on-10-december
+  - 1-2-million-new-hiv-infections-and-access-as-the
+  - nearly-30-times-the-who-limit-in-manaus
+  - a-strike-on-the-rubicon-drone-unit-in-berdiansk
+  - a-pause-in-what-they-re-seeking
+  - snow-on-the-balkan-highlands-flood-risk-in-turkey
+  - 45-c-warning-in-western-australia
+  - plus-1-3-for-the-nasdaq-on-november-s-last-afternoon
+  updates:
+  - time: '2026-11-30T19:35:30+01:00'
+    text: 'New York''s afternoon at 19:34: Nasdaq +1.33%, S&P 500 +0.68%, Dow +0.20% on November''s last session.'
+    piece: plus-1-3-for-the-nasdaq-on-november-s-last-afternoon
