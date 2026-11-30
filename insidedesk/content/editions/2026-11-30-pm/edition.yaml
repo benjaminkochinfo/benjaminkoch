@@ -53,7 +53,11 @@ epaper:
   - snow-on-the-balkan-highlands-flood-risk-in-turkey
   - 45-c-warning-in-western-australia
   - plus-1-3-for-the-nasdaq-on-november-s-last-afternoon
+  - the-nasdaq-s-november-close
   updates:
   - time: '2026-11-30T19:35:30+01:00'
     text: 'New York''s afternoon at 19:34: Nasdaq +1.33%, S&P 500 +0.68%, Dow +0.20% on November''s last session.'
     piece: plus-1-3-for-the-nasdaq-on-november-s-last-afternoon
+  - time: '2026-11-30T22:03:09+01:00'
+    text: 'Money: New York''s close at 22:02, Nasdaq +1.45%, S&P 500 +0.64%, Dow +0.09%; November ends lower.'
+    piece: the-nasdaq-s-november-close
