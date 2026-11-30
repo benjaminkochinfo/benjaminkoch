@@ -1,9 +1,9 @@
 {
   "_readme": "WMT landing content. Edit weekly. Briefs marked status:'sample' render with a SAMPLE tag until replaced with real editorial. thisWeek: real scheduled events only, each with date (YYYY-MM-DD), region, related WMT models and a source URL; items render on the matching date of the current week. Elections: verify each date against the official source before publishing.",
   "edition": {
-    "week": "2026-W48",
-    "label": "Week 48 · 23–29 Nov 2026",
-    "updated": "2026-11-23",
+    "week": "2026-W49",
+    "label": "Week 49 · 30 Nov–6 Dec 2026",
+    "updated": "2026-11-30",
     "status": "sample"
   },
   "briefs": [
@@ -76,39 +76,6 @@
   ],
   "elections": [
     {
-      "date": "2026-11-28",
-      "country": "Taiwan",
-      "iso": "TWN",
-      "type": "Local elections",
-      "lat": 25.03,
-      "lon": 121.56,
-      "watch": "TSI context",
-      "source": "Central Election Commission (Taiwan)",
-      "url": "https://web.cec.gov.tw/english/article/23941"
-    },
-    {
-      "date": "2026-11-29",
-      "country": "Spain",
-      "iso": "ESP",
-      "type": "Snap general election",
-      "lat": 40.42,
-      "lon": -3.7,
-      "watch": "350 Congress seats",
-      "source": "INE / Junta Electoral Central",
-      "url": "https://ine.es/dyngs/Prensa/en/EG2026.htm"
-    },
-    {
-      "date": "2026-11-29",
-      "country": "Switzerland",
-      "iso": "CHE",
-      "type": "Federal referendums",
-      "lat": 46.95,
-      "lon": 7.45,
-      "watch": "AHV/VAT, war materiel act + 2 more",
-      "source": "Swiss Federal Chancellery",
-      "url": "https://www.admin.ch/de/newnsb/KpnrPOW9cpZAvB6IXOekf"
-    },
-    {
       "date": "2026-12-05",
       "country": "The Gambia",
       "iso": "GMB",
@@ -116,7 +83,30 @@
       "lat": 13.45,
       "lon": -16.58,
       "watch": "",
-      "source": "IFES / NDI"
+      "source": "Independent Electoral Commission (IEC)",
+      "url": "https://iec.gm/electoral-calendar-2026-2027/"
+    },
+    {
+      "date": "2026-12-06",
+      "country": "Northern Cyprus",
+      "iso": "CYP",
+      "type": "Snap parliamentary + local",
+      "lat": 35.19,
+      "lon": 33.36,
+      "watch": "50 Assembly seats; Cyprus talks context",
+      "source": "IFES ElectionGuide",
+      "url": "https://electionguide.org/elections/id/5208/"
+    },
+    {
+      "date": "2026-12-09",
+      "country": "Fiji",
+      "iso": "FJI",
+      "type": "National referendum",
+      "lat": -18.14,
+      "lon": 178.44,
+      "watch": "General election date to follow",
+      "source": "Fijian Elections Office",
+      "url": "https://www.feo.org.fj/electoral-commission-and-feo-ready-to-proceed-with-national-referendum-preparations/"
     },
     {
       "date": "2026-12-13",
@@ -128,6 +118,28 @@
       "watch": "High CII country; CEP flags security caveat",
       "source": "CEP Haïti (official calendar)",
       "url": "https://cephaiti.ht/publication-officielle-du-calendrier-electoral-2026-2027/"
+    },
+    {
+      "date": "2026-12-16",
+      "country": "Dominica",
+      "iso": "DMA",
+      "type": "Snap general election",
+      "lat": 15.3,
+      "lon": -61.39,
+      "watch": "",
+      "source": "PM Skerrit statement via Dominica News",
+      "url": "https://www.dominicanews.dm/news/dominica-general-election-set-for-december-16-2026"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "Serbia",
+      "iso": "SRB",
+      "type": "Snap presidential",
+      "lat": 44.79,
+      "lon": 20.45,
+      "watch": "Called by acting president; Balkans watch",
+      "source": "Government of Serbia",
+      "url": "https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php"
     },
     {
       "date": "2027-01-16",
@@ -204,153 +216,153 @@
   ],
   "thisWeek": [
     {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "day": "Mon",
       "tag": "MACRO",
-      "region": "Global",
+      "region": "APAC · China",
       "models": [
         "KMRI",
-        "GSI"
+        "CPR"
       ],
-      "text": "November flash PMIs for the US, euro area, UK, India and Australia (Japan on Tue). First read on whether October's growth slowdown deepened as markets price December hikes.",
+      "text": "China's official November PMIs: manufacturing edged up to 49.4 from 49.3 as output returned above 50. The purchase-price gauge fell 7.3 points to 49.5 as oil and metals eased.",
       "source": {
-        "name": "S&P Global",
-        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/five-things-to-watch-in-the-november-flash-pmis"
+        "name": "Xinhua / NBS",
+        "url": "https://english.news.cn/20261130/5f3147c901934251aca69d1b2bc6f863/c.html"
       }
     },
     {
-      "date": "2026-11-23",
-      "day": "Mon",
+      "date": "2026-12-01",
+      "day": "Tue",
+      "tag": "INFLATION",
+      "region": "Europe · Euro area",
+      "models": [
+        "KMRI",
+        "ROR"
+      ],
+      "text": "Euro-area flash HICP for November, 11:00 Berlin. October ran at 4.0%; the last inflation print before the ECB's December decision.",
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "day": "Tue",
+      "tag": "MACRO",
+      "region": "Americas · United States",
+      "models": [
+        "KMRI",
+        "CPR"
+      ],
+      "text": "ISM Manufacturing PMI for November, 10:00 ET (16:00 Berlin). October hit 55.5 with prices paid at 75.2; October JOLTS lands at the same time.",
+      "source": {
+        "name": "ISM",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "day": "Wed",
       "tag": "SECURITY",
       "region": "Europe · Brussels",
       "models": [
         "TSI",
         "GSI"
       ],
-      "text": "NATO's North Atlantic Council discusses the two Russian missiles that hit south-east Poland on 19 Nov. Warsaw wants stronger detection and surveillance.",
+      "text": "NATO foreign ministers meet in Brussels, opening with a NATO-Ukraine Council session before the North Atlantic Council sits.",
       "source": {
-        "name": "AFP / The Straits Times",
-        "url": "https://www.straitstimes.com/world/europe/nato-will-defend-every-inch-of-polish-territory-rutte-says"
+        "name": "NATO",
+        "url": "https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs"
       }
     },
     {
-      "date": "2026-11-24",
-      "day": "Tue",
-      "tag": "MACRO",
-      "region": "Europe · Germany",
-      "models": [
-        "KMRI",
-        "SPI"
-      ],
-      "text": "ifo Business Climate for November, 10:30 Berlin. October rose to 90.2 from 89.9 on brighter expectations; does the recovery carry into Q4?",
-      "source": {
-        "name": "ifo Institut",
-        "url": "https://www.ifo.de/umfrage/ifo-geschaeftsklima-deutschland"
-      }
-    },
-    {
-      "date": "2026-11-25",
+      "date": "2026-12-02",
       "day": "Wed",
-      "tag": "INFLATION",
+      "tag": "MACRO",
       "region": "APAC · Australia",
       "models": [
-        "CPR",
-        "ERI"
+        "KMRI",
+        "ROR"
       ],
-      "text": "Australia CPI for October, 11:30 AEDT (01:30 Berlin). Fuel and electricity in focus ahead of the RBA's December meeting.",
+      "text": "Australia Q3 GDP, 11:30 AEDT (01:30 Berlin). The last growth read before the RBA's 7–8 Dec meeting.",
       "source": {
         "name": "ABS",
-        "url": "https://www.abs.gov.au/release-calendar/future-releases-calendar/202611/rcc_economy"
+        "url": "https://www.abs.gov.au/release-calendar/future-releases/202612"
       }
     },
     {
-      "date": "2026-11-25",
-      "day": "Wed",
+      "date": "2026-12-03",
+      "day": "Thu",
+      "tag": "SECURITY",
+      "region": "Europe · Lugano",
+      "models": [
+        "GSI",
+        "TSI"
+      ],
+      "text": "33rd OSCE Ministerial Council (3–4 Dec) under the Swiss chair: foreign ministers of the 57 participating States; decisions adopted Friday.",
+      "source": {
+        "name": "OSCE",
+        "url": "https://www.osce.org/chairpersonship/670050"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "day": "Thu",
       "tag": "MACRO",
       "region": "Americas · United States",
       "models": [
         "KMRI",
         "ROR"
       ],
-      "text": "US Q3 GDP (second estimate) plus October personal income and PCE prices, 08:30 ET (14:30 Berlin). Thanksgiving squeezes the week's data into one session.",
+      "text": "ISM Services PMI for November, 10:00 ET (16:00 Berlin), after final services PMIs for Europe and Asia. October stood at 54.5.",
       "source": {
-        "name": "BEA",
-        "url": "https://www.bea.gov/news/schedule"
+        "name": "ISM",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
       }
     },
     {
-      "date": "2026-11-25",
-      "day": "Wed",
-      "tag": "POLICY",
-      "region": "Americas · United States",
-      "models": [
-        "ROR",
-        "KMRI"
-      ],
-      "text": "Fed Beige Book: the district-level read on activity and prices ahead of December's FOMC.",
-      "source": {
-        "name": "Federal Reserve",
-        "url": "https://www.federalreserve.gov/newsevents/2026-november.htm"
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "day": "Thu",
+      "date": "2026-12-04",
+      "day": "Fri",
       "tag": "RATES",
-      "region": "APAC · South Korea",
+      "region": "APAC · India",
       "models": [
         "ROR",
         "CPR"
       ],
-      "text": "Bank of Korea rate decision, last of the year, with new forecasts and a dot plot. Base rate 3.00%; all 10 analysts ChosunBiz polled expect a hike to 3.25%.",
+      "text": "RBI rate decision, 10:00 IST (05:30 Berlin). Repo at 5.50% after October's hike and shift to 'calibrated tightening'; SBI now sees a 50 bp hike.",
       "source": {
-        "name": "ChosunBiz",
-        "url": "https://biz.chosun.com/en/en-policy/2026/11/23/2QYTSNB2QZHA7ECAMV2KSAY5MI/"
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-gdp-growth-data-manufacturing-pmi-rbi-mpc-forex-reserves-december-126113000232_1.html"
       }
     },
     {
-      "date": "2026-11-26",
-      "day": "Thu",
-      "tag": "POLICY",
-      "region": "Europe · Euro area",
+      "date": "2026-12-04",
+      "day": "Fri",
+      "tag": "MACRO",
+      "region": "Americas · United States",
       "models": [
         "KMRI",
         "ROR"
       ],
-      "text": "ECB account of the 28–29 Oct meeting (deposit rate held at 2.50%). How close was the Council to a December hike? US markets shut for Thanksgiving.",
+      "text": "US jobs report for November, 08:30 ET (14:30 Berlin). October added 165,000 with unemployment at 4.1%; the key data point before the Fed's December meeting.",
       "source": {
-        "name": "ECB",
-        "url": "https://www.ecb.europa.eu/press/accounts/html/index.en.html"
+        "name": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
       }
     },
     {
-      "date": "2026-11-27",
-      "day": "Fri",
-      "tag": "RATING",
-      "region": "Europe · France",
+      "date": "2026-12-05",
+      "day": "Sat",
+      "tag": "POLICY",
+      "region": "MENA · Qatar",
       "models": [
-        "ROR",
-        "SPI"
+        "GSI",
+        "ERI"
       ],
-      "text": "S&P's scheduled review of France (A+, stable since 29 May). Fitch and Moody's both carry negative outlooks; watch OAT–Bund spreads on Monday's open.",
+      "text": "Doha Forum (5–6 Dec), \"Redefining Global Trust\": US-Gulf relations and regional security top the agenda.",
       "source": {
-        "name": "Agence France Trésor",
-        "url": "https://www.aft.gouv.fr/fr/calendrier-notations-france"
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "day": "Sun",
-      "tag": "ENERGY",
-      "region": "Global · OPEC+",
-      "models": [
-        "ERI",
-        "CPR"
-      ],
-      "text": "42nd OPEC and non-OPEC Ministerial Meeting sets 2027 output policy, with capacity assessments as the reference for 2027 baselines. The ERI's main event of the week.",
-      "source": {
-        "name": "OPEC",
-        "url": "https://www.opec.org/pr-detail/605-7-june-2026.html"
+        "name": "QNA / The Peninsula",
+        "url": "https://thepeninsulaqatar.com/article/23/11/2026/doha-forum-2026-to-convene-on-december-5-6-2026"
       }
     }
   ],
