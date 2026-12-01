@@ -1,11 +1,11 @@
 date: "2026-12-01"
 slot: am
-published: "2026-12-01T08:30:00+01:00"   # set to the actual Berlin time when it goes live
+published: "2026-12-01T08:33:00+01:00"   # set to the actual Berlin time when it goes live
 title: 'Doubled in a year: Korea''s chip invoices and a month of AI doubt'
 standfirst: 'South Korea''s exports rose 100.2% to a record $121.6bn in November, chips alone $62.98bn, while Wall Street closed a losing month. Also: China''s two factory surveys, Ueda''s open door to a December rise, a silent night of pension talks, Nvidia''s week on the Hill, cancer drugs nobody makes enough of, the UN on homes taken in occupied Ukraine, cheaper reinsurance after a quiet year, and two Podium vs Print pieces.'
 closing:
   title: Before you close the tab
-  published: '2026-12-01T08:30:00+01:00'
+  published: '2026-12-01T08:33:00+01:00'
   habit: {text: 'Put the December deadlines that touch you in your calendar today, each with a reminder a week before: a bank form, a meter, a tax return, a prescription that needs renewing before the holidays. Then close the calendar. A deadline written down stops being a worry and becomes an appointment.', note: 'A habit, not advice.'}
   went_right: {text: 'Delhi''s smog came back on Sunday, but one of its old sources has nearly gone quiet for the season: the CREAMS laboratory of the Indian Agricultural Research Institute counted three farm-fire events in Haryana, one in Punjab and none in Delhi that day, and farm fires contributed little to the pollution [1]. What remains, with vehicles the largest share of the PM2.5 load at 28.4%, is the part a city can act on every day [1].', note: Good news from data.}
   sentence: Korea's chip invoices doubled while Wall Street wondered whether AI is worth it; the invoices have already been paid.
