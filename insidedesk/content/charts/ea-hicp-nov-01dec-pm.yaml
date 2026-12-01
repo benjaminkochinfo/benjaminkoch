@@ -1,0 +1,45 @@
+id: ea-hicp-nov-01dec-pm
+kind: line
+kicker: "Money · Inflation"
+title: "Euro area inflation 3.7%, energy 18.1%: both easing"
+subtitle: "Euro area (21 countries), harmonised index of consumer prices, change on a year earlier, %, June to November 2026 (November flash estimate). Core = excluding energy, food, alcohol and tobacco"
+unit: "%"
+label_decimals: 1
+start: "2026-06-01"
+series:
+  - key: energy
+    label: "Energy"
+    source:
+      type: static
+      values:
+        - ["2026-06-01", 8.5]
+        - ["2026-07-01", 10.3]
+        - ["2026-08-01", 14.3]
+        - ["2026-09-01", 19.0]
+        - ["2026-10-01", 21.0]
+        - ["2026-11-01", 18.1]
+  - key: hicp
+    label: "All items (HICP)"
+    source:
+      type: static
+      values:
+        - ["2026-06-01", 2.8]
+        - ["2026-07-01", 2.9]
+        - ["2026-08-01", 3.2]
+        - ["2026-09-01", 3.8]
+        - ["2026-10-01", 4.0]
+        - ["2026-11-01", 3.7]
+  - key: core
+    label: "Core (excl. energy, food, alcohol, tobacco)"
+    source:
+      type: static
+      values:
+        - ["2026-06-01", 2.4]
+        - ["2026-07-01", 2.5]
+        - ["2026-08-01", 2.4]
+        - ["2026-09-01", 2.5]
+        - ["2026-10-01", 2.6]
+        - ["2026-11-01", 2.4]
+licence: eurostat
+source_line: "Eurostat, euro indicators release 'Euro area annual inflation down to 3.7%', flash estimate November 2026, published 1 Dec 2026 (datasets prc_hicp_minr, prc_hicp_iw); retrieved 1 Dec 2026 · CC BY 4.0"
+alt: "Line chart of euro area annual inflation from June to November 2026, per Eurostat. Energy inflation rose from 8.5 percent in June to 10.3, 14.3, 19.0 and a peak of 21.0 percent in October, then eased to 18.1 percent in the November flash estimate. All-items inflation was 2.8, 2.9, 3.2, 3.8, 4.0 and 3.7 percent. Core inflation, excluding energy, food, alcohol and tobacco, was 2.4, 2.5, 2.4, 2.5, 2.6 and 2.4 percent. November figures are estimates."

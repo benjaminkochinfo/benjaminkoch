@@ -1,0 +1,54 @@
+date: "2026-12-01"
+slot: pm
+published: "2026-12-01T18:30:00+01:00"   # set to the actual Berlin time when it goes live
+title: 'Minus 0.6% in a month: euro area inflation slips to 3.7%'
+standfirst: 'Fuel did the work; core eased to 2.4% and factories had their best month since 2022. Also: Ford leaves Cologne, a pension compromise, Huang behind closed doors, Creon returns and an autumn of extremes.'
+closing:
+  title: Before you close the tab
+  published: '2026-12-01T18:30:00+01:00'
+  habit: {text: 'If you take a medicine every day, ask your pharmacist this week one quiet question: is there a second licensed brand, and would your prescription allow it? Write the answer on the box. A shortage is far easier to live through when you already know the alternative''s name.', note: 'A habit, not advice.'}
+  went_right: {text: 'German factories hired staff in November for the first time since mid-2023, S&P Global says, ending the longest stretch of job cuts in the history of its survey [1]. Order backlogs rose at the fastest pace in more than four and a half years, and the business outlook reached its best level since February 2022 [1]. The gain in jobs was minimal, but it is the first in almost three and a half years.', note: Sourced.}
+  sentence: Euro area prices fell 0.6% in November and inflation slipped to 3.7%, mostly because fuel got cheaper; factories had their best month in four and a half years, and are still paying more to their suppliers.
+  euros: {text: 'Euro area inflation was 3.7% in November by Eurostat''s flash estimate, and Germany''s harmonised rate 2.7% [2]. Desk arithmetic: a basket of goods and services that cost €2,000 a month in November 2025 costs about €2,000 × 1.037 = €2,074 in the euro area average, €74 more, and about €2,000 × 1.027 = €2,054 at the German rate, €54 more. At October''s euro area rate of 4.0% it would have been €2,080 [2]. Your own basket weighs energy, rent and food differently, so your figure will differ.', note: Desk arithmetic on the cited figures.}
+  small_words: {term: Flash estimate, text: 'Eurostat''s first reading of euro area inflation, issued at the end of the month it measures, before all price data are in [2]. The complete set of harmonised indices follows around the middle of the next month; for November that is 17 December [2]. Flash figures are marked ''e'' for estimated and can be revised in the full release, which is why this desk calls them estimates.'}
+  sources:
+  - {n: 1, title: 'S&P Global: Deutsche Industrie zeigt im November Stärke (Dow Jones)', publisher: finanznachrichten.de, url: 'https://www.finanznachrichten.de/nachrichten-2026-12/70270301-s-p-global-deutsche-industrie-zeigt-im-november-staerke-015.htm', date: '1 Dec 2026, 10:45 CET'}
+  - {n: 2, title: 'Euro area annual inflation down to 3.7%, flash estimate November 2026', publisher: Eurostat, url: 'https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap', date: 1 Dec 2026}
+articles:   # lead first, then one note per remaining desk. Rename slugs to the headline. Every desk is required.
+  - minus-0-6-in-a-month-euro-area-inflation-slips-to
+  - wind-stocks-up-4-lufthansa-down-2-frankfurt
+  - 2-300-jobs-and-a-cost-gap-ford-ends-car-making-in
+  - from-24-months-to-12-by-2047-the-coalition-trims
+  - index-55-4-mood-38-positive-what-buyers-say
+  - 237-84-for-wednesday-s-power-and-three-tankers-on
+  - 2-936-000-out-of-work-and-84-000-more-on-benefit
+  - podium-vs-print-our-obligation-to-comply-is
+  - two-years-short-creon-supplies-ease-and-a-second
+  - 40-missiles-by-day-a-bridge-on-the-dnipro-russia
+  - 10-0-c-on-average-14-1-c-in-oberstdorf-an-autumn
+epaper:     # keep this block last; update_epaper.py edits it
+  available: "2026-12-01T18:30:00+01:00"   # when the ePaper issue goes out (morning 06:30, evening 18:30, Sunday 10:00)
+  extras:
+    - nikkei-0-47-kospi-1-21-asia-follows-the-chip
+    - 5-04-on-the-ten-year-86-50-for-wti
+    - seven-of-eight-growing-france-shrinking-fastest
+    - new-export-orders-52-5-america-s-factories-sell
+    - estonia-shuts-its-land-border-and-rutte-asks-kyiv
+    - that-s-obstruction-the-fight-over-who-questions
+    - up-to-5-8-fewer-years-free-of-depression
+    - one-flash-estimate-a-smile-and-a-frown
+    - empty-tankers-into-the-gulf-down-40-since-august
+    - a-third-cut-expected-for-arab-light-and-a-lower
+    - malta-3-0-the-netherlands-1-7-november-s-monthly
+    - unprocessed-food-5-1-the-line-that-rose
+    - ordinary-ledger-1-068-000-on-unemployment-benefit
+    - short-time-work-notified-for-23-000-people-in
+    - electronic-parts-in-short-supply-the-data-centre
+    - nebius-10-coherent-8-the-nvidia-family-rises
+    - two-winter-wards-from-1-december-south-yorkshire
+    - a-hospital-in-chernihiv-a-pharmacy-in-kharkiv
+    - 105-drones-overnight-76-downed
+    - talks-expected-before-year-end-attacks-in-the
+    - amber-for-south-wales-up-to-60mm-and-twice-that
+    - 15-16-c-at-the-start-of-december
+  updates: []
