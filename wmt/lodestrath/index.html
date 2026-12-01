@@ -11,6 +11,32 @@
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="../landing/assets/logos/favicon-isoline.svg">
 <link rel="stylesheet" href="css/lodestrath.css">
+
+<style id="mark-preview">
+/* Meridian hero treatment. Header, nav and logo are unchanged. */
+.meridian-hero{
+  background-color:var(--night);
+  background-image:
+    radial-gradient(ellipse 70% 55% at 72% 28%, rgba(184,146,90,.18), transparent 62%),
+    radial-gradient(ellipse 48% 62% at 18% 78%, rgba(63,127,111,.13), transparent 58%),
+    radial-gradient(ellipse 36% 40% at 48% 46%, rgba(124,34,49,.10), transparent 62%);
+  animation:mesh-shift 28s ease-in-out infinite alternate;
+}
+.meridian-hero .hero-iso{opacity:.72}
+.meridian-hero .hero-grid{min-height:620px;align-items:end}
+.meridian-rule{position:absolute;top:0;bottom:0;left:max(var(--pad), calc((100% - var(--wrap)) / 2));width:1px;background:var(--brass);pointer-events:none;z-index:2}
+@keyframes mesh-shift{
+  from{background-position:0 0, 0 0, 0 0}
+  to{background-position:6% 4%, -4% -6%, 3% 5%}
+}
+@media (max-width:1080px){
+  .meridian-hero .hero-grid{min-height:0}
+  .meridian-rule{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .meridian-hero{animation:none}
+}
+</style>
 </head>
 <body>
 
@@ -39,7 +65,8 @@
 <main id="top">
 
 <!-- HERO -->
-<section class="hero on-night">
+<section class="hero on-night meridian-hero">
+  <div class="meridian-rule" aria-hidden="true"></div>
   <svg class="hero-iso" id="iso" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
   <div class="wrap">
     <div class="hero-grid">
@@ -48,25 +75,6 @@
         <h1>Find the line<br><em>before the room does.</em><span class="thin">Four times a year, the whole map. Nothing missing.</span></h1>
       </div>
       <div>
-        <svg class="compass" viewBox="0 0 400 400" aria-hidden="true">
-          <g fill="none" stroke="#f2ede3">
-            <circle cx="200" cy="200" r="188" stroke-opacity=".14"/>
-            <circle cx="200" cy="200" r="150" stroke-opacity=".2" stroke-dasharray="2 6"/>
-            <circle cx="200" cy="200" r="110" stroke-opacity=".28"/>
-            <circle cx="200" cy="200" r="66" stroke="#b8925a" stroke-opacity=".7"/>
-            <line x1="200" y1="12" x2="200" y2="388" stroke-opacity=".12"/><line x1="12" y1="200" x2="388" y2="200" stroke-opacity=".12"/>
-          </g>
-          <g font-family="IBM Plex Mono" font-size="11" letter-spacing="3" fill="#b8925a" text-anchor="middle">
-            <text x="292" y="110">Q1</text><text x="292" y="300">Q2</text><text x="108" y="300">Q3</text><text x="108" y="110">Q4</text>
-          </g>
-          <path d="M200 0 L204 14 L218 18 L204 22 L200 36 L196 22 L182 18 L196 14 Z" fill="#d8b57c"/>
-          <g class="needle">
-            <path d="M200 58 L214 200 L200 342 L186 200 Z" fill="#f2ede3"/>
-            <path d="M200 58 L214 200 L186 200 Z" fill="#b8925a"/>
-            <path d="M200 300 L232 352 L200 336 L168 352 Z" fill="#7c2231"/>
-            <circle cx="200" cy="200" r="9" fill="#0b0f0e" stroke="#b8925a" stroke-width="2"/>
-          </g>
-        </svg>
         <p class="hero-lede">LODESTRATH is the professional house above ISOLINE. Five desks each publish one Quadrant per quarter: a signature dossier of scenarios, model readouts, dated signposts and decision prompts. Each one is built to be the most complete account of its quarter, and to be used in the boardroom.</p>
         <div class="hero-ctas">
           <a class="btn btn-brass" href="#licences">Licence the 2027 Quadrants <span class="arr">→</span></a>
@@ -449,7 +457,21 @@ function iso(id,w,h,cx,cy,n){const s=document.getElementById(id);if(!s)return;le
    const x=cx+Math.cos(a)*r*1.45*wob,y=cy+Math.sin(a)*r*wob;d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);}
   const gold=k%5===0;o+=`<path d="${d}Z" fill="none" stroke="${gold?'#b8925a':'#f2ede3'}" stroke-opacity="${gold?.38:.07}" stroke-width="${gold?1.1:1}"/>`;}
  s.innerHTML=o;}
-iso('iso',1440,900,1080,330,22);iso('iso2',1440,700,720,380,18);
+function heroMesh(id,w,h){const s=document.getElementById(id);if(!s)return;let o='';
+  const rows=30, step=32;
+  for(let j=0;j<rows;j++){
+    const y0=20+j*step; let d=''; const cols=72;
+    for(let i=0;i<=cols;i++){
+      const x=i*(w/cols);
+      const y=y0+26*Math.sin(i*0.11+j*0.47)+14*Math.cos(i*0.07-j*0.31)+7*Math.sin(i*0.23+j*0.9);
+      d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);
+    }
+    const gold=j%6===0;
+    o+=`<path d="${d}" fill="none" stroke="${gold?'#b8925a':'#f2ede3'}" stroke-opacity="${gold?.30:.075}" stroke-width="${gold?1.15:1}"/>`;
+  }
+  s.innerHTML=o;}
+heroMesh('iso',1440,900);
+iso('iso2',1440,700,720,380,18);
 </script>
 <script src="js/config.js"></script>
 <script src="js/lodestrath.js"></script>
