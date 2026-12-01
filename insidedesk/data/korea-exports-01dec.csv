@@ -1,0 +1,9 @@
+# Inside Desk chart data: korea-exports-01dec
+"# Source: Ministry of Trade, Industry and Resources (Republic of Korea), November 2026 export and import trends, published 1 Dec 2026, retrieved 1 Dec 2026 · official statistics cited with attribution"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+Computers,410.3,no,$7.13bn
+Semiconductors,264.9,no,$62.98bn
+Petroleum products,86.7,no,$6.12bn
+Petrochemicals,36.8,no,$4.26bn
+Ships,34.8,no,$2.50bn

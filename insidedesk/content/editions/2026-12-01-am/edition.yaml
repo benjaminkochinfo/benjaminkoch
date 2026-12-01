@@ -1,0 +1,56 @@
+date: "2026-12-01"
+slot: am
+published: "2026-12-01T08:30:00+01:00"   # set to the actual Berlin time when it goes live
+title: 'Doubled in a year: Korea''s chip invoices and a month of AI doubt'
+standfirst: 'South Korea''s exports rose 100.2% to a record $121.6bn in November, chips alone $62.98bn, while Wall Street closed a losing month. Also: China''s two factory surveys, Ueda''s open door to a December rise, a silent night of pension talks, Nvidia''s week on the Hill, cancer drugs nobody makes enough of, the UN on homes taken in occupied Ukraine, cheaper reinsurance after a quiet year, and two Podium vs Print pieces.'
+closing:
+  title: Before you close the tab
+  published: '2026-12-01T08:30:00+01:00'
+  habit: {text: 'Put the December deadlines that touch you in your calendar today, each with a reminder a week before: a bank form, a meter, a tax return, a prescription that needs renewing before the holidays. Then close the calendar. A deadline written down stops being a worry and becomes an appointment.', note: 'A habit, not advice.'}
+  went_right: {text: 'Delhi''s smog came back on Sunday, but one of its old sources has nearly gone quiet for the season: the CREAMS laboratory of the Indian Agricultural Research Institute counted three farm-fire events in Haryana, one in Punjab and none in Delhi that day, and farm fires contributed little to the pollution [1]. What remains, with vehicles the largest share of the PM2.5 load at 28.4%, is the part a city can act on every day [1].', note: Good news from data.}
+  sentence: Korea's chip invoices doubled while Wall Street wondered whether AI is worth it; the invoices have already been paid.
+  euros: {text: 'The temporary cut in German energy tax on petrol and diesel ends on 31 December: the rates were lowered by 14.04 cents per litre, about 17 cents including the smaller VAT share, according to the finance ministry as reported by finanzen.net [2]. Desk arithmetic: if the full 17 cents comes back at the pump, a 50-litre tank costs about €8.50 more, and a car that takes 100 litres a month about €17 a month more. Whether the cut was passed on in full, and what the price cap planned from January does, depends on suppliers and on rules not yet published [2]. Separately, Germany''s day-ahead power price for Tuesday runs from €170.28 to €273.50 per megawatt hour [3]; desk arithmetic: 17.0 to 27.4 cents per kilowatt hour before grid fees, levies, taxes and VAT.', note: Desk arithmetic on the cited figures.}
+  small_words: {term: Reinsurance renewal, text: 'Insurers buy insurance too, from reinsurers, mostly in one-year contracts. Many of those contracts start on 1 January, so December is when prices and terms for the coming year are agreed: the renewal [4]. This year buyers expect prices for property-catastrophe cover to fall by 10% or more, because losses were light and capital is plentiful [4].'}
+  sources:
+  - {n: 1, title: 'Delhi AQI ''Very Poor'' again after 15 days; stagnant winds, fog drive spike', publisher: The Indian Express, url: 'https://indianexpress.com/article/cities/delhi/delhi-aqi-very-poor-311-after-15-days-stagnant-winds-fog-10984254/', date: '30 Nov 2026, 05:25 CET'}
+  - {n: 2, title: 'Verbraucher aufgepasst: Das ändert sich ab Dezember 2026 bei Tanken, Haftung und Steuern', publisher: finanzen.net, url: 'https://www.finanzen.net/nachricht/aktien/neuerungen-und-gesetze-verbraucher-aufgepasst-das-aendert-sich-ab-dezember-2026-bei-tanken-haftung-und-steuern-00-16086072', date: 26 Nov 2026}
+  - {n: 3, title: 'Day-ahead auction prices, bidding zone DE-LU, delivery 1 Dec 2026 (data: Bundesnetzagentur | SMARD.de)', publisher: Fraunhofer ISE Energy-Charts, url: 'https://api.energy-charts.info/price?bzn=DE-LU&start=2026-12-01T00:00%2B01:00&end=2026-12-01T23:59%2B01:00', date: 'retrieved 1 Dec 2026, 05:25 CET'}
+  - {n: 4, title: 'Property cat XoL reinsurance rates expected to fall by at least 10% at 1.1 2027, reports KBW', publisher: Reinsurance News, url: 'https://www.reinsurancene.ws/property-cat-xol-reinsurance-rates-expected-to-fall-by-at-least-10-at-1-1-2027-reports-kbw/', date: 11 Sep 2026}
+articles:   # lead first, then one note per remaining desk. Rename slugs to the headline. Every desk is required.
+  - doubled-in-a-year-korea-s-121-6bn-november-and
+  - up-0-65-to-close-the-month-down-3-1-for-november
+  - 217-58-for-tuesday-germany-s-power-price-gives
+  - podium-vs-print-a-signal-of-stability-and-a
+  - the-annex-70-disconnected-in-one-way-12-in-all
+  - every-meeting-including-the-next-one-ueda-s-1-25
+  - ordinary-ledger-four-december-deadlines-that-do
+  - podium-vs-print-protect-our-geniuses-and-chips
+  - all-31-centres-short-the-cheap-cancer-drugs
+  - 6-500-homes-transferred-56-400-ownerless-the-un
+  - a-quiet-year-gets-cheaper-reinsurers-expect-cuts
+epaper:     # keep this block last; update_epaper.py edits it
+  available: "2026-12-01T06:33:00+01:00"   # when the ePaper issue goes out (morning 06:30, evening 18:30, Sunday 10:00)
+  extras:
+    - 51-6-against-49-4-china-s-two-factory-surveys
+    - 121-6bn-and-1-trillion-korea-joins-a-club-of-three
+    - kospi-up-hang-seng-tech-2-52-tuesday-s-split
+    - gold-down-0-6-to-3-605-the-dollar-near-a-20-month
+    - 90-76-for-brent-the-oil-price-notches-its-first
+    - petroleum-products-86-7-what-dear-oil-did-to
+    - we-don-t-want-this-merz-asks-kyiv-not-to-widen
+    - deregulation-over-debt-merz-defends-his-fiscal
+    - four-in-five-loneliness-and-recovery-from
+    - 31-935-readers-a-daily-book-and-fewer-lonely-days
+    - 57-4-in-chicago-92-000-forecast-for-friday-the
+    - 159-59-yen-the-dollar-parks-below-the-line
+    - from-9-december-software-counts-as-a-product
+    - 13-december-a-new-timetable-and-stable-fares
+    - from-2-december-the-eu-bans-the-tool-not-just-the
+    - tuesday-wednesday-thursday-nvidia-s-week-on-the
+    - an-mmr-vaccine-and-a-hepatitis-b-jab-in-britain-s
+    - hair-in-injectables-millions-of-doses-recalled
+    - six-months-closed-estonia-shuts-its-border-with
+    - more-specificity-zelenskyy-on-guarantees-after
+    - 0-50-to-1-25-inches-an-hour-los-angeles-under-a
+    - 311-in-delhi-stagnant-air-not-farm-fires
+  updates: []

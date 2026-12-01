@@ -1,0 +1,16 @@
+id: korea-exports-01dec
+kind: hbar
+kicker: "Geo-economics · Trade"
+title: "Korea's November: chips +264.9%, computers +410.3%"
+subtitle: "Rise in South Korea's November 2026 exports by product, % on a year earlier, with export value. Total exports rose 100.2% to a record $121.64bn. Car exports fell 2.8% (not shown)"
+unit: "%"
+label_decimals: 1
+rows:
+  - {label: "Computers", value: 410.3, note: "$7.13bn"}
+  - {label: "Semiconductors", value: 264.9, note: "$62.98bn"}
+  - {label: "Petroleum products", value: 86.7, note: "$6.12bn"}
+  - {label: "Petrochemicals", value: 36.8, note: "$4.26bn"}
+  - {label: "Ships", value: 34.8, note: "$2.50bn"}
+licence: reported
+source_line: "Ministry of Trade, Industry and Resources (Republic of Korea), November 2026 export and import trends, published 1 Dec 2026, retrieved 1 Dec 2026 · official statistics cited with attribution"
+alt: "Bar chart of the year-on-year rise in South Korea's November 2026 exports by product: computers up 410.3 percent to 7.13 billion dollars, semiconductors up 264.9 percent to 62.98 billion dollars, petroleum products up 86.7 percent to 6.12 billion dollars, petrochemicals up 36.8 percent to 4.26 billion dollars and ships up 34.8 percent to 2.50 billion dollars. Total exports rose 100.2 percent to a record 121.64 billion dollars; car exports fell 2.8 percent to 6.23 billion dollars and are not shown."
