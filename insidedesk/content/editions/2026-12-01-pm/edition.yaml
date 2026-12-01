@@ -26,29 +26,33 @@ articles:   # lead first, then one note per remaining desk. Rename slugs to the 
   - two-years-short-creon-supplies-ease-and-a-second
   - 40-missiles-by-day-a-bridge-on-the-dnipro-russia
   - 10-0-c-on-average-14-1-c-in-oberstdorf-an-autumn
-epaper:     # keep this block last; update_epaper.py edits it
-  available: "2026-12-01T18:30:00+01:00"   # when the ePaper issue goes out (morning 06:30, evening 18:30, Sunday 10:00)
+epaper:
+  available: "2026-12-01T18:30:00+01:00"
   extras:
-    - nikkei-0-47-kospi-1-21-asia-follows-the-chip
-    - 5-04-on-the-ten-year-86-50-for-wti
-    - seven-of-eight-growing-france-shrinking-fastest
-    - new-export-orders-52-5-america-s-factories-sell
-    - estonia-shuts-its-land-border-and-rutte-asks-kyiv
-    - that-s-obstruction-the-fight-over-who-questions
-    - up-to-5-8-fewer-years-free-of-depression
-    - one-flash-estimate-a-smile-and-a-frown
-    - empty-tankers-into-the-gulf-down-40-since-august
-    - a-third-cut-expected-for-arab-light-and-a-lower
-    - malta-3-0-the-netherlands-1-7-november-s-monthly
-    - unprocessed-food-5-1-the-line-that-rose
-    - ordinary-ledger-1-068-000-on-unemployment-benefit
-    - short-time-work-notified-for-23-000-people-in
-    - electronic-parts-in-short-supply-the-data-centre
-    - nebius-10-coherent-8-the-nvidia-family-rises
-    - two-winter-wards-from-1-december-south-yorkshire
-    - a-hospital-in-chernihiv-a-pharmacy-in-kharkiv
-    - 105-drones-overnight-76-downed
-    - talks-expected-before-year-end-attacks-in-the
-    - amber-for-south-wales-up-to-60mm-and-twice-that
-    - 15-16-c-at-the-start-of-december
-  updates: []
+  - nikkei-0-47-kospi-1-21-asia-follows-the-chip
+  - 5-04-on-the-ten-year-86-50-for-wti
+  - seven-of-eight-growing-france-shrinking-fastest
+  - new-export-orders-52-5-america-s-factories-sell
+  - estonia-shuts-its-land-border-and-rutte-asks-kyiv
+  - that-s-obstruction-the-fight-over-who-questions
+  - up-to-5-8-fewer-years-free-of-depression
+  - one-flash-estimate-a-smile-and-a-frown
+  - empty-tankers-into-the-gulf-down-40-since-august
+  - a-third-cut-expected-for-arab-light-and-a-lower
+  - malta-3-0-the-netherlands-1-7-november-s-monthly
+  - unprocessed-food-5-1-the-line-that-rose
+  - ordinary-ledger-1-068-000-on-unemployment-benefit
+  - short-time-work-notified-for-23-000-people-in
+  - electronic-parts-in-short-supply-the-data-centre
+  - nebius-10-coherent-8-the-nvidia-family-rises
+  - two-winter-wards-from-1-december-south-yorkshire
+  - a-hospital-in-chernihiv-a-pharmacy-in-kharkiv
+  - 105-drones-overnight-76-downed
+  - talks-expected-before-year-end-attacks-in-the
+  - amber-for-south-wales-up-to-60mm-and-twice-that
+  - 15-16-c-at-the-start-of-december
+  - plus-1-1-for-the-nasdaq-as-the-ten-year-tops-5
+  updates:
+  - time: '2026-12-01T19:35:41+01:00'
+    text: 'New York''s afternoon at 19:35: Nasdaq +1.09%, S&P 500 +0.74%, ten-year yield 5.06%, Brent $94.49; Trump calls Huang''s statement "very truthful".'
+    piece: plus-1-1-for-the-nasdaq-as-the-ten-year-tops-5
