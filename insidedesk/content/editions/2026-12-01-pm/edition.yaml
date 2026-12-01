@@ -52,7 +52,11 @@ epaper:
   - amber-for-south-wales-up-to-60mm-and-twice-that
   - 15-16-c-at-the-start-of-december
   - plus-1-1-for-the-nasdaq-as-the-ten-year-tops-5
+  - plus-1-31-at-the-bell-shares-up-the-ten-year-at-5-06
   updates:
   - time: '2026-12-01T19:35:41+01:00'
     text: 'New York''s afternoon at 19:35: Nasdaq +1.09%, S&P 500 +0.74%, ten-year yield 5.06%, Brent $94.49; Trump calls Huang''s statement "very truthful".'
     piece: plus-1-1-for-the-nasdaq-as-the-ten-year-tops-5
+  - time: '2026-12-01T22:04:33+01:00'
+    text: 'New York close: Brent $94.57 (+4.6%), Nasdaq +1.31%, ten-year 5.06%.'
+    piece: plus-1-31-at-the-bell-shares-up-the-ten-year-at-5-06
