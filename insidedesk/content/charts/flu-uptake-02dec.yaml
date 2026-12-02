@@ -1,0 +1,15 @@
+id: flu-uptake-02dec
+kind: hbar
+kicker: "Health · Winter"
+title: "Flu jab uptake below last year in four of five groups"
+subtitle: "Seasonal flu vaccine uptake in England at week 47 (to 22 Nov 2026), % of group; last season's figure for the same week in the label"
+unit: "%"
+rows:
+  - {label: "Aged 65+ (last season 69.6%)", value: 67.6, note: "UKHSA"}
+  - {label: "Aged 2 (last season 39.8%)", value: 39.2, note: "UKHSA"}
+  - {label: "Aged 3 (last season 40.3%)", value: 39.2, note: "UKHSA"}
+  - {label: "Pregnant women (last season 33.9%)", value: 34.9, note: "UKHSA"}
+  - {label: "Risk groups under 65 (last season 35.1%)", value: 34.1, note: "UKHSA"}
+licence: reported
+source_line: "UK Health Security Agency, National flu and COVID-19 surveillance report, 26 November 2026 (week 48), vaccine uptake paragraph (gov.uk), retrieved 2 Dec 2026, 05:36 CET · Open Government Licence v3.0 · Figures as published; pregnant women are the only group above last season."
+alt: "Bar chart of seasonal flu vaccine uptake in England at week 47 of 2026, per UKHSA, with last season's figure in each label. Aged 65 and over: 67.6%, against 69.6% last season. Aged 2: 39.2%, against 39.8%. Aged 3: 39.2%, against 40.3%. Pregnant women: 34.9%, against 33.9%, the only group higher than last season. Clinical risk groups aged 6 months to under 65: 34.1%, against 35.1%."
