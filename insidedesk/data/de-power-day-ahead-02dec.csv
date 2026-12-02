@@ -1,7 +1,7 @@
 # Inside Desk chart data: de-power-day-ahead-02dec
 "# Source: Bundesnetzagentur | SMARD.de day-ahead DE-LU daily averages of quarter-hourly prices, 1 Sep to 19 Nov and 22 Nov 2026 retrieved 22 Nov 2026; 20, 21 Nov retrieved 23 Nov; 23 to 25 Nov via Fraunhofer ISE Energy-Charts (data: Bundesnetzagentur | SMARD.de), retrieved 24 Nov 2026; 26 Nov retrieved 25 Nov; 27 Nov retrieved 26 Nov; 28 Nov retrieved 27 Nov; 29 Nov retrieved 29 Nov 2026, 09:19 CET; 30 Nov retrieved 30 Nov 2026, 05:26 CET; 1 Dec retrieved 1 Dec 2026, 05:25 CET; 2 Dec via Fraunhofer ISE Energy-Charts (data: Bundesnetzagentur | SMARD.de), retrieved 2 Dec 2026, 05:22 CET · CC BY 4.0"
 "# Licence: Bundesnetzagentur | SMARD.de, market data. CC BY 4.0."
-# Retrieved: 2026-12-02T06:30+01:00
+# Retrieved: 2026-12-02T08:30+01:00
 date,dayahead
 2026-09-01,143.8
 2026-09-02,163.74
