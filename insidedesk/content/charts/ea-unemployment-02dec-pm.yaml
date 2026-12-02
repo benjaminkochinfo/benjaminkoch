@@ -1,0 +1,66 @@
+id: ea-unemployment-02dec-pm
+kind: line
+kicker: "Money · Jobs"
+title: "Euro area jobless rate 6.6%, up from 6.3% a year ago"
+subtitle: "Unemployment rate, % of the labour force, seasonally adjusted, January 2025 to October 2026. Euro area of 21 countries and Germany (ILO definition)"
+unit: "%"
+label_decimals: 1
+start: "2025-01-01"
+series:
+  - key: ea
+    label: "Euro area (EA21)"
+    source:
+      type: static
+      values:
+        - ["2025-01-01", 6.3]
+        - ["2025-02-01", 6.3]
+        - ["2025-03-01", 6.3]
+        - ["2025-04-01", 6.3]
+        - ["2025-05-01", 6.3]
+        - ["2025-06-01", 6.3]
+        - ["2025-07-01", 6.3]
+        - ["2025-08-01", 6.3]
+        - ["2025-09-01", 6.3]
+        - ["2025-10-01", 6.3]
+        - ["2025-11-01", 6.3]
+        - ["2025-12-01", 6.3]
+        - ["2026-01-01", 6.3]
+        - ["2026-02-01", 6.4]
+        - ["2026-03-01", 6.4]
+        - ["2026-04-01", 6.4]
+        - ["2026-05-01", 6.4]
+        - ["2026-06-01", 6.4]
+        - ["2026-07-01", 6.5]
+        - ["2026-08-01", 6.5]
+        - ["2026-09-01", 6.5]
+        - ["2026-10-01", 6.6]
+  - key: de
+    label: "Germany"
+    source:
+      type: static
+      values:
+        - ["2025-01-01", 3.5]
+        - ["2025-02-01", 3.6]
+        - ["2025-03-01", 3.6]
+        - ["2025-04-01", 3.7]
+        - ["2025-05-01", 3.7]
+        - ["2025-06-01", 3.7]
+        - ["2025-07-01", 3.7]
+        - ["2025-08-01", 3.8]
+        - ["2025-09-01", 3.8]
+        - ["2025-10-01", 3.8]
+        - ["2025-11-01", 3.9]
+        - ["2025-12-01", 3.9]
+        - ["2026-01-01", 3.9]
+        - ["2026-02-01", 3.9]
+        - ["2026-03-01", 3.9]
+        - ["2026-04-01", 3.9]
+        - ["2026-05-01", 4.0]
+        - ["2026-06-01", 4.0]
+        - ["2026-07-01", 4.0]
+        - ["2026-08-01", 4.0]
+        - ["2026-09-01", 4.1]
+        - ["2026-10-01", 4.1]
+licence: eurostat
+source_line: "Eurostat, une_rt_m (monthly unemployment, seasonally adjusted), dataset updated 2 Dec 2026 11:00 CET, and euro indicators release 'Euro area unemployment at 6.6%', 2 Dec 2026; retrieved 2 Dec 2026, 17:28 CET · CC BY 4.0"
+alt: "Line chart of the seasonally adjusted unemployment rate from January 2025 to October 2026, per Eurostat. The euro area rate held at 6.3 percent through January 2026, was 6.4 percent from February to June, 6.5 percent from July to September and 6.6 percent in October 2026. Germany's rate rose from 3.5 percent in January 2025 to 3.8 percent in October 2025, 4.0 percent in mid-2026 and 4.1 percent in September and October 2026."
