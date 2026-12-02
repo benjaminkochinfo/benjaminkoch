@@ -54,7 +54,13 @@ epaper:
   - dormant-in-poor-shape-the-black-sea-s-winter-wheat
   - rain-for-the-delta-and-deficits-too-large-to-fill
   - plus-0-76-for-the-dow-minus-2-5-for-nvidia-new-york
+  - minus-3-at-the-bell-for-nvidia-and-the-s-p-500
   updates:
   - time: '2026-12-02T19:36:48+01:00'
     text: 'New York''s afternoon at 19:36: Dow +0.76%, Nasdaq -0.38%, Nvidia -2.5% after Huang''s testimony; ten-year 5.07%, Brent $95.04.'
     piece: plus-0-76-for-the-dow-minus-2-5-for-nvidia-new-york
+  - time: '2026-12-02T22:01:25+01:00'
+    text: 'New York''s close at 22:00: Nvidia -3.00% at cd /workspace && ./insidedesk-update-2145pm-02dec.sh minus-3-at-the-bell-for-nvidia-and-the-s-p-500 "New York''s close at 22:00: Nvidia -3.00% at
+      $151.72, S&P 500 -0.04%, Nasdaq -0.45%, Dow +0.63%; ten-year 5.08%." "Minus 3% at the bell for Nvidia" > insidedesk-update-2145pm-02dec.log 2>&1; tail -30 insidedesk-update-2145pm-02dec.log51.72,
+      S&P 500 -0.04%, Nasdaq -0.45%, Dow +0.63%; ten-year 5.08%.'
+    piece: minus-3-at-the-bell-for-nvidia-and-the-s-p-500
