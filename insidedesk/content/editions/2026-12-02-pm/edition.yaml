@@ -28,29 +28,33 @@ articles:   # lead first, then one note per remaining desk. Rename slugs to the 
   - the-annex-from-26-2-to-38-0-in-a-decade-of
   - ordinary-ledger-10-to-15-off-and-enough-is-enough
   - loss-ratio-above-100-el-ni-o-s-bill-reaches-india
-epaper:     # keep this block last; update_epaper.py edits it
-  available: "2026-12-02T18:30:00+01:00"   # when the ePaper issue goes out (morning 06:30, evening 18:30, Sunday 10:00)
+epaper:
+  available: "2026-12-02T18:30:00+01:00"
   extras:
-    - france-368-the-netherlands-532-one-auction-four
-    - 96-06-for-brent-as-two-more-tankers-hit-mines
-    - 76-000-private-jobs-in-america-with-pay-up-3-3
-    - 15-7-of-young-people-out-of-work-in-the-euro-area
-    - plus-4-51-in-a-week-minus-2-35-in-a-month
-    - siemens-energy-14-33-in-a-week-rheinmetall-50-92
-    - ambiguity-by-design-rutte-on-russia-s-red-lines
-    - from-12-00-on-5-january-when-the-fuel-cap-starts
-    - 852-drones-in-one-night-by-moscow-s-count
-    - from-8bn-to-3bn-ukraine-s-unfulfilled-pledges
-    - 34-4bn-india-s-shrinking-surplus-with-america
-    - boarding-the-shadow-fleet-a-friday-meeting-s
-    - ten-times-the-compute-trainium4-ahead-of-its-own
-    - 180-000-customers-and-11-8bn-saved-graviton-s
-    - dolutegravir-or-bictegravir-new-us-guidance-on
-    - two-doses-not-one-the-measles-message
-    - one-in-five-young-new-zealanders-in-high-distress
-    - 42-04-the-share-with-need-who-got-care
-    - job-changers-4-8-stayers-3-0-america-s-pay-gap
-    - an-email-instead-of-a-lawyer-geb-udetyp-e-s-small
-    - dormant-in-poor-shape-the-black-sea-s-winter-wheat
-    - rain-for-the-delta-and-deficits-too-large-to-fill
-  updates: []
+  - france-368-the-netherlands-532-one-auction-four
+  - 96-06-for-brent-as-two-more-tankers-hit-mines
+  - 76-000-private-jobs-in-america-with-pay-up-3-3
+  - 15-7-of-young-people-out-of-work-in-the-euro-area
+  - plus-4-51-in-a-week-minus-2-35-in-a-month
+  - siemens-energy-14-33-in-a-week-rheinmetall-50-92
+  - ambiguity-by-design-rutte-on-russia-s-red-lines
+  - from-12-00-on-5-january-when-the-fuel-cap-starts
+  - 852-drones-in-one-night-by-moscow-s-count
+  - from-8bn-to-3bn-ukraine-s-unfulfilled-pledges
+  - 34-4bn-india-s-shrinking-surplus-with-america
+  - boarding-the-shadow-fleet-a-friday-meeting-s
+  - ten-times-the-compute-trainium4-ahead-of-its-own
+  - 180-000-customers-and-11-8bn-saved-graviton-s
+  - dolutegravir-or-bictegravir-new-us-guidance-on
+  - two-doses-not-one-the-measles-message
+  - one-in-five-young-new-zealanders-in-high-distress
+  - 42-04-the-share-with-need-who-got-care
+  - job-changers-4-8-stayers-3-0-america-s-pay-gap
+  - an-email-instead-of-a-lawyer-geb-udetyp-e-s-small
+  - dormant-in-poor-shape-the-black-sea-s-winter-wheat
+  - rain-for-the-delta-and-deficits-too-large-to-fill
+  - plus-0-76-for-the-dow-minus-2-5-for-nvidia-new-york
+  updates:
+  - time: '2026-12-02T19:36:48+01:00'
+    text: 'New York''s afternoon at 19:36: Dow +0.76%, Nasdaq -0.38%, Nvidia -2.5% after Huang''s testimony; ten-year 5.07%, Brent $95.04.'
+    piece: plus-0-76-for-the-dow-minus-2-5-for-nvidia-new-york
