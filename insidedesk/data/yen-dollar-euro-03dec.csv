@@ -1,7 +1,7 @@
 # Inside Desk chart data: yen-dollar-euro-03dec
 "# Source: ECB Data Portal, EXR.D.JPY.EUR.SP00.A and EXR.D.USD.EUR.SP00.A, ECB reference rates (14:15 CET), 2 Jan to 2 Dec 2026, retrieved 3 Dec 2026, 05:40 CET · yen per dollar is desk arithmetic (JPY/EUR divided by USD/EUR), not an official ECB rate · reuse permitted with source acknowledgement"
 # Licence: European Central Bank Data Portal. Reuse permitted with source acknowledgement.
-# Retrieved: 2026-12-03T06:32+01:00
+# Retrieved: 2026-12-03T08:34+01:00
 date,jpyeur,jpyusd
 2026-01-02,183.94,156.93
 2026-01-05,182.93,156.83
