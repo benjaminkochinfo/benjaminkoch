@@ -43,7 +43,11 @@ epaper:
   - freezing-rain-in-poland-cold-in-austria-winter-s
   - wales-dries-out-after-wednesday-s-rain
   - minus-12-9-for-bitcoin-plus-15-for-the-guards
+  - plus-0-34-for-the-nasdaq-minus-0-68-for-nvidia
   updates:
   - time: '2026-12-03T19:38:04+01:00'
     text: 'Code scare at 19:37: bitcoin -12.9% at $51,964, Palo Alto +15.4%, Cloudflare +14.6% after the NSA''s cryptography warning; S&P 500 -0.09%.'
     piece: minus-12-9-for-bitcoin-plus-15-for-the-guards
+  - time: '2026-12-03T22:01:59+01:00'
+    text: 'New York close at 22:01: Nasdaq +0.34%, S&P 500 +0.06%, Dow -0.20%; Nvidia -0.68% after Huang''s Senate hearing; bitcoin -11.9%.'
+    piece: plus-0-34-for-the-nasdaq-minus-0-68-for-nvidia
