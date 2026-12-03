@@ -18,6 +18,32 @@ closing:
   - {n: 4, title: 'Kreise: Bei Energiepaket droht Hängepartie - noch ''Beratungsbedarf'' in Union (dpa-AFX)', publisher: finanznachrichten.de, url: 'https://www.finanznachrichten.de/nachrichten-2026-12/70298544-kreise-bei-energiepaket-droht-haengepartie-noch-beratungsbedarf-in-union-016.htm', date: '3 Dec 2026, 16:30 CET'}
 articles: [four-weeks-to-the-deadline-the-energy-law-stalls, podium-vs-print-quickly-in-seven-days-from-autum, plus-0-04-at-the-close-frankfurt-flat-chips-up-s, 1-0827-for-a-euro-twenty-months-back-in-eleven, 6-7-billion-for-space-a-weapons-package-and-a-de, the-annex-32-felt-worse-while-they-waited, busy-but-not-hiring-three-service-economies-one, plus-0-5-minus-2-1-the-shop-till-before-christma, know-your-customer-the-rule-that-moves-nvidia-s, a-damaged-fa-ade-in-kyiv-a-summons-in-berlin, 68-9-million-tonnes-in-an-el-ni-o-year-australia]
 epaper:
-  available: '2026-12-03T18:30:00+01:00'
-  extras: [550-a-day-against-100-flu-in-south-east-england, rsv-vaccine-for-younger-adults-in-canada, 1-7-billion-in-the-order-book-alstom-s-4-3-day, minus-1-6-for-sap-a-forecast-travels, 270-5-million-barrels-america-s-reserve-at-its-l, above-80-of-pre-war-flows-and-still-a-higher-flo, 5-75-on-friday-india-s-central-bank-and-a-7-9-qu, 3-7-below-the-3-9-expected, ready-to-govern-with-the-cdu-the-spd-and-the-lef, reiche-respects-the-need-for-consultation, 75-doing-well-one-in-five-in-high-distress-new-z, screened-twice-a-year-malaysia-s-primary-schools, 55-more-tickets-for-under-12s-china-s-autumn-sch, 3-of-firms-raised-fees, a-margin-cap-not-a-price-cap-the-consumer-lobby, 262-for-presents, 2029-or-later-rapidus-moves-part-of-its-2-nanome, tesla-drops-its-ai4-5-car-chip-a-report-says, budgets-for-2026-and-2027-after-five-years-of-st, prepared-for-the-winter-nato-s-ministers-on-ukra, freezing-rain-in-poland-cold-in-austria-winter-s, wales-dries-out-after-wednesday-s-rain]
-  updates: []
+  available: "2026-12-03T18:30:00+01:00"
+  extras:
+  - 550-a-day-against-100-flu-in-south-east-england
+  - rsv-vaccine-for-younger-adults-in-canada
+  - 1-7-billion-in-the-order-book-alstom-s-4-3-day
+  - minus-1-6-for-sap-a-forecast-travels
+  - 270-5-million-barrels-america-s-reserve-at-its-l
+  - above-80-of-pre-war-flows-and-still-a-higher-flo
+  - 5-75-on-friday-india-s-central-bank-and-a-7-9-qu
+  - 3-7-below-the-3-9-expected
+  - ready-to-govern-with-the-cdu-the-spd-and-the-lef
+  - reiche-respects-the-need-for-consultation
+  - 75-doing-well-one-in-five-in-high-distress-new-z
+  - screened-twice-a-year-malaysia-s-primary-schools
+  - 55-more-tickets-for-under-12s-china-s-autumn-sch
+  - 3-of-firms-raised-fees
+  - a-margin-cap-not-a-price-cap-the-consumer-lobby
+  - 262-for-presents
+  - 2029-or-later-rapidus-moves-part-of-its-2-nanome
+  - tesla-drops-its-ai4-5-car-chip-a-report-says
+  - budgets-for-2026-and-2027-after-five-years-of-st
+  - prepared-for-the-winter-nato-s-ministers-on-ukra
+  - freezing-rain-in-poland-cold-in-austria-winter-s
+  - wales-dries-out-after-wednesday-s-rain
+  - minus-12-9-for-bitcoin-plus-15-for-the-guards
+  updates:
+  - time: '2026-12-03T19:38:04+01:00'
+    text: 'Code scare at 19:37: bitcoin -12.9% at $51,964, Palo Alto +15.4%, Cloudflare +14.6% after the NSA''s cryptography warning; S&P 500 -0.09%.'
+    piece: minus-12-9-for-bitcoin-plus-15-for-the-guards
