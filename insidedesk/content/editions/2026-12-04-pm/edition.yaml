@@ -58,7 +58,7 @@ articles:
 - podium-vs-print-i-don-t-know-why-that-would-be
 - 756-million-in-the-mud-ventura-s-flood-counted
 epaper:
-  available: '2026-12-04T18:30:00+01:00'
+  available: "2026-12-04T18:30:00+01:00"
   extras:
   - rheinmetall-up-4-8-on-a-training-ammunition
   - plus-26-for-singulus-elon-s-shop-for-solar-tools
@@ -82,3 +82,8 @@ epaper:
   - infineon-down-2-8-as-ai-winners-take-profits
   - 3-2-for-the-world-1-0-for-the-euro-area
   - 1-0-for-germany-in-2027
+  - minus-2-29-for-the-nasdaq-under-50-000-for-bitcoin
+  updates:
+  - time: '2026-12-04T19:30:31+01:00'
+    text: 'Markets: New York''s Friday afternoon added'
+    piece: minus-2-29-for-the-nasdaq-under-50-000-for-bitcoin
