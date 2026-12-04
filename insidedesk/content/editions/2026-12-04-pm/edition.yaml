@@ -1,0 +1,84 @@
+date: '2026-12-04'
+slot: pm
+published: '2026-12-04T18:30:00+01:00'
+title: 'Minus 6,000 jobs, a rate of 4%: read the whole table'
+standfirst: 'America''s payrolls fell in November while unemployment dropped, because the labour force shrank. Also: the euro at $1.0801, Saturday''s power at €272.44 and Ventura''s $756 million flood bill.'
+closing:
+  title: Before you close the tab
+  published: '2026-12-04T18:30:00+01:00'
+  habit:
+    text: Before the weekend is out, write December's household jobs on one sheet of paper, presents, cards, food, travel, and put it where everyone can see it. Then let someone else tick the first item. You are not dividing chores; you are moving the list out of one head and onto the fridge.
+    note: A habit, not advice.
+  went_right:
+    text: The NHS in England has delivered a record 17.4 million flu vaccinations this autumn and winter, 1.2 million more than a year ago, and ambulance handovers are only about two minutes slower despite record flu admissions [1]. In the United States the broad underemployment rate fell 0.4 points to 7.5%, its lowest since January 2025 [2].
+    note: Good news from data.
+  sentence: America lost 6,000 jobs and its unemployment rate still fell, because 178,000 people stopped looking, which is why you read the whole table and not just the headline.
+  euros:
+    text: 'The ECB fixed the euro at $1.0801 on Friday, against $1.1974 on 28 January [3]; desk arithmetic: a $100 purchase costs about €92.58 now against €83.51 at the January peak. Saturday''s German day-ahead power price averages €272.44 a megawatt hour, with quarter-hours from €229.55 to €347.95 [4]. Desk arithmetic: about 27.2 cents a kilowatt hour wholesale, before grid fees, levies, taxes and VAT; 10 kWh would cost about €2.30 at the cheapest quarter-hour and €3.48 at the dearest, against about €4.91 for the same 10 kWh at Friday''s average of €490.98 [5].'
+    note: Desk arithmetic on the cited figures.
+  small_words:
+    term: Participation rate
+    text: The share of working-age people who are either in work or actively looking for it. When people stop looking, they leave the labour force, so the unemployment rate can fall even when jobs do not grow. In November the US participation rate slipped 0.1 points to 61.8% [2].
+  sources:
+  - n: 1
+    title: Early flu surge sees record cases as NHS urges people to get vaccinated
+    publisher: NHS England
+    url: https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/
+    date: 3 Dec 2026
+  - n: 2
+    title: Jobs market hits the brakes with ‘shocking’ 6,000 drop in November, clouding the picture for the Fed
+    publisher: CNBC
+    url: https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
+    date: 4 Dec 2026, 14:30 CET
+  - n: 3
+    title: ECB reference exchange rate, US dollar/Euro (EXR.D.USD.EUR.SP00.A)
+    publisher: European Central Bank Data Portal
+    url: https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A
+    date: retrieved 4 Dec 2026, 17:26 CET
+  - n: 4
+    title: 'Day-ahead auction prices, bidding zone DE-LU, delivery 5 Dec 2026 (data: Bundesnetzagentur | SMARD.de)'
+    publisher: Fraunhofer ISE Energy-Charts
+    url: https://api.energy-charts.info/price?bzn=DE-LU&start=2026-12-05T00:00%2B01:00&end=2026-12-05T23:59%2B01:00
+    date: retrieved 4 Dec 2026, 17:26 CET
+  - n: 5
+    title: 'Day-ahead auction prices, bidding zone DE-LU, delivery 4 Dec 2026 (data: Bundesnetzagentur | SMARD.de)'
+    publisher: Fraunhofer ISE Energy-Charts
+    url: https://api.energy-charts.info/price?bzn=DE-LU&start=2026-12-04T00:00%2B01:00&end=2026-12-04T23:59%2B01:00
+    date: retrieved 3 Dec 2026, 17:32 CET
+articles:
+- minus-6-000-jobs-a-rate-of-4-read-the-whole
+- the-annex-107-pages-a-20-plan-and-a-40
+- 3-539-stays-capped-by-grade-the-care-reform-s
+- mental-load-then-stress-then-more-load-christmas
+- 272-44-on-saturday-after-490-98-the-weekend
+- 1-0801-the-euro-s-lowest-fix-since-april-2025
+- plus-0-5-in-the-month-minus-2-0-in-the-year
+- real-harm-and-a-stalled-plan-ai-audited-by-the
+- 3-834-beds-a-day-england-s-flu-arrives-early
+- podium-vs-print-i-don-t-know-why-that-would-be
+- 756-million-in-the-mud-ventura-s-flood-counted
+epaper:
+  available: '2026-12-04T18:30:00+01:00'
+  extras:
+  - rheinmetall-up-4-8-on-a-training-ammunition
+  - plus-26-for-singulus-elon-s-shop-for-solar-tools
+  - wages-up-3-on-the-year-0-2-in-the-month
+  - prices-on-thursday-the-decision-on-wednesday
+  - hungary-plans-to-quit-russian-gas-by-november
+  - 10-billion-for-russian-lng-in-eleven-months
+  - fewer-than-11-000-relocations-for-2027
+  - berlin-s-idea-ukraine-aid-from-the-budget-s
+  - 34-of-young-americans-have-asked-a-chatbot-for
+  - 64-have-gone-off-a-partner-suddenly
+  - 1-886-covid-patients-against-825
+  - plus-17-000-in-health-care-again
+  - 1-79-billion-for-samp-t-drones-and-pioruns
+  - first-boarding-of-a-shadow-fleet-tanker-by-an-eu
+  - frost-then-a-cold-peak-on-tuesday
+  - two-mild-days-then-cold-again-in-greece
+  - minus-6-1-at-the-pump
+  - 27-4-weeks-the-long-wait-for-a-job
+  - nvidia-three-times-as-powerful-huawei-chosen
+  - infineon-down-2-8-as-ai-winners-take-profits
+  - 3-2-for-the-world-1-0-for-the-euro-area
+  - 1-0-for-germany-in-2027

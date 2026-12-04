@@ -1,0 +1,63 @@
+id: us-payrolls-04dec-pm
+kind: line
+kicker: Markets · US jobs
+title: Minus 6,000 in November, after plus 144,000
+subtitle: US nonfarm payrolls, monthly change in thousands, seasonally adjusted, Jan 2025 to Nov 2026 (Oct and Nov preliminary)
+unit: ''
+label_decimals: 0
+start: '2025-01-01'
+series:
+- key: payrolls
+  label: Change in payrolls, thousands
+  source:
+    type: static
+    values:
+    - - '2025-01-01'
+      - -48
+    - - '2025-02-01'
+      - 42
+    - - '2025-03-01'
+      - 67
+    - - '2025-04-01'
+      - 108
+    - - '2025-05-01'
+      - 13
+    - - '2025-06-01'
+      - -20
+    - - '2025-07-01'
+      - 64
+    - - '2025-08-01'
+      - -70
+    - - '2025-09-01'
+      - 76
+    - - '2025-10-01'
+      - -140
+    - - '2025-11-01'
+      - 41
+    - - '2025-12-01'
+      - -17
+    - - '2026-01-01'
+      - 160
+    - - '2026-02-01'
+      - -156
+    - - '2026-03-01'
+      - 214
+    - - '2026-04-01'
+      - 148
+    - - '2026-05-01'
+      - 63
+    - - '2026-06-01'
+      - 31
+    - - '2026-07-01'
+      - -10
+    - - '2026-08-01'
+      - 186
+    - - '2026-09-01'
+      - 3
+    - - '2026-10-01'
+      - 144
+    - - '2026-11-01'
+      - -6
+licence: bls
+source_line: U.S. Bureau of Labor Statistics, CES series CES0000000001 (total nonfarm, SA), monthly changes computed from levels, retrieved 4 Dec 2026, 17:26 CET · public domain
+alt: 'Line chart of the monthly change in US nonfarm payrolls, in thousands, from January 2025 to November 2026. The changes swing between losses and gains: minus 140,000 in October 2025, minus 156,000 in February 2026, plus 214,000 in March 2026 and plus 186,000 in August 2026. September 2026 shows plus 3,000, October plus 144,000 and November minus 6,000, the latest two months preliminary. Changes are computed from the published seasonally adjusted levels.'
