@@ -83,7 +83,11 @@ epaper:
   - 3-2-for-the-world-1-0-for-the-euro-area
   - 1-0-for-germany-in-2027
   - minus-2-29-for-the-nasdaq-under-50-000-for-bitcoin
+  - minus-7-81-for-nvidia-its-10-q-still-unfiled
   updates:
   - time: '2026-12-04T19:30:31+01:00'
     text: 'Markets: New York''s Friday afternoon added'
     piece: minus-2-29-for-the-nasdaq-under-50-000-for-bitcoin
+  - time: '2026-12-04T22:02:01+01:00'
+    text: 'Tech: Nvidia and the Nasdaq at the bell added'
+    piece: minus-7-81-for-nvidia-its-10-q-still-unfiled
