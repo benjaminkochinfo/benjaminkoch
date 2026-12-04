@@ -1,7 +1,7 @@
 # Inside Desk chart data: ea-ppi-oct-04dec
 "# Source: Eurostat, sts_inppd_m (producer prices in industry, domestic market, not seasonally adjusted), dataset updated 3 Dec 2026 11:00 CET, and euro indicators release 'Industrial producer prices up by 1.7% in both the euro area and the EU', 3 Dec 2026; retrieved 4 Dec 2026, 05:18 CET · CC BY 4.0"
 # Licence: Eurostat. Reuse authorised under CC BY 4.0 (Commission Decision 2011/833/EU).
-# Retrieved: 2026-12-04T06:30+01:00
+# Retrieved: 2026-12-04T08:30+01:00
 date,total,energy
 2024-01-01,-7.8,-20.0
 2024-02-01,-8.3,-21.2

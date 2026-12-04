@@ -1,7 +1,7 @@
 # Inside Desk chart data: de-power-vs-2025-04dec
 "# Source: Bundesnetzagentur | SMARD.de day-ahead auction results, bidding zone DE-LU, daily averages of quarter-hourly (2025: hourly and quarter-hourly) prices, via Fraunhofer ISE Energy-Charts API; 1 Sep to 4 Dec 2026 and 1 Sep to 4 Dec 2025 retrieved 4 Dec 2026, 05:20 CET. The 2025 values are plotted on the same calendar day of 2026 · CC BY 4.0"
 "# Licence: Bundesnetzagentur | SMARD.de, market data. CC BY 4.0."
-# Retrieved: 2026-12-04T06:30+01:00
+# Retrieved: 2026-12-04T08:30+01:00
 date,y2026,y2025
 2026-09-01,143.8,101.46
 2026-09-02,163.73,122.09
