@@ -1,0 +1,19 @@
+id: sp500-week-04dec
+kind: hbar
+kicker: Markets · The week
+title: 'S&P 500: +1.49% to Thursday, -1.47% on Friday'
+subtitle: 'S&P 500 percentage change, week of 30 Nov to 4 Dec 2026: Monday to Thursday against the previous Friday, Friday alone, and the whole week'
+unit: '%'
+label_decimals: 2
+rows:
+- label: Mon to Thu (7,405.98 vs 7,297.49)
+  value: 1.49
+  derived: true
+  note: desk arithmetic
+- label: Friday 4 Dec (to 7,297.07)
+  value: -1.47
+- label: Whole week
+  value: -0.01
+licence: reported
+source_line: S&P 500 closes of 27 Nov, 3 Dec and 4 Dec 2026 as reported by Swingfolio and Saam Capital · Monday to Thursday computed by Inside Desk · retrieved 6 Dec 2026, 09:30 CET
+alt: Bar chart of S&P 500 moves in the week to Friday 4 December 2026. From the previous Friday to Thursday the index rose 1.49 percent, to 7,405.98. On Friday it fell 1.47 percent, to 7,297.07. Over the whole week it was down 0.01 percent.

@@ -1,0 +1,80 @@
+date: '2026-12-06'
+slot: sun
+published: '2026-12-06T10:00:00+01:00'
+title: 'Flat on the scoreboard, minus 6,000 on the payroll: a week of round trips'
+standfirst: 'The S&P 500 finished the week 0.42 of a point below where it started, after climbing 1.49% and giving it all back on Friday. Also this Sunday: a forecast against a print, a 105-page tariff notice with no start date, a pension compromise told in months, a week of power prices, two burnout numbers, a late filing, shelters without bunkers, and a flood counted by the acre.'
+closing:
+  title: Before you close the tab
+  published: '2026-12-06T10:00:00+01:00'
+  habit:
+    text: 'Tonight, find the last three letters or emails from institutions you pay: the energy supplier, the insurer, the health fund. Read the one figure on each that decides next month''s cost, and write it on a single sheet with the date it changes. Ten minutes, once. The point is not to optimise anything; it is to know, before the invoice arrives, which numbers are yours.'
+    note: A habit, not advice.
+  went_right:
+    text: On Thursday the US drug regulator tentatively approved the first generic version of the twice-yearly HIV prevention injection lenacapavir, which gives six months of protection per dose [1]. Its maker, Dr Reddy's, has pledged to sell it at $40 per person per year in 120 low- and middle-income countries, and more than 125,000 people in 10 African countries have already started receiving the drug through early-access efforts [1]. The generic is expected to be broadly available in 2027, and uptake will depend on national approvals, supply and clinics able to give the injections [1]. A patent-era medicine becoming a commodity is the dull, good ending.
+  sentence: The shares went nowhere in a hurry, the power price rode a lift and came back down, and every figure that mattered came from someone with a dull job and a deadline.
+  euros:
+    text: 'Sunday''s German day-ahead power price averages €259.25 a megawatt hour, about 25.9 cents a kilowatt hour before grid fees, taxes and margins [2]. Desk arithmetic: a household on a dynamic tariff that uses 8 kWh today pays about €2.07 for the energy part at that average, against about €1.52 at last Sunday''s €190.01 [2]. Thursday''s average, €558.05, would have made the same 8 kWh cost about €4.46 [2]. On a fixed tariff, none of this changes your bill this month.'
+    note: Desk arithmetic on the cited figures.
+  small_words:
+    term: Material weakness
+    text: A phrase from company accounts for a flaw in the internal controls over financial reporting that is serious enough that a significant error might not be prevented or caught in time. Nvidia used the plural in the filing it delayed on Friday, citing its controls over its Taiwanese operations [3]. It is not a finding of fraud. It is the checking machinery saying, in writing, that it needs repair.
+  sources:
+  - n: 1
+    title: FDA Approves First Generic Injectable Lenacapavir for HIV Prevention
+    publisher: JAMA (doi:10.1001/jama.2026.24057)
+    url: https://jamanetwork.com/journals/jama/fullarticle/2857766
+    date: online 4 Dec 2026
+  - n: 2
+    title: Day-ahead auction prices DE-LU, delivery days 1 Sep to 6 Dec 2026
+    publisher: 'Fraunhofer ISE Energy-Charts (data: Bundesnetzagentur | SMARD.de)'
+    url: https://api.energy-charts.info/price?bzn=DE-LU&start=2026-09-01&end=2026-12-07
+    date: retrieved 6 Dec 2026, 09:27 CET
+  - n: 3
+    title: Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang's DC testimony
+    publisher: Semafor (Rohan Goswami)
+    url: https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony
+    date: updated 4 Dec 2026, 17:39 ET
+articles:
+- the-sunday-long-read-plus-1-49-by-thursday-minus
+- podium-vs-print-the-peak-early-next-year-and-3-7
+- 105-pages-no-start-date-washington-s-15-tariff-n
+- the-sunday-sequence-24-18-12-months-and-a-cabine
+- 558-on-thursday-259-today-a-week-of-power-prices
+- the-annex-57-and-29-two-burnout-numbers-in-one-w
+- ordinary-ledger-plus-0-4-at-the-till-6-6-without
+- material-weaknesses-the-filing-nvidia-did-not-fi
+- 2026-2648-the-eu-s-medicine-law-with-shortage-pl
+- 85-agenda-items-226th-session-shelters-without-n
+- 756-million-in-the-mud-and-no-crop-insurance-for
+epaper:
+  available: '2026-12-06T10:00:00+01:00'
+  spread_chars: 1400
+  extras:
+  - 25-917-for-the-dax-42-of-50-in-the-mdax-frankfur
+  - scorecard-what-friday-s-evening-edition-said-che
+  - wednesday-14-00-new-york-a-quarter-point-and-wha
+  - two-committees-on-17-december-both-expected-to-r
+  - up-to-50-on-steel-15-proposed-on-the-rest-what-b
+  - up-to-20-on-most-chinese-goods-40-if-talks-fail
+  - 317-to-260-555-9-billion-the-budget-that-frames
+  - pflege-a-savings-law-before-christmas-and-applic
+  - 72-at-least-sometimes-the-thermometer-behind-the
+  - no-action-is-taken-nearly-half-of-burned-out-sta
+  - 48-43-full-61-89-in-europe-germany-s-gas-buffer
+  - 45-5-of-eu-electricity-from-renewables-in-the-fi
+  - 6-6-in-october-11-6-million-out-of-work-in-the-e
+  - plus-5-0-for-local-transport-minus-2-5-for-long
+  - 14-in-a-day-for-palo-alto-after-the-nsa-s-warnin
+  - about-50-billion-annualised-what-the-openai-repo
+  - the-first-mrna-flu-shot-canada-approves-it-for-t
+  - one-dose-for-adults-from-18-rsv-advice-for-the-i
+  - fully-aligned-a-date-for-talks-asked-of-moscow
+  - three-months-of-basics-drones-included-the-bunde
+  - december-10-when-crop-insurance-cover-for-harves
+  - 97-of-the-corn-is-in-the-corn-belt-s-best-window
+  - 40-a-person-a-year-the-generic-that-makes-hiv-pr
+  - the-antiseptic-shelf-a-chlorhexidine-shortage-ma
+  - energy-inflation-18-1-gas-stores-at-a-13-year-lo
+  - 1-0801-the-euro-s-reference-rate-and-a-dip-under
+  - evotec-16-8-salzgitter-12-5-the-week-s-winners-a
+  updates: []
