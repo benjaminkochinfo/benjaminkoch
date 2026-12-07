@@ -16,6 +16,32 @@ closing:
   - {n: 2, title: Niedriglohnanteil im Branchenvergleich im Gastgewerbe am höchsten (Pressemitteilung Nr. 425), publisher: Statistisches Bundesamt (Destatis), url: 'https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_425_623.html', date: 7 Dec 2026}
 articles: [13-on-low-pay-down-from-16-the-payslip-moved-fir, plus-56-in-a-week-vaccines-in-foreign-packs-swed, minus-0-16-at-the-bell-frankfurt-shrugs-off-orde, 9-456-billion-to-try-again-the-north-sea-s-2-gw, a-rise-on-wednesday-prices-on-thursday-the-fed-s, podium-vs-print-a-historic-chance-and-twelve-vot, the-annex-46-use-a-chatbot-77-want-it-tested-fir, 0-4-growth-0-4-points-from-the-stockroom, terminated-discussions-tesla-and-spacex-stay-two, 766-billion-a-record-the-arms-industry-s-order-b, 5-740-hectares-under-hail-jeju-s-citrus-in-decem]
 epaper:
-  available: '2026-12-07T18:30:00+01:00'
-  extras: [flu-cases-doubled-in-a-month-vaccines-sold-out-i, two-of-ten-prescribed-medicines-in-stock, minus-1-5-for-the-nasdaq-by-late-morning-minus-8, minus-8-6-for-machinery-orders-plus-30-6-for-met, same-quotas-into-2027-cheaper-crude-for-asia, 500-million-for-hydrogen-after-eight-projects-wa, 176-6-million-at-work-in-the-euro-area-unchanged, 5-01-on-ten-years-the-day-before-the-fed-meets, a-no-on-the-ballot-in-magdeburg, scheer-against-reiche-the-energy-compromise-slow, 48-in-big-cities-14-in-small-towns-the-hunt-for, doing-well-and-lonely-rotterdam-s-students, cautious-optimism-in-beijing, 234-million-people-in-need-next-year, 2-670-road-deaths-down-from-2-832, flixtrain-tickets-sold-at-deutsche-bahn-s-counte, plus-115-for-anduril-67-for-palantir-ai-joins-th, ai-cannot-replace-a-lawyer-a-court-rules, no-concrete-agreements-before-the-new-year-the-k, six-tankers-in-48-hours-off-the-emirates, 50-billion-over-five-years-for-a-france-at-4-c, mostly-favourable-the-world-s-crops-at-the-end-o]
-  updates: []
+  available: "2026-12-07T18:30:00+01:00"
+  extras:
+  - flu-cases-doubled-in-a-month-vaccines-sold-out-i
+  - two-of-ten-prescribed-medicines-in-stock
+  - minus-1-5-for-the-nasdaq-by-late-morning-minus-8
+  - minus-8-6-for-machinery-orders-plus-30-6-for-met
+  - same-quotas-into-2027-cheaper-crude-for-asia
+  - 500-million-for-hydrogen-after-eight-projects-wa
+  - 176-6-million-at-work-in-the-euro-area-unchanged
+  - 5-01-on-ten-years-the-day-before-the-fed-meets
+  - a-no-on-the-ballot-in-magdeburg
+  - scheer-against-reiche-the-energy-compromise-slow
+  - 48-in-big-cities-14-in-small-towns-the-hunt-for
+  - doing-well-and-lonely-rotterdam-s-students
+  - cautious-optimism-in-beijing
+  - 234-million-people-in-need-next-year
+  - 2-670-road-deaths-down-from-2-832
+  - flixtrain-tickets-sold-at-deutsche-bahn-s-counte
+  - plus-115-for-anduril-67-for-palantir-ai-joins-th
+  - ai-cannot-replace-a-lawyer-a-court-rules
+  - no-concrete-agreements-before-the-new-year-the-k
+  - six-tankers-in-48-hours-off-the-emirates
+  - 50-billion-over-five-years-for-a-france-at-4-c
+  - mostly-favourable-the-world-s-crops-at-the-end-o
+  - a-late-filing-and-minus-1-41-for-the-nasdaq
+  updates:
+  - time: '2026-12-07T19:33:48+01:00'
+    text: 'Markets: New York''s Monday lunchtime added'
+    piece: a-late-filing-and-minus-1-41-for-the-nasdaq
