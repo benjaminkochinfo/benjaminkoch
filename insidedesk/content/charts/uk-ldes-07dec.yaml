@@ -1,0 +1,14 @@
+id: uk-ldes-07dec
+kind: hbar
+kicker: "Energy · Storage"
+title: "Three lochs: almost two-thirds of Britain's new storage"
+subtitle: "Britain's 16 long-duration storage projects cleared on 4 Dec 2026: energy each technology could store, GWh (capacity in MW × duration in hours, desk arithmetic). Right: share of the 136.9 GWh total"
+unit: " GWh"
+rows:
+  - {label: "Pumped hydro · 3 Highland schemes · 3,900 MW", value: 87.8, note: "64.1%"}
+  - {label: "Lithium-ion batteries · 11 projects · 3,630 MW", value: 47.1, note: "34.4%"}
+  - {label: "Compressed air · Teesside · 50 MW", value: 1.5, note: "1.1%"}
+  - {label: "Flow battery · North Wales · 65 MW", value: 0.5, note: "0.4%"}
+licence: ogl
+source_line: "DESNZ, GOV.UK, LDES project list, 4 Dec 2026; retrieved 7 Dec 2026 · OGL v3.0 · Bars: desk arithmetic"
+alt: "Bar chart of how much energy Britain's 16 newly approved long-duration storage projects could store, by technology, in gigawatt hours, calculated by the desk as each project's capacity times its duration. Three pumped-hydro schemes in the Scottish Highlands, with 3,900 megawatts, come to 87.8 GWh, 64.1% of the total. Eleven lithium-ion battery projects, with 3,630 megawatts, come to 47.1 GWh, 34.4%. One compressed-air project on Teesside, 50 megawatts for 30 hours, comes to 1.5 GWh, 1.1%. One flow-battery project in North Wales, 65 megawatts for 8 hours, comes to 0.5 GWh, 0.4%. The total is 136.9 GWh from 7.6 gigawatts of capacity."

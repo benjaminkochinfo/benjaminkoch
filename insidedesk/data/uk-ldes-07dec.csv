@@ -1,0 +1,8 @@
+# Inside Desk chart data: uk-ldes-07dec
+"# Source: DESNZ, GOV.UK, LDES project list, 4 Dec 2026; retrieved 7 Dec 2026 · OGL v3.0 · Bars: desk arithmetic"
+# Licence: Contains public sector information licensed under the Open Government Licence v3.0 (GOV.UK).
+label,value,derived_by_inside_desk,note
+"Pumped hydro · 3 Highland schemes · 3,900 MW",87.8,no,64.1%
+"Lithium-ion batteries · 11 projects · 3,630 MW",47.1,no,34.4%
+Compressed air · Teesside · 50 MW,1.5,no,1.1%
+Flow battery · North Wales · 65 MW,0.5,no,0.4%

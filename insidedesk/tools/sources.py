@@ -22,6 +22,7 @@ LICENCES = {
     "pegelonline": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV), PEGELONLINE. Datenlizenz Deutschland – Zero – Version 2.0.",
     "destatis": "Statistisches Bundesamt (Destatis). Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0).",
     "bls": "U.S. Bureau of Labor Statistics, Current Employment Statistics. U.S. government data, public domain.",
+    "ogl": "Contains public sector information licensed under the Open Government Licence v3.0 (GOV.UK).",
     "reported": "Figures as reported by the named organisations; facts cited with attribution.",
 }
 
