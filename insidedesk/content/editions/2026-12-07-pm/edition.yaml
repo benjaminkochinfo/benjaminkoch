@@ -41,7 +41,11 @@ epaper:
   - 50-billion-over-five-years-for-a-france-at-4-c
   - mostly-favourable-the-world-s-crops-at-the-end-o
   - a-late-filing-and-minus-1-41-for-the-nasdaq
+  - minus-1-5-at-the-bell-nvidia-s-filing-week-begins
   updates:
   - time: '2026-12-07T19:33:48+01:00'
     text: 'Markets: New York''s Monday lunchtime added'
     piece: a-late-filing-and-minus-1-41-for-the-nasdaq
+  - time: '2026-12-07T22:08:25+01:00'
+    text: 'Tech: Wall Street''s Monday close added'
+    piece: minus-1-5-at-the-bell-nvidia-s-filing-week-begins
