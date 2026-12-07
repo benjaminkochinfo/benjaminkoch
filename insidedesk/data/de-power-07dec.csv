@@ -1,7 +1,7 @@
 # Inside Desk chart data: de-power-07dec
 "# Source: Bundesnetzagentur | SMARD.de day-ahead auction data (bidding zone DE-LU), via Fraunhofer ISE Energy-Charts API, quarter-hour prices averaged by delivery day (desk arithmetic); retrieved 7 Dec 2026, 05:27 CET · CC BY 4.0"
 "# Licence: Bundesnetzagentur | SMARD.de, market data. CC BY 4.0."
-# Retrieved: 2026-12-07T06:30+01:00
+# Retrieved: 2026-12-07T08:30+01:00
 date,y2026,y2025
 2026-11-01,255.91,47.63
 2026-11-02,259.31,85.91
