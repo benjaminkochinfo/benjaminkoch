@@ -1,0 +1,170 @@
+id: de-power-07dec
+kind: line
+kicker: Energy · Power
+title: Monday €352.60 a MWh; November averaged €237.20
+subtitle: 'Germany/Luxembourg day-ahead price, daily average by delivery day, € per MWh, 1 Nov to Mon 7 Dec 2026, against the same calendar days of 2025. Desk arithmetic: November 2025 averaged €101.88'
+unit: ''
+label_decimals: 2
+start: '2026-11-01'
+series:
+- key: y2026
+  label: '2026'
+  source:
+    type: static
+    values:
+    - - '2026-11-01'
+      - 255.91
+    - - '2026-11-02'
+      - 259.31
+    - - '2026-11-03'
+      - 252.85
+    - - '2026-11-04'
+      - 248.99
+    - - '2026-11-05'
+      - 257.38
+    - - '2026-11-06'
+      - 275.64
+    - - '2026-11-07'
+      - 259.83
+    - - '2026-11-08'
+      - 242.13
+    - - '2026-11-09'
+      - 345.64
+    - - '2026-11-10'
+      - 351.48
+    - - '2026-11-11'
+      - 316.65
+    - - '2026-11-12'
+      - 199.04
+    - - '2026-11-13'
+      - 161.73
+    - - '2026-11-14'
+      - 197.72
+    - - '2026-11-15'
+      - 139.7
+    - - '2026-11-16'
+      - 194.49
+    - - '2026-11-17'
+      - 211.58
+    - - '2026-11-18'
+      - 146.25
+    - - '2026-11-19'
+      - 224.83
+    - - '2026-11-20'
+      - 214.51
+    - - '2026-11-21'
+      - 187.88
+    - - '2026-11-22'
+      - 204.08
+    - - '2026-11-23'
+      - 240.42
+    - - '2026-11-24'
+      - 254.15
+    - - '2026-11-25'
+      - 246.29
+    - - '2026-11-26'
+      - 291.77
+    - - '2026-11-27'
+      - 301.82
+    - - '2026-11-28'
+      - 191.77
+    - - '2026-11-29'
+      - 190.01
+    - - '2026-11-30'
+      - 252.27
+    - - '2026-12-01'
+      - 217.58
+    - - '2026-12-02'
+      - 237.84
+    - - '2026-12-03'
+      - 558.05
+    - - '2026-12-04'
+      - 490.98
+    - - '2026-12-05'
+      - 272.44
+    - - '2026-12-06'
+      - 259.25
+    - - '2026-12-07'
+      - 352.6
+- key: y2025
+  label: Same day, 2025
+  source:
+    type: static
+    values:
+    - - '2026-11-01'
+      - 47.63
+    - - '2026-11-02'
+      - 85.91
+    - - '2026-11-03'
+      - 78.29
+    - - '2026-11-04'
+      - 73.55
+    - - '2026-11-05'
+      - 93.43
+    - - '2026-11-06'
+      - 106.21
+    - - '2026-11-07'
+      - 110.8
+    - - '2026-11-08'
+      - 106.46
+    - - '2026-11-09'
+      - 99.0
+    - - '2026-11-10'
+      - 109.89
+    - - '2026-11-11'
+      - 96.89
+    - - '2026-11-12'
+      - 80.32
+    - - '2026-11-13'
+      - 69.85
+    - - '2026-11-14'
+      - 106.73
+    - - '2026-11-15'
+      - 90.7
+    - - '2026-11-16'
+      - 101.44
+    - - '2026-11-17'
+      - 94.71
+    - - '2026-11-18'
+      - 101.97
+    - - '2026-11-19'
+      - 102.53
+    - - '2026-11-20'
+      - 125.99
+    - - '2026-11-21'
+      - 146.48
+    - - '2026-11-22'
+      - 91.25
+    - - '2026-11-23'
+      - 71.43
+    - - '2026-11-24'
+      - 132.36
+    - - '2026-11-25'
+      - 220.52
+    - - '2026-11-26'
+      - 161.52
+    - - '2026-11-27'
+      - 91.18
+    - - '2026-11-28'
+      - 85.05
+    - - '2026-11-29'
+      - 90.19
+    - - '2026-11-30'
+      - 84.15
+    - - '2026-12-01'
+      - 93.43
+    - - '2026-12-02'
+      - 100.37
+    - - '2026-12-03'
+      - 164.81
+    - - '2026-12-04'
+      - 124.86
+    - - '2026-12-05'
+      - 133.29
+    - - '2026-12-06'
+      - 79.61
+    - - '2026-12-07'
+      - 80.39
+licence: smard
+source_line: Bundesnetzagentur | SMARD.de day-ahead auction data (bidding zone DE-LU), via Fraunhofer ISE Energy-Charts API, quarter-hour prices averaged by delivery day (desk arithmetic); retrieved 7 Dec 2026, 05:27 CET · CC BY 4.0
+alt: Line chart of Germany/Luxembourg day-ahead power prices, daily averages in euros per megawatt hour, from 1 November to Monday 7 December 2026, with the same calendar days of 2025 for comparison. In 2026 prices mostly ran between about 150 and 300 euros, rose to 558.05 euros on Thursday 3 December and 490.98 euros on Friday 4 December, fell to 272.44 on Saturday and 259.25 on Sunday, and stand at 352.60 euros for Monday 7 December. November 2026 averaged 237.20 euros. The 2025 line runs mostly between about 80 and 165 euros, with a November average of 101.88 euros.
