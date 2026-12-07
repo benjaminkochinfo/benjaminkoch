@@ -1,0 +1,16 @@
+# Inside Desk chart data: ea-gdp-q3-07dec-pm
+"# Source: Eurostat namq_10_gdp (CLV_PCH_PRE, SCA, B1GQ), EA21, DE, FR; release of 7 Dec 2026; retrieved 7 Dec 2026, 17:36 CET · CC BY 4.0"
+# Licence: Eurostat. Reuse authorised under CC BY 4.0 (Commission Decision 2011/833/EU).
+# Retrieved: 2026-12-07T18:30+01:00
+date,ea21,de,fr
+2024-01-01,0.5,0.2,0.2
+2024-04-01,0.3,-0.1,0.2
+2024-07-01,0.6,0.1,0.5
+2024-10-01,0.3,0.2,0.0
+2025-01-01,0.5,0.1,0.2
+2025-04-01,0.0,0.0,0.2
+2025-07-01,0.3,0.0,0.5
+2025-10-01,0.2,0.3,0.2
+2026-01-01,0.0,0.4,-0.2
+2026-04-01,0.7,0.3,0.0
+2026-07-01,0.4,0.1,-0.2

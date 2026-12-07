@@ -1,0 +1,17 @@
+id: de-lowpay-07dec-pm
+kind: hbar
+kicker: "Ordinary · Pay"
+title: "48% in hospitality, 2% in government: low pay by sector"
+subtitle: "Germany, April 2026: share of jobs paid below the low-pay threshold of €14.86 an hour (two-thirds of the median), %, selected sectors and all jobs"
+unit: "%"
+rows:
+  - {label: "Hospitality", value: 48, note: "48%"}
+  - {label: "Agriculture, forestry and fishing", value: 36, note: "36%"}
+  - {label: "Arts, entertainment and recreation", value: 32, note: "32%"}
+  - {label: "All jobs (about 5.1 million low-paid)", value: 13, note: "just under 13%"}
+  - {label: "Education", value: 5, note: "5%"}
+  - {label: "Water, sewerage and waste", value: 5, note: "5%"}
+  - {label: "Public administration", value: 2, note: "2%"}
+licence: destatis
+source_line: "Destatis, earnings survey April 2026, press release no. 425 of 7 Dec 2026; retrieved 7 Dec 2026 · dl-de/by-2-0"
+alt: "Bar chart of the share of jobs in Germany paid below the low-pay threshold of 14.86 euros an hour in April 2026, by sector. Hospitality 48 percent, agriculture, forestry and fishing 36 percent, arts, entertainment and recreation 32 percent, all jobs just under 13 percent or about 5.1 million jobs, education 5 percent, water supply, sewerage and waste 5 percent, public administration 2 percent. A year earlier the share for all jobs was about 16 percent."

@@ -1,0 +1,93 @@
+id: ea-gdp-q3-07dec-pm
+kind: line
+kicker: Geoeconomics · Growth
+title: 'Q3: euro area +0.4%, Germany +0.1%, France −0.2%'
+subtitle: Real GDP, % change on the previous quarter, seasonally and calendar adjusted, Q1 2024 to Q3 2026 (each quarter plotted at its first day)
+unit: '%'
+label_decimals: 1
+start: '2024-01-01'
+series:
+- key: ea21
+  label: Euro area
+  source:
+    type: static
+    values:
+    - - '2024-01-01'
+      - 0.5
+    - - '2024-04-01'
+      - 0.3
+    - - '2024-07-01'
+      - 0.6
+    - - '2024-10-01'
+      - 0.3
+    - - '2025-01-01'
+      - 0.5
+    - - '2025-04-01'
+      - 0.0
+    - - '2025-07-01'
+      - 0.3
+    - - '2025-10-01'
+      - 0.2
+    - - '2026-01-01'
+      - 0.0
+    - - '2026-04-01'
+      - 0.7
+    - - '2026-07-01'
+      - 0.4
+- key: de
+  label: Germany
+  source:
+    type: static
+    values:
+    - - '2024-01-01'
+      - 0.2
+    - - '2024-04-01'
+      - -0.1
+    - - '2024-07-01'
+      - 0.1
+    - - '2024-10-01'
+      - 0.2
+    - - '2025-01-01'
+      - 0.1
+    - - '2025-04-01'
+      - 0.0
+    - - '2025-07-01'
+      - 0.0
+    - - '2025-10-01'
+      - 0.3
+    - - '2026-01-01'
+      - 0.4
+    - - '2026-04-01'
+      - 0.3
+    - - '2026-07-01'
+      - 0.1
+- key: fr
+  label: France
+  source:
+    type: static
+    values:
+    - - '2024-01-01'
+      - 0.2
+    - - '2024-04-01'
+      - 0.2
+    - - '2024-07-01'
+      - 0.5
+    - - '2024-10-01'
+      - 0.0
+    - - '2025-01-01'
+      - 0.2
+    - - '2025-04-01'
+      - 0.2
+    - - '2025-07-01'
+      - 0.5
+    - - '2025-10-01'
+      - 0.2
+    - - '2026-01-01'
+      - -0.2
+    - - '2026-04-01'
+      - 0.0
+    - - '2026-07-01'
+      - -0.2
+licence: eurostat
+source_line: Eurostat namq_10_gdp (CLV_PCH_PRE, SCA, B1GQ), EA21, DE, FR; release of 7 Dec 2026; retrieved 7 Dec 2026, 17:36 CET · CC BY 4.0
+alt: 'Line chart of quarterly real GDP growth from the first quarter of 2024 to the third quarter of 2026 for the euro area, Germany and France. The euro area grew between 0.0 and 0.7 percent a quarter: 0.0 percent in the first quarter of 2026, 0.7 percent in the second and 0.4 percent in the third. Germany grew 0.4, 0.3 and 0.1 percent in the three quarters of 2026. France shrank 0.2 percent in the first quarter of 2026, was flat in the second and shrank 0.2 percent again in the third.'

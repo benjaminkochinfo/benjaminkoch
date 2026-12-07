@@ -1,0 +1,11 @@
+# Inside Desk chart data: de-lowpay-07dec-pm
+"# Source: Destatis, earnings survey April 2026, press release no. 425 of 7 Dec 2026; retrieved 7 Dec 2026 · dl-de/by-2-0"
+# Licence: Statistisches Bundesamt (Destatis). Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0).
+label,value,derived_by_inside_desk,note
+Hospitality,48,no,48%
+"Agriculture, forestry and fishing",36,no,36%
+"Arts, entertainment and recreation",32,no,32%
+All jobs (about 5.1 million low-paid),13,no,just under 13%
+Education,5,no,5%
+"Water, sewerage and waste",5,no,5%
+Public administration,2,no,2%
