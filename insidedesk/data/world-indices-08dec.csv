@@ -1,0 +1,10 @@
+# Inside Desk chart data: world-indices-08dec
+"# Source: CNBC, US close 7 Dec 2026; Reuters via Devdiscourse, Asian shares, 8 Dec 2026 09:39 IST (05:09 CET)"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+"Nasdaq Composite fall · New York, Mon close",1.49,no,
+"S&P 500 fall · New York, Mon close",1.02,no,
+"Dow Jones fall · New York, Mon close",0.67,no,
+"Nikkei 225 rise · Tokyo, Tue morning",0.2,no,
+"Kospi rise · Seoul, Tue morning",0.8,no,
+MSCI Asia-Pacific ex Japan rise · Tue morning,0.4,no,
