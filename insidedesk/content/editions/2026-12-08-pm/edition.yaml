@@ -43,7 +43,11 @@ epaper:
   - 35-stations-all-time-december-highs-northern-vie
   - four-days-at-30-c-taipei-s-130-year-record
   - up-0-47-at-lunch-nasdaq-calm-before-the-fed
+  - unanimous-the-cdu-opens-expulsion-proceedings-against-mohring
   updates:
   - time: '2026-12-08T19:37:24+01:00'
     text: 'Markets: New York''s Tuesday lunchtime added'
     piece: up-0-47-at-lunch-nasdaq-calm-before-the-fed
+  - time: '2026-12-08T21:40:59+01:00'
+    text: 'Politics: CDU opens expulsion proceedings against Mohring'
+    piece: unanimous-the-cdu-opens-expulsion-proceedings-against-mohring
