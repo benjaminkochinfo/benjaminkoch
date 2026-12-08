@@ -18,6 +18,32 @@ closing:
   - {n: 4, title: Ulrich Siegmund zum ersten AfD-Ministerpräsidenten Deutschlands gewählt, publisher: MDR Sachsen-Anhalt, url: 'https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-ministerpraesident-siegmund,ministerpraesidentenwahl-naht-100.html', date: '8 Dec 2026, 15:26'}
 articles: [44-votes-39-seats-saxony-anhalt-s-first-afd-prem, 113-cases-since-september-toronto-declares-an-mp, fifteen-points-short-of-26-000-then-a-quiet-slid, 267-1-million-barrels-america-s-oil-cushion-at-a, decision-on-wednesday-test-on-thursday-the-fed-s, half-a-million-people-one-modest-habit-movement, podium-vs-print-complex-and-severe-challenges-an, 2-8-in-october-0-1-over-three-months-read-the-se, four-tpus-in-a-year-google-s-chips-and-the-choic, 350-million-more-the-netherlands-buys-air-defenc, 202-5-mm-in-uljin-27-8-c-in-okinawa-east-asia-s]
 epaper:
-  available: '2026-12-08T18:30:00+01:00'
-  extras: [6-4-million-flu-cases-in-america-and-masks-back, two-visitors-per-patient-in-hillsdale, infineon-and-sap-up-beiersdorf-and-rheinmetall-d, up-5-17-since-january, 12-24-million-barrels-a-day-china-imports-like-b, fujairah-the-new-risk-on-the-map, euro-at-1-0846-tuesday-s-ecb-reference-rate, china-s-prices-on-wednesday-forecasts-point-lowe, a-letter-from-the-president-and-a-call-for-calm, a-cdu-member-as-state-secretary-and-a-party-that, parents-sleep-children-s-sleep-6-612-families, summer-clothes-in-december-and-no-hot-pot, thirty-four-days-left-on-the-us-china-truce, 4-6-4-3-4-1-the-oecd-s-slowing-china, energy-intensive-output-1-1-in-the-month-2-8-on, september-revised-up-to-1-2, 40-servers-320-cards-korea-s-chips-go-to-work, broadcom-s-ai-revenue-16-7-billion-up-221, over-200-flats-damaged-in-one-poltava-building, 96-of-129, 35-stations-all-time-december-highs-northern-vie, four-days-at-30-c-taipei-s-130-year-record]
-  updates: []
+  available: "2026-12-08T18:30:00+01:00"
+  extras:
+  - 6-4-million-flu-cases-in-america-and-masks-back
+  - two-visitors-per-patient-in-hillsdale
+  - infineon-and-sap-up-beiersdorf-and-rheinmetall-d
+  - up-5-17-since-january
+  - 12-24-million-barrels-a-day-china-imports-like-b
+  - fujairah-the-new-risk-on-the-map
+  - euro-at-1-0846-tuesday-s-ecb-reference-rate
+  - china-s-prices-on-wednesday-forecasts-point-lowe
+  - a-letter-from-the-president-and-a-call-for-calm
+  - a-cdu-member-as-state-secretary-and-a-party-that
+  - parents-sleep-children-s-sleep-6-612-families
+  - summer-clothes-in-december-and-no-hot-pot
+  - thirty-four-days-left-on-the-us-china-truce
+  - 4-6-4-3-4-1-the-oecd-s-slowing-china
+  - energy-intensive-output-1-1-in-the-month-2-8-on
+  - september-revised-up-to-1-2
+  - 40-servers-320-cards-korea-s-chips-go-to-work
+  - broadcom-s-ai-revenue-16-7-billion-up-221
+  - over-200-flats-damaged-in-one-poltava-building
+  - 96-of-129
+  - 35-stations-all-time-december-highs-northern-vie
+  - four-days-at-30-c-taipei-s-130-year-record
+  - up-0-47-at-lunch-nasdaq-calm-before-the-fed
+  updates:
+  - time: '2026-12-08T19:37:24+01:00'
+    text: 'Markets: New York''s Tuesday lunchtime added'
+    piece: up-0-47-at-lunch-nasdaq-calm-before-the-fed
