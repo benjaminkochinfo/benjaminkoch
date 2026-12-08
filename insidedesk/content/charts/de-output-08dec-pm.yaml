@@ -1,0 +1,20 @@
+id: de-output-08dec-pm
+kind: hbar
+kicker: "Ordinary · Output"
+title: "October output: cars −12.3%, industry −3.0%"
+subtitle: "Germany, real production, October 2026 vs September, seasonally and calendar adjusted, %. All bars are falls, drawn as positive lengths; machinery (+2.5%) rose and is not shown"
+unit: "%"
+rows:
+  - {label: "Motor vehicles and parts", value: 12.3, note: "−12.3%"}
+  - {label: "Energy generation", value: 5.3, note: "−5.3%"}
+  - {label: "Metal products", value: 4.7, note: "−4.7%"}
+  - {label: "Capital goods", value: 4.4, note: "−4.4%"}
+  - {label: "Consumer goods", value: 3.1, note: "−3.1%"}
+  - {label: "Industry (excl. energy and construction)", value: 3.0, note: "−3.0%"}
+  - {label: "All production", value: 2.8, note: "−2.8%"}
+  - {label: "Construction", value: 1.2, note: "−1.2%"}
+  - {label: "Energy-intensive branches", value: 1.1, note: "−1.1%"}
+  - {label: "Intermediate goods", value: 1.0, note: "−1.0%"}
+licence: destatis
+source_line: "Destatis, production index, press release no. 426 of 8 Dec 2026 (provisional); retrieved 8 Dec 2026 · dl-de/by-2-0"
+alt: "Bar chart of the fall in German real production in October 2026 compared with September, seasonally and calendar adjusted. Motor vehicles and parts fell 12.3 percent, after rising 16.6 percent in September; energy generation fell 5.3 percent, metal products 4.7 percent, capital goods 4.4 percent, consumer goods 3.1 percent, industry 3.0 percent, all production 2.8 percent, construction 1.2 percent, energy-intensive branches 1.1 percent and intermediate goods 1.0 percent. Machinery rose 2.5 percent. Over August to October production was 0.1 percent lower than in the three months before."

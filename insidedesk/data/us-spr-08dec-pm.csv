@@ -1,0 +1,8 @@
+# Inside Desk chart data: us-spr-08dec-pm
+"# Source: US DOE SPR inventory, 4 Dec 2026; EIA weekly series (public domain), via Energy News Beat"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+20 March 2026,415.4,no,415.4m
+27 November 2026,270.458,no,270.5m
+20 August 1982 (weekly series low until now),270.455,yes,270.5m
+4 December 2026,267.1,no,267.1m

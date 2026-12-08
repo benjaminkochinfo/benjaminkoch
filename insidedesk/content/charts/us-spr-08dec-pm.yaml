@@ -1,0 +1,14 @@
+id: us-spr-08dec-pm
+kind: hbar
+kicker: "Energy · Oil stocks"
+title: "US oil reserve: 415m barrels in March, 267m now"
+subtitle: "U.S. Strategic Petroleum Reserve, crude oil held, million barrels, selected dates; August 1982 is the first and, until now, lowest week in EIA's weekly series"
+unit: "m"
+rows:
+  - {label: "20 March 2026", value: 415.4, note: "415.4m"}
+  - {label: "27 November 2026", value: 270.458, note: "270.5m"}
+  - {label: "20 August 1982 (weekly series low until now)", value: 270.455, note: "270.5m", derived: true}
+  - {label: "4 December 2026", value: 267.1, note: "267.1m"}
+licence: reported
+source_line: "US DOE SPR inventory, 4 Dec 2026; EIA weekly series (public domain), via Energy News Beat"
+alt: "Bar chart of crude oil held in the U.S. Strategic Petroleum Reserve. 415.4 million barrels on 20 March 2026, 270.5 million on 27 November 2026, 267.1 million on 4 December 2026. The previous lowest week in EIA's weekly records was 270.455 million barrels on 20 August 1982. About 148 million barrels, or 36 percent, have been released since March. On EIA's monthly data, June 1982 was lower at 264.1 million."

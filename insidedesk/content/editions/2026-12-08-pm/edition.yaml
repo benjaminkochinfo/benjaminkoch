@@ -1,0 +1,23 @@
+date: '2026-12-08'
+slot: pm
+published: '2026-12-08T18:30:00+01:00'
+title: '44 votes, 39 seats: Saxony-Anhalt''s first AfD premier'
+standfirst: 'A secret ballot in Magdeburg makes Ulrich Siegmund Germany''s first AfD premier. Also: October output down 2.8%, America''s oil reserve at a record weekly low, and December heat across East Asia.'
+closing:
+  title: Before you close the tab
+  published: '2026-12-08T18:30:00+01:00'
+  habit: {text: 'Take one walk this week that has no errand attached: twenty minutes, no podcast, no destination. A new study of more than half a million people links leisure-time activity with lower risk across most psychiatric traits it examined [1]. You do not need a study to put on your shoes, but it is nice to have one.', note: 'A habit, not advice.'}
+  went_right: {text: 'In a month when German output fell 2.8%, machinery production rose 2.5%, and September was revised up from +0.7% to +1.2% [2]. Revisions rarely make headlines; this one quietly made the autumn look better than first reported.', note: Good news from data.}
+  sentence: Magdeburg elected a premier in a secret ballot, factories slowed, America's oil cushion thinned, and East Asia had a summer afternoon in December, while the institutions that count votes, barrels and degrees kept counting.
+  euros: {text: 'The ECB fixed the euro at $1.0846 on Tuesday 8 December, against $1.0865 on Monday [3]. Desk arithmetic: a $100 purchase from a US online shop costs about €92.20 at Tuesday''s rate, against about €92.04 at Monday''s; a $1,000 purchase about €922.00 against €920.39. Card fees and the shop''s own conversion can change what you actually pay.', note: Desk arithmetic on the cited figures.}
+  small_words: {term: Wahlgang, text: 'German for a round of voting. In Saxony-Anhalt a premier needed at least 42 of 83 votes in the first and in the second Wahlgang. On Tuesday the second round settled it, with 44 [4].'}
+  sources:
+  - {n: 1, title: Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health, publisher: Molecular Psychiatry (Galimberti et al.), url: 'https://www.nature.com/articles/s41380-026-03942-4', date: 8 Dec 2026}
+  - {n: 2, title: 'Produktion im Oktober 2026: -2,8 % zum Vormonat (Pressemitteilung Nr. 426)', publisher: Statistisches Bundesamt (Destatis), url: 'https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html', date: 8 Dec 2026}
+  - {n: 3, title: Euro foreign exchange reference rates, publisher: European Central Bank, url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/usd.xml', date: 8 Dec 2026}
+  - {n: 4, title: Ulrich Siegmund zum ersten AfD-Ministerpräsidenten Deutschlands gewählt, publisher: MDR Sachsen-Anhalt, url: 'https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-ministerpraesident-siegmund,ministerpraesidentenwahl-naht-100.html', date: '8 Dec 2026, 15:26'}
+articles: [44-votes-39-seats-saxony-anhalt-s-first-afd-prem, 113-cases-since-september-toronto-declares-an-mp, fifteen-points-short-of-26-000-then-a-quiet-slid, 267-1-million-barrels-america-s-oil-cushion-at-a, decision-on-wednesday-test-on-thursday-the-fed-s, half-a-million-people-one-modest-habit-movement, podium-vs-print-complex-and-severe-challenges-an, 2-8-in-october-0-1-over-three-months-read-the-se, four-tpus-in-a-year-google-s-chips-and-the-choic, 350-million-more-the-netherlands-buys-air-defenc, 202-5-mm-in-uljin-27-8-c-in-okinawa-east-asia-s]
+epaper:
+  available: '2026-12-08T18:30:00+01:00'
+  extras: [6-4-million-flu-cases-in-america-and-masks-back, two-visitors-per-patient-in-hillsdale, infineon-and-sap-up-beiersdorf-and-rheinmetall-d, up-5-17-since-january, 12-24-million-barrels-a-day-china-imports-like-b, fujairah-the-new-risk-on-the-map, euro-at-1-0846-tuesday-s-ecb-reference-rate, china-s-prices-on-wednesday-forecasts-point-lowe, a-letter-from-the-president-and-a-call-for-calm, a-cdu-member-as-state-secretary-and-a-party-that, parents-sleep-children-s-sleep-6-612-families, summer-clothes-in-december-and-no-hot-pot, thirty-four-days-left-on-the-us-china-truce, 4-6-4-3-4-1-the-oecd-s-slowing-china, energy-intensive-output-1-1-in-the-month-2-8-on, september-revised-up-to-1-2, 40-servers-320-cards-korea-s-chips-go-to-work, broadcom-s-ai-revenue-16-7-billion-up-221, over-200-flats-damaged-in-one-poltava-building, 96-of-129, 35-stations-all-time-december-highs-northern-vie, four-days-at-30-c-taipei-s-130-year-record]
+  updates: []

@@ -1,0 +1,16 @@
+id: st-vote-08dec-pm
+kind: hbar
+kicker: "Politics · Magdeburg"
+title: "44 votes, 39 AfD seats: at least five from elsewhere"
+subtitle: "Landtag of Saxony-Anhalt, 8 December 2026, second ballot for premier (secret vote, 83 members): votes cast, with the AfD's seats and the majority required for comparison"
+unit: ""
+rows:
+  - {label: "Ulrich Siegmund (AfD), second ballot", value: 44, note: "44 votes"}
+  - {label: "Majority required", value: 42, note: "42", derived: true}
+  - {label: "AfD seats in the Landtag", value: 39, note: "39 seats", derived: true}
+  - {label: "Tamara Zieschang (CDU)", value: 25, note: "25 votes"}
+  - {label: "Eva von Angern (Die Linke)", value: 9, note: "9 votes"}
+  - {label: "Abstentions", value: 5, note: "5"}
+licence: reported
+source_line: "Landtag von Sachsen-Anhalt; MDR Sachsen-Anhalt, 8 Dec 2026 · official result as reported"
+alt: "Bar chart of the second ballot for premier of Saxony-Anhalt on 8 December 2026. Ulrich Siegmund of the AfD received 44 votes, two more than the 42 required for an absolute majority and five more than the AfD's 39 seats. Tamara Zieschang of the CDU received 25 votes, Eva von Angern of Die Linke 9; there were 5 abstentions. All 83 members voted. In the first ballot Siegmund had 41 votes."
