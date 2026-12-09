@@ -1,0 +1,8 @@
+# Inside Desk chart data: colorado-snow-09dec-pm
+"# Source: Natural Resources Conservation Service snowpack monitoring, 7 Dec 2026, as reported by the Arizona Republic, 9 Dec 2026"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+San Juan headwaters (south-west Colorado),167,no,167%
+All drainages flowing to Lake Powell,104,no,104%
+Upper Green River Basin (Wyoming),98,no,98%
+Upper Colorado headwaters (north),60,no,60%

@@ -1,0 +1,13 @@
+id: de-trade-09dec-pm
+kind: hbar
+kicker: "Ordinary · Trade"
+title: "German trade surplus: €17.3bn a year ago, €11.9bn now"
+subtitle: "Germany, foreign trade balance, calendar and seasonally adjusted, billion euros, for October 2025, September 2026 and October 2026"
+unit: "bn €"
+rows:
+  - {label: "October 2025", value: 17.3, note: "17.3"}
+  - {label: "September 2026", value: 15.4, note: "15.4"}
+  - {label: "October 2026", value: 11.9, note: "11.9"}
+licence: destatis
+source_line: "Destatis, foreign trade, press release of 9 Dec 2026 (provisional); retrieved 9 Dec 2026 · dl-de/by-2-0"
+alt: "Bar chart of Germany's foreign trade surplus, calendar and seasonally adjusted. The surplus was 17.3 billion euros in October 2025 and 15.4 billion euros in September 2026, and fell to 11.9 billion euros in October 2026. In October 2026 exports fell 2.1 percent on the month to 138.2 billion euros, while imports rose 0.4 percent to 126.3 billion euros."

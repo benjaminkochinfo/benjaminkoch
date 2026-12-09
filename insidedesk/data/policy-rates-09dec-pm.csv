@@ -1,0 +1,8 @@
+# Inside Desk chart data: policy-rates-09dec-pm
+"# Source: Bank of Canada and RBNZ press releases, 9 Dec 2026; Fed and ECB rates as in force on 9 Dec 2026"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+"Bank of Canada, overnight target (raised 9 Dec)",2.75,no,2.75%
+"Reserve Bank of New Zealand, OCR (raised 9 Dec)",3.0,no,3.00%
+"Federal Reserve, target range upper limit (before decision)",4.0,no,4.00%
+"ECB, deposit facility rate (unchanged since Sept)",2.5,no,2.50%

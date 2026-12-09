@@ -1,0 +1,15 @@
+id: policy-rates-09dec-pm
+kind: hbar
+kicker: "Money · Central banks"
+title: "Canada 2.75%, New Zealand 3%: two hikes before the Fed"
+subtitle: "Policy rates, %: Bank of Canada overnight target and RBNZ official cash rate, both raised by 25 basis points on 9 December 2026; upper limit of the Fed funds target range and ECB deposit rate before the Fed's decision at 20:00 Berlin"
+unit: "%"
+label_decimals: 2
+rows:
+  - {label: "Bank of Canada, overnight target (raised 9 Dec)", value: 2.75, note: "2.75%"}
+  - {label: "Reserve Bank of New Zealand, OCR (raised 9 Dec)", value: 3.0, note: "3.00%"}
+  - {label: "Federal Reserve, target range upper limit (before decision)", value: 4.0, note: "4.00%"}
+  - {label: "ECB, deposit facility rate (unchanged since Sept)", value: 2.5, note: "2.50%"}
+licence: reported
+source_line: "Bank of Canada and RBNZ press releases, 9 Dec 2026; Fed and ECB rates as in force on 9 Dec 2026"
+alt: "Bar chart of four policy rates on 9 December 2026. The Bank of Canada raised its overnight target by 25 basis points to 2.75 percent, its second consecutive increase. The Reserve Bank of New Zealand raised its official cash rate by 25 basis points to 3.0 percent. The upper limit of the Federal Reserve's target range stood at 4.00 percent before its decision at 20:00 Berlin time; a quarter-point hike was widely expected. The ECB deposit facility rate stood at 2.50 percent."

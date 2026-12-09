@@ -1,0 +1,14 @@
+id: colorado-snow-09dec-pm
+kind: hbar
+kicker: "Climate · Colorado River"
+title: "Snowpack: 167% of median in the south, 60% in the north"
+subtitle: "Snow-water content as a percentage of the median for 7 December 2026 in the drainages above Lake Powell"
+unit: "%"
+rows:
+  - {label: "San Juan headwaters (south-west Colorado)", value: 167, note: "167%"}
+  - {label: "All drainages flowing to Lake Powell", value: 104, note: "104%"}
+  - {label: "Upper Green River Basin (Wyoming)", value: 98, note: "98%"}
+  - {label: "Upper Colorado headwaters (north)", value: 60, note: "60%"}
+licence: reported
+source_line: "Natural Resources Conservation Service snowpack monitoring, 7 Dec 2026, as reported by the Arizona Republic, 9 Dec 2026"
+alt: "Bar chart of snow-water content as a percentage of the median for 7 December 2026 in the drainages above Lake Powell. The San Juan headwaters in south-west Colorado held 167 percent of median, the Upper Green River Basin in Wyoming 98 percent and the Upper Colorado headwaters to the north 60 percent. Together, the drainages that flow toward Lake Powell were at about 104 percent of median. Lake Powell itself was 28 percent full."
