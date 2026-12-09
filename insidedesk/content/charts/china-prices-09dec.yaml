@@ -1,0 +1,19 @@
+id: china-prices-09dec
+kind: hbar
+kicker: "Geo-economics · China"
+title: "China in November: factory prices +5.3%, consumer +0.6%"
+subtitle: "Change on a year earlier, %: China's producer price index and consumer prices by component, November 2026"
+unit: "%"
+rows:
+  - {label: "Producer prices (PPI)", value: 5.3}
+  - {label: "Consumer prices (CPI)", value: 0.6}
+  - {label: "Transport and communication", value: 6.1}
+  - {label: "Health care", value: 2.9}
+  - {label: "Services", value: 1.0}
+  - {label: "Consumer goods", value: 0.4}
+  - {label: "Food, fall", value: 3.7}
+  - {label: "Pork, fall", value: 9}
+  - {label: "Fresh vegetables, fall", value: 23.6}
+licence: reported
+source_line: "National Bureau of Statistics of China via Xinhua, Nov 2026; falls shown as positive"
+alt: "Bar chart of year-on-year price changes in China in November 2026. Producer prices rose 5.3 percent and consumer prices 0.6 percent. Transport and communication rose 6.1 percent, health care 2.9 percent, services 1 percent and consumer goods 0.4 percent. Food prices fell 3.7 percent, pork 9 percent and fresh vegetables 23.6 percent."

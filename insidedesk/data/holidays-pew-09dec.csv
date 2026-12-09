@@ -1,0 +1,11 @@
+# Inside Desk chart data: holidays-pew-09dec
+"# Source: Pew Research Center, 3 Dec 2026; survey of 5,193 US adults, 14–20 Sept 2026"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+Joyful,89,no,
+Peaceful,70,no,
+Holy,65,no,
+Stressful,59,no,
+Wasteful,41,no,
+Sad,25,no,
+At least one positive and one negative feeling,67,no,

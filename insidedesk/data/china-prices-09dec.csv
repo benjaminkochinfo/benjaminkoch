@@ -1,0 +1,13 @@
+# Inside Desk chart data: china-prices-09dec
+"# Source: National Bureau of Statistics of China via Xinhua, Nov 2026; falls shown as positive"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+Producer prices (PPI),5.3,no,
+Consumer prices (CPI),0.6,no,
+Transport and communication,6.1,no,
+Health care,2.9,no,
+Services,1.0,no,
+Consumer goods,0.4,no,
+"Food, fall",3.7,no,
+"Pork, fall",9,no,
+"Fresh vegetables, fall",23.6,no,

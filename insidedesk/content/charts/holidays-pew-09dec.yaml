@@ -1,0 +1,17 @@
+id: holidays-pew-09dec
+kind: hbar
+kicker: "Psychology & Behaviour · Holidays"
+title: "Joyful 89%, stressful 59%: Americans on the holidays"
+subtitle: "Share of US adults describing the holiday season in general; survey of 5,193 adults, 14–20 September 2026"
+unit: "%"
+rows:
+  - {label: "Joyful", value: 89}
+  - {label: "Peaceful", value: 70}
+  - {label: "Holy", value: 65}
+  - {label: "Stressful", value: 59}
+  - {label: "Wasteful", value: 41}
+  - {label: "Sad", value: 25}
+  - {label: "At least one positive and one negative feeling", value: 67}
+licence: reported
+source_line: "Pew Research Center, 3 Dec 2026; survey of 5,193 US adults, 14–20 Sept 2026"
+alt: "Bar chart of how US adults describe the holiday season. 89 percent call it joyful, 70 percent peaceful, 65 percent holy, 59 percent stressful, 41 percent wasteful and 25 percent sad. 67 percent report at least one positive and one negative feeling."

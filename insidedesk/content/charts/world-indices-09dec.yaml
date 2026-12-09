@@ -1,0 +1,18 @@
+id: world-indices-09dec
+kind: hbar
+kicker: "Markets · Global"
+title: "New York up on Tuesday, Asia down on Wednesday"
+subtitle: "Size of the day's move, %: rises at Tuesday's close in New York (8 Dec); falls in Wednesday morning trade in Asia (9 Dec, 03:29 CET)"
+unit: "%"
+label_decimals: 2
+rows:
+  - {label: "Nasdaq Composite rise · New York, Tue close", value: 0.84}
+  - {label: "S&P 500 rise · New York, Tue close", value: 0.48}
+  - {label: "Dow Jones rise · New York, Tue close", value: 0.63}
+  - {label: "MSCI Asia-Pacific ex Japan fall · Wed morning", value: 0.7}
+  - {label: "Nikkei 225 fall · Tokyo, Wed morning", value: 1}
+  - {label: "Kospi fall · Seoul, Wed morning", value: 1}
+  - {label: "Taiwan shares fall · Taipei, Wed morning", value: 0.4}
+licence: reported
+source_line: "CNBC, US close 8 Dec 2026 (updated 16:59 EST); Reuters via Euronext, Asian shares, 9 Dec 2026 03:29 CET"
+alt: "Bar chart of daily percentage changes in stock indices. At Tuesday's close in New York the Nasdaq Composite rose 0.84 percent, the S&P 500 0.48 percent and the Dow Jones 0.63 percent. In Wednesday morning trade in Asia, MSCI's index of Asia-Pacific shares outside Japan fell 0.7 percent, Japan's Nikkei 225 and South Korea's Kospi each fell 1 percent and Taiwanese shares fell 0.4 percent."

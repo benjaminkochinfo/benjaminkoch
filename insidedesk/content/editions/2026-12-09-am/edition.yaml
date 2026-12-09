@@ -1,0 +1,55 @@
+date: '2026-12-09'
+slot: am
+published: '2026-12-09T08:30:00+01:00'
+title: 'Plus 0.84% in New York, minus 1% in Tokyo: markets between a filing and the Fed'
+standfirst: 'Wall Street recovered on Tuesday; Asia slipped on Wednesday morning, the day the Fed decides. Also: New Zealand raised rates to 3%, Berlin agreed its renewables package, and snow is falling from Istanbul to the Alps.'
+closing:
+  title: Before you close the tab
+  habit: {text: 'If you drive or cycle today, check the weather service''s warning for your route once before you leave, especially in southern and central Germany, where freezing rain is possible this morning. Then leave a few minutes earlier. Checking once beats checking anxiously all morning.', note: 'A habit, not advice.'}
+  went_right: {text: 'Improvements in water, sanitation and hygiene are estimated to have saved 3.8 million lives globally since 2000, including 285,000 in 2023 alone, and deaths attributable to unsafe WASH nearly halved between 2000 and 2023, WHO reports [1]. Pipes, toilets and soap rarely make headlines; the numbers show what they do.', note: Good news from data.}
+  sentence: New York rose on Tuesday and Asia dipped on Wednesday, Wellington raised its rate to 3%, Berlin agreed how long small solar roofs keep their fixed price, and snow fell from Istanbul to the Alps, while the Fed's decision is still to come tonight.
+  euros: {text: 'On Tuesday the national average price was €1.847 a litre for Super E5, €1.789 for E10 and €2.035 for diesel, each 2.0 cents lower than on Monday [2]. At the turn of the year, fuels could become about 24 to 28 cents per litre more expensive through the end of the Tankrabatt and the higher greenhouse-gas quota, if the extra costs are fully passed on, according to bft calculations [3]. Desk arithmetic: a 50-litre fill-up would then cost about €12.00 to €14.00 more than today; at Tuesday''s E10 average, about €101.45 instead of about €89.45.', note: Desk arithmetic on the cited figures.}
+  small_words: {term: Widerspruchslösung, text: 'German for an opt-out rule. In organ donation, it would mean that everyone who has not formally objected counts as a donor; today, explicit consent is required. The Bundestag votes on it today [4].'}
+  sources:
+  - {n: 1, title: 'Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden', publisher: World Health Organization, url: 'https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden', date: '8 Dec 2026'}
+  - {n: 2, title: 'Dieselpreise fallen bis auf 1,90 Euro - am Dienstag, Benzin kostet nur noch 1,70 Euro', publisher: agrarheute, url: 'https://www.agrarheute.com/markt/diesel/dieselpreise-fallen-190-euro-dienstag-benzin-kostet-nur-noch-170-euro-644409', date: '8 Dec 2026, 16:35'}
+  - {n: 3, title: 'Tankstellenmittelstand setzt Zeichen: Wir lassen uns nicht länger zum Sündenbock machen', publisher: 'bft Bundesverband Freier Tankstellen', url: 'https://www.bft.de/aktuelles-presse/pressebereich/tankstellenmittelstand-setzt-zeichen-wir-lassen-uns-nicht-laenger-zum-suendenbock-machen', date: 'Dec 2026'}
+  - {n: 4, title: Spahn hofft auf Mehrheit für Widerspruchslösung, publisher: Deutschlandfunk, url: 'https://www.deutschlandfunk.de/spahn-hofft-auf-mehrheit-fuer-widerspruchsloesung-100.html', date: '9 Dec 2026'}
+articles:
+  - plus-0-84-for-the-nasdaq-on-tuesday-minus-1-for
+  - 0-6-in-november-china-s-consumer-prices-ease-wh
+  - five-votes-from-outside-the-spd-asks-who-put-sie
+  - the-annex-89-call-the-holidays-joyful-59-call-th
+  - rooftop-solar-keeps-its-fixed-price-until-2030-t
+  - podium-vs-print-a-giant-cut-demanded-and-a-rise
+  - ordinary-ledger-26-200-company-insolvencies-the
+  - 2-5-billion-alleged-three-charged-over-servers-d
+  - a-vote-on-silence-as-consent-the-bundestag-and-o
+  - thirteen-injured-a-projectile-hits-riyadh-s-king
+  - from-istanbul-to-the-alps-snow-takes-a-week-of-e
+epaper:
+  available: '2026-12-09T06:30:00+01:00'
+  extras:
+  - frankfurt-minus-0-16-duerr-minus-16-a-quiet-dax
+  - bitcoin-at-47-447-softer-in-asia
+  - factory-prices-up-5-3-china-s-ppi-in-november
+  - signed-in-english-first-the-india-eu-trade-pact
+  - abweichler-should-come-forward-the-cdu-s-schulze
+  - not-every-party-in-one-room-wellington-s-coalition-talks
+  - 68-say-christmas-is-less-religious-than-it-used-to
+  - gather-watch-donate-how-americans-plan-the-holidays
+  - three-months-at-sea-a-qatari-lng-cargo-reaches-milford-haven
+  - ttf-up-5-5-european-gas-jumps-after-hormuz-attacks
+  - further-increases-likely-wellington-signals-more-for-2027
+  - brent-at-90-8-oil-edges-up-on-supply-disruptions
+  - free-petrol-stations-plan-a-protest-day-on-thursday
+  - 35-hours-schaeffler-wants-shorter-hours-and-lower-pay
+  - 14-5-billion-samsung-s-biggest-bet-on-data-centre-cooling
+  - wednesday-for-the-filing-nvidia-s-delayed-quarterly-report
+  - 3-8-million-lives-saved-who-on-water-and-sanitation
+  - ask-every-18-year-old-the-alternative-to-opt-out
+  - two-cities-in-blackout-dnipro-and-chernihiv
+  - shelter-coalition-115-million-for-shelters-in-ukraine
+  - a-cold-start-then-a-milder-end-france-s-week
+  - 5-to-8-cm-in-eastern-poland-where-the-snow-gathers
+  updates: []
