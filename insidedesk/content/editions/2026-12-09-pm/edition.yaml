@@ -18,6 +18,32 @@ closing:
   - {n: 4, title: Monetary Policy Decision Press Conference Opening Statement (Tiff Macklem), publisher: Bank of Canada, url: 'https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/', date: 9 Dec 2026}
 articles: [2-75-in-ottawa-canada-s-second-hike-hours-before, 2-5-billion-cases-averted-and-a-milestone-missed, over-26-000-for-the-first-time-since-november-fr, six-modules-no-partner-romania-drops-nuscale-fro, no-evidence-whatsoever-merz-answers-the-bundesta, one-in-three-loneliness-and-the-trust-it-takes-w, podium-vs-print-the-language-of-power-and-a-reco, exports-down-2-1-surplus-down-to-11-9bn-germany, three-chip-laws-in-one-defence-bill-congress-wri, three-at-the-table-one-absent-ukraine-europe-and, a-gift-not-a-rescue-autumn-rain-lifts-lake-powel]
 epaper:
-  available: '2026-12-09T18:30:00+01:00'
-  extras: [shortages-counterfeits-and-a-price-list-south-af, twelve-per-cent-german-hospitals-and-ai-in-daily, treasuries-ease-wall-street-edges-up-the-us-open, synopsys-up-14-5-chip-design-shares-lead-the-s-p, stocks-building-demand-2-3-million-barrels-a-day, a-credible-path-canada-s-next-candu-clears-an-ea, 3-in-wellington-new-zealand-raises-its-rate-on-t, euro-at-1-0880-wednesday-s-ecb-reference-rate, a-marriage-of-convenience-in-strasbourg-the-cent, thursday-s-premiers-conference-the-first-meeting, four-hours-in-a-row-binge-media-use-among-young, partnership-as-a-resource-14-strongly-lonely-in, 260-open-cases-and-a-network-from-australia-to-a, connected-cars-in-the-package-banning-technologi, 310bn-instead-of-315bn-vw-lowers-its-revenue-out, one-in-three-expect-it-to-get-worse-the-self-emp, chinese-software-out-from-2027-the-car-clauses-i, through-the-night-nvidia-s-finance-team-and-the, 50-of-76-ukraine-s-overnight-air-defence-and-mis, six-vessels-in-two-weeks-attacks-spread-to-the-g, two-cyclones-one-dry-peninsula-kaani-and-bertran, turned-the-clock-back-8-5-months-researchers-on]
-  updates: []
+  available: "2026-12-09T18:30:00+01:00"
+  extras:
+  - shortages-counterfeits-and-a-price-list-south-af
+  - twelve-per-cent-german-hospitals-and-ai-in-daily
+  - treasuries-ease-wall-street-edges-up-the-us-open
+  - synopsys-up-14-5-chip-design-shares-lead-the-s-p
+  - stocks-building-demand-2-3-million-barrels-a-day
+  - a-credible-path-canada-s-next-candu-clears-an-ea
+  - 3-in-wellington-new-zealand-raises-its-rate-on-t
+  - euro-at-1-0880-wednesday-s-ecb-reference-rate
+  - a-marriage-of-convenience-in-strasbourg-the-cent
+  - thursday-s-premiers-conference-the-first-meeting
+  - four-hours-in-a-row-binge-media-use-among-young
+  - partnership-as-a-resource-14-strongly-lonely-in
+  - 260-open-cases-and-a-network-from-australia-to-a
+  - connected-cars-in-the-package-banning-technologi
+  - 310bn-instead-of-315bn-vw-lowers-its-revenue-out
+  - one-in-three-expect-it-to-get-worse-the-self-emp
+  - chinese-software-out-from-2027-the-car-clauses-i
+  - through-the-night-nvidia-s-finance-team-and-the
+  - 50-of-76-ukraine-s-overnight-air-defence-and-mis
+  - six-vessels-in-two-weeks-attacks-spread-to-the-g
+  - two-cyclones-one-dry-peninsula-kaani-and-bertran
+  - turned-the-clock-back-8-5-months-researchers-on
+  - a-weekly-call-aligned-positions-umerov-on-the-ukraine-us-e8
+  updates:
+  - time: '2026-12-09T19:33:38+01:00'
+    text: 'Security: Umerov says Ukraine, the US and the E8 aligned positions on the next steps'
+    piece: a-weekly-call-aligned-positions-umerov-on-the-ukraine-us-e8
