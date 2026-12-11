@@ -1,0 +1,15 @@
+id: who-health-spend-11dec-pm
+kind: hbar
+kicker: "Health · Financing"
+title: "Spending 300 times as much: yet GDP is only 60 times higher"
+subtitle: "Domestic public spending on health per person, US$, high-income and low-income countries, 2010 and 2024; GDP per person in high-income countries was only about 60 times the low-income level"
+unit: " US$"
+label_decimals: 0
+rows:
+  - {label: "High-income countries · 2010", value: 2140, note: "about US$2,140"}
+  - {label: "High-income countries · 2024", value: 2814, note: "US$2,814"}
+  - {label: "Low-income countries · 2010", value: 8, note: "about US$8"}
+  - {label: "Low-income countries · 2024", value: 9, note: "US$9"}
+licence: reported
+source_line: "WHO, State of Health Financing Globally 2026, executive summary, 11 Dec 2026"
+alt: "Bar chart of domestic public spending on health per person. In high-income countries it rose from about 2,140 US dollars in 2010 to 2,814 US dollars in 2024. In low-income countries it stayed roughly the same, at about 8 to 9 US dollars. By 2024 the high-income level was more than 300 times the low-income level, even though GDP per person was only about 60 times higher."

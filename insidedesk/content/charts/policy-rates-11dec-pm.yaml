@@ -1,0 +1,16 @@
+id: policy-rates-11dec-pm
+kind: hbar
+kicker: "Money · Central banks"
+title: "Fed 4.25% at the top, ECB 2.50% before Thursday"
+subtitle: "Policy rates in force on Friday 11 December 2026, %: upper limit of the Fed funds target range (raised 9 Dec), Bank of England Bank Rate, RBNZ official cash rate and Bank of Canada overnight target (both raised 9 Dec), ECB deposit facility rate"
+unit: "%"
+label_decimals: 2
+rows:
+  - {label: "Federal Reserve, target range upper limit", value: 4.25, note: "4.25%"}
+  - {label: "Bank of England, Bank Rate", value: 4.0, note: "4.00%"}
+  - {label: "Reserve Bank of New Zealand, OCR", value: 3.0, note: "3.00%"}
+  - {label: "Bank of Canada, overnight target", value: 2.75, note: "2.75%"}
+  - {label: "ECB, deposit facility rate (decision 17 Dec)", value: 2.5, note: "2.50%"}
+licence: reported
+source_line: "Fed, Bank of England, RBNZ, Bank of Canada and ECB, policy rates in force on 11 Dec 2026"
+alt: "Bar chart of five policy rates in force on Friday 11 December 2026. The upper limit of the Federal Reserve's target range is 4.25 percent after a quarter-point rise on 9 December. The Bank of England's Bank Rate is 4 percent. The Reserve Bank of New Zealand's official cash rate is 3 percent and the Bank of Canada's overnight target is 2.75 percent, both raised on 9 December. The ECB deposit facility rate is 2.50 percent, with the ECB's next decision due on 17 December."

@@ -1,0 +1,7 @@
+# Inside Desk chart data: wohngeld-states-11dec-pm
+"# Source: Destatis, press release 339 of 25 Sep 2026 (end-2025); retrieved 11 Dec 2026 · dl-de/by-2-0"
+# Licence: Statistisches Bundesamt (Destatis). Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0).
+label,value,derived_by_inside_desk,note
+Mecklenburg-Vorpommern (highest share),5.8,no,5.8%
+Germany,3.2,no,3.2%
+Bavaria (lowest share),1.9,no,1.9%

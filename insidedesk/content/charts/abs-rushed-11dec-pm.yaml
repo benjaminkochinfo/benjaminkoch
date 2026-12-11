@@ -1,0 +1,18 @@
+id: abs-rushed-11dec-pm
+kind: hbar
+kicker: "Psychology & Behaviour · Time"
+title: "Rushed for time: 39% of Australians, 59% of women aged 35–44"
+subtitle: "Share of people aged 15 and over who always or often feel rushed for time, by age and gender, General Social Survey 2026 (fieldwork 16 March to 31 May 2026)"
+unit: "%"
+label_decimals: 1
+rows:
+  - {label: "Women · 25–34", value: 58.5}
+  - {label: "Women · 35–44", value: 58.8}
+  - {label: "Men · 35–44", value: 51.6}
+  - {label: "All women", value: 42.6}
+  - {label: "All men", value: 35.6}
+  - {label: "All people · 2026", value: 39, note: "up from 34% in 2025"}
+  - {label: "All people · 2019", value: 40}
+licence: reported
+source_line: "Australian Bureau of Statistics, General Social Survey 2026, released 10 Dec 2026"
+alt: "Bar chart of the share of Australians who always or often feel rushed for time. Among women aged 25 to 34 it is 58.5 percent and among women aged 35 to 44 it is 58.8 percent; among men aged 35 to 44 it is 51.6 percent. Overall, 42.6 percent of women and 35.6 percent of men feel rushed. For all people the share is 39 percent in 2026, up from 34 percent in 2025 but similar to 40 percent in 2019."

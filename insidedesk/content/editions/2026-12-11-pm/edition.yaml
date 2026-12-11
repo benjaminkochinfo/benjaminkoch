@@ -1,0 +1,79 @@
+date: '2026-12-11'
+slot: pm
+published: '2026-12-11T18:30:00+01:00'
+title: 'Under 25,000 for a while: rate-hike bets, a paused data centre and the ECB''s Thursday'
+standfirst: 'The DAX fell below 25,000 points in early Friday trade after Wall Street''s worst day in five weeks, as worries about interest rates met worries about paying for AI data centres. Also: Brent falls to $85.62, its lowest since August, the Bundestag passes the care reform and pauses the housing benefit rise, and Trump says the US–China trade truce will be extended.'
+closing:
+  title: Before you close the tab
+  published: '2026-12-11T18:30:00+01:00'
+  habit:
+    text: 'This weekend, find one bill or statement you usually ignore: a loan, a savings account, a subscription. Write down its interest rate or price and the date it can next change. Keep the note until the ECB decides on Thursday. Then see whether anything on your own paper has moved, or only the headlines.'
+    note: A habit, not advice.
+  went_right:
+    text: 'World goods trade is set to stay resilient through the end of 2026, the WTO said on Friday: its Goods Trade Barometer reads 103.2, firmly above the baseline of 100, and all of its component indices are above trend, led by container shipping at 104.0 [1]. Trade has stayed strong despite the Middle East conflict, thanks in part to rising trade in goods that enable AI, the WTO said [1]. Even so, it notes that new export orders have cooled since July [1]. The ships are still moving.'
+  sentence: Stocks fell in Frankfurt after Wall Street's worst day in five weeks, as worries about interest rates met worries about paying for AI data centres, while Trump said the US–China trade truce would be extended and Beijing did not confirm it.
+  euros:
+    text: 'The ECB set its euro reference rate at $1.0820 on Friday 11 December, after $1.0855 on Thursday [2]. Desk arithmetic: a $100 purchase from a US online shop costs about €92.42 at Friday''s rate, against about €92.12 at Thursday''s, 30 cents more. A $1,000 purchase costs about €924.21, against about €921.23, about €3 more.'
+    note: Desk arithmetic on the cited figures.
+  small_words:
+    term: Deposit facility rate
+    text: The interest rate the ECB pays banks for money they deposit with it overnight. It is the ECB's main policy rate and currently stands at 2.50% [3]. All 73 economists in a Reuters poll expect it to rise to 2.75% on 17 December [4].
+  sources:
+  - n: 1
+    title: Barometer signals resilient goods trade through the end of 2026
+    publisher: World Trade Organization
+    url: https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm
+    date: 11 Dec 2026
+  - n: 2
+    title: 'Euro foreign exchange reference rates: US dollar'
+    publisher: European Central Bank
+    url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/usd.xml
+    date: 11 Dec 2026
+  - n: 3
+    title: Have you done a good job, Mr Nagel? Interview with WirtschaftsWoche
+    publisher: Deutsche Bundesbank
+    url: https://www.bundesbank.de/en/press/interviews/have-you-done-a-good-job-mr-nagel--1018234
+    date: 9 Dec 2026
+  - n: 4
+    title: Economists unanimously expect ECB rate hike next week – Reuters poll
+    publisher: FXStreet
+    url: https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403
+    date: 9 Dec 2026, 14:03 GMT
+articles:
+- under-25-000-for-a-while-rate-hike-bets-a-paused
+- more-than-300-to-1-who-on-the-gap-in-public-hea
+- minus-1-77-in-the-afternoon-frankfurt-trims-its
+- 85-62-for-brent-lowest-since-august-oil-prices-t
+- 305-to-269-the-bundestag-passes-the-first-stage-
+- 7-0-out-of-10-australia-s-life-satisfaction-sli
+- podium-vs-print-well-extend-it-and-a-beijing-that
+- no-rise-in-2027-the-bundestag-pauses-the-housing
+- minus-5-36-in-seoul-the-ai-sell-off-reaches-the
+- twice-on-one-bridge-russia-strikes-kyiv-s-south
+- 2-05-c-in-november-the-first-month-on-record-abo
+epaper:
+  available: '2026-12-11T18:30:00+01:00'
+  extras:
+  - a-reversal-of-last-year-s-cuts-the-gavi-board-restores-vaccine-support
+  - joint-buying-local-production-the-eu-adopts-the-critical-medicines-act
+  - flat-on-friday-wall-street-steadies-after
+  - no-growth-in-october-0-6-over-three-months-uk-gdp
+  - four-weekly-falls-in-a-row-european-gas-eases-as
+  - 19-projects-outside-the-eu-brussels-adds-to-its-
+  - a-proportionate-response-lane-and-nagel-before-the
+  - euro-at-1-0820-fridays-ecb-reference-rate
+  - a-ceiling-for-four-months-the-bundestag-passes-the-fuel-price-cap
+  - no-rise-in-2027-the-housing-benefit-stays-where-it-is
+  - equal-access-unequal-returns-telework-and-the-health-of-women-and-men
+  - one-in-four-gallup-counts-the-world-s-meditators
+  - wto-barometer-at-103-2-goods-trade-stays-above
+  - sunday-in-miami-von-der-leyen-and-costa-to-meet-xi
+  - dearer-eggs-cheaper-butter-the-baking-shelf-in-n
+  - 22-cents-apart-diesel-and-petrol-as-the-adac-see
+  - ownership-kept-inspections-added-nvidia-s-new-rules-for-its-ai-systems
+  - 197-to-224-the-house-stalls-the-defence-bill-and-the-chip-curbs-with-it
+  - ten-years-of-maintenance-britain-signs-3-85bn-for-its-typhoons
+  - next-week-in-belarus-a-major-prisoner-exchange-planned
+  - 56-dead-since-august-el-ni-o-floods-ecuador-s-co
+  - third-largest-then-gone-the-2026-ozone-hole-clos
+  updates: []

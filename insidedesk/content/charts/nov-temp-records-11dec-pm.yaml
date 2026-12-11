@@ -1,0 +1,14 @@
+id: nov-temp-records-11dec-pm
+kind: hbar
+kicker: "Climate · Global temperature"
+title: "November 2026: the largest monthly anomaly on record"
+subtitle: "Global-average surface air temperature anomaly, °C above the 1991–2020 average: November 2026, the previous November record (November 2023) and the previous record for any month (September 2023)"
+unit: "°C"
+label_decimals: 2
+rows:
+  - {label: "November 2026", value: 1.16, note: "+1.16°C"}
+  - {label: "November 2023 (previous November record)", value: 0.85, note: "+0.85°C"}
+  - {label: "September 2023 (previous record, any month)", value: 0.93, note: "+0.93°C"}
+licence: reported
+source_line: "Copernicus Climate Change Service (C3S), ERA5, November 2026 climate bulletin; retrieved 11 Dec 2026"
+alt: "Bar chart of global-average surface air temperature anomalies against the 1991 to 2020 average. November 2026 was 1.16 degrees Celsius above average, beating the previous November record of 0.85 degrees set in November 2023 and the previous record for any month of 0.93 degrees set in September 2023. Against the 1850 to 1900 pre-industrial reference, November 2026 was 2.05 degrees warmer, the first month on record to exceed 2 degrees."

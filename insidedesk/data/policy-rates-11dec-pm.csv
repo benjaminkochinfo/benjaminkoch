@@ -1,0 +1,9 @@
+# Inside Desk chart data: policy-rates-11dec-pm
+"# Source: Fed, Bank of England, RBNZ, Bank of Canada and ECB, policy rates in force on 11 Dec 2026"
+# Licence: Figures as reported by the named organisations; facts cited with attribution.
+label,value,derived_by_inside_desk,note
+"Federal Reserve, target range upper limit",4.25,no,4.25%
+"Bank of England, Bank Rate",4.0,no,4.00%
+"Reserve Bank of New Zealand, OCR",3.0,no,3.00%
+"Bank of Canada, overnight target",2.75,no,2.75%
+"ECB, deposit facility rate (decision 17 Dec)",2.5,no,2.50%

@@ -1,0 +1,13 @@
+id: wohngeld-states-11dec-pm
+kind: hbar
+kicker: "Ordinary · Housing benefit"
+title: "Housing benefit: 5.8% of households in MV, 1.9% in Bavaria"
+subtitle: "Share of private households receiving Wohngeld (housing benefit) at the end of 2025, Mecklenburg-Vorpommern, Germany as a whole and Bavaria"
+unit: "%"
+rows:
+  - {label: "Mecklenburg-Vorpommern (highest share)", value: 5.8, note: "5.8%"}
+  - {label: "Germany", value: 3.2, note: "3.2%"}
+  - {label: "Bavaria (lowest share)", value: 1.9, note: "1.9%"}
+licence: destatis
+source_line: "Destatis, press release 339 of 25 Sep 2026 (end-2025); retrieved 11 Dec 2026 · dl-de/by-2-0"
+alt: "Bar chart of the share of private households receiving Wohngeld, the German housing benefit, at the end of 2025. Mecklenburg-Vorpommern had the highest share at 5.8 percent, Germany as a whole 3.2 percent and Bavaria the lowest at 1.9 percent. Around 1.3 million households received housing benefit at the end of 2025, 7.2 percent more than a year earlier."
