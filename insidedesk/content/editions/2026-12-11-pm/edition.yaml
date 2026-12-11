@@ -77,7 +77,11 @@ epaper:
   - 56-dead-since-august-el-ni-o-floods-ecuador-s-co
   - third-largest-then-gone-the-2026-ozone-hole-clos
   - two-holiday-pauses-trump-says-putin-agrees
+  - fifty-minutes-with-kyiv-zelensky-and-trump-speak
   updates:
   - time: '2026-12-11T19:32:44+01:00'
     text: 'Security: Trump says Putin agreed to two holiday ceasefires'
     piece: two-holiday-pauses-trump-says-putin-agrees
+  - time: '2026-12-11T21:36:09+01:00'
+    text: 'Security: Zelensky and Trump speak after the ceasefire announcement'
+    piece: fifty-minutes-with-kyiv-zelensky-and-trump-speak
