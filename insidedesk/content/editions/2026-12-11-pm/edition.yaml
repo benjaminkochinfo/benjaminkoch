@@ -52,7 +52,7 @@ articles:
 - twice-on-one-bridge-russia-strikes-kyiv-s-south
 - 2-05-c-in-november-the-first-month-on-record-abo
 epaper:
-  available: '2026-12-11T18:30:00+01:00'
+  available: "2026-12-11T18:30:00+01:00"
   extras:
   - a-reversal-of-last-year-s-cuts-the-gavi-board-restores-vaccine-support
   - joint-buying-local-production-the-eu-adopts-the-critical-medicines-act
@@ -76,4 +76,8 @@ epaper:
   - next-week-in-belarus-a-major-prisoner-exchange-planned
   - 56-dead-since-august-el-ni-o-floods-ecuador-s-co
   - third-largest-then-gone-the-2026-ozone-hole-clos
-  updates: []
+  - two-holiday-pauses-trump-says-putin-agrees
+  updates:
+  - time: '2026-12-11T19:32:44+01:00'
+    text: 'Security: Trump says Putin agreed to two holiday ceasefires'
+    piece: two-holiday-pauses-trump-says-putin-agrees
