@@ -1,0 +1,29 @@
+id: us-cpi-items-13dec
+kind: hbar
+kicker: Markets · US prices
+title: 'US prices 3.7% up: airfares 29.7%, health care 1.6%'
+subtitle: US consumer price index, change on November 2025, %, November 2026, selected items, all items and core (excluding food and energy)
+unit: '%'
+label_decimals: 1
+rows:
+- label: Airline fares
+  value: 29.7
+- label: Gasoline
+  value: 22.2
+- label: Car repairs
+  value: 6.5
+- label: All items
+  value: 3.7
+- label: Shelter
+  value: 3.7
+- label: Electricity
+  value: 3.7
+- label: Groceries
+  value: 3.1
+- label: Core (excl. food and energy)
+  value: 2.9
+- label: Health care
+  value: 1.6
+licence: reported
+source_line: U.S. Bureau of Labor Statistics, CPI for November 2026 (released 10 Dec 2026), as tabulated by Economy Facts and reported by CNBC · retrieved 13 Dec 2026
+alt: Bar chart of annual US consumer price inflation in November 2026 for selected items. Airline fares rose 29.7 percent and gasoline 22.2 percent on a year earlier, car repairs 6.5 percent. All items, shelter and electricity each rose 3.7 percent, groceries 3.1 percent, core prices excluding food and energy 2.9 percent and health care 1.6 percent.

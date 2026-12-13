@@ -1,0 +1,27 @@
+id: de-energy-prices-13dec
+kind: hbar
+kicker: Ordinary life · Prices
+title: Heating oil +68.8%, electricity −3.9% in a year
+subtitle: 'Germany, consumer prices, change on November 2025, %, November 2026: energy items, overall index, core (excluding food and energy) and food'
+unit: '%'
+label_decimals: 1
+rows:
+- label: Heating oil
+  value: 68.8
+- label: Motor fuels
+  value: 19.8
+- label: Firewood, pellets, solid fuels
+  value: 13.0
+- label: Energy, total
+  value: 9.6
+- label: All items (CPI)
+  value: 2.6
+- label: Core (excl. food and energy)
+  value: 2.2
+- label: Food
+  value: 0.8
+- label: Electricity
+  value: -3.9
+licence: destatis
+source_line: Statistisches Bundesamt (Destatis), consumer price index for November 2026, press release No. 429 of 10 Dec 2026 · dl-de/by-2-0
+alt: Bar chart of annual price changes in Germany in November 2026. Heating oil cost 68.8 percent more than a year earlier, motor fuels 19.8 percent more and firewood, pellets and other solid fuels 13.0 percent more. Energy as a whole rose 9.6 percent. All consumer prices rose 2.6 percent, core prices excluding food and energy 2.2 percent and food 0.8 percent. Electricity was 3.9 percent cheaper.

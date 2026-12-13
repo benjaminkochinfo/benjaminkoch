@@ -1,0 +1,81 @@
+date: '2026-12-13'
+slot: sun
+published: '2026-12-13T10:00:00+01:00'
+title: '12–0, 58–50 and minus 3.16%: a week decided by counts'
+standfirst: 'The Fed raised rates unanimously, the Knesset replaced Netanyahu by eight votes, and Wall Street lost 3.16% as AI financing worries met higher rates. Also this Sunday: two Brents, a slogan against a voting rule, a German energy bill split in two, a truce told in dates, a third of adults lonely, ten new medicines, Oracle''s cash test and a hail outbreak counted in claims.'
+closing:
+  title: Before you close the tab
+  published: '2026-12-13T10:00:00+01:00'
+  habit:
+    text: 'Once this week, read one original document in full instead of the coverage of it: the Fed''s statement is nine sentences, a statistics office release a page or two. Ten minutes, with a cup of something warm. Notice how much calmer the original is than what was said about it, and keep that calm for the rest of the week.'
+    note: A habit, not advice.
+  went_right:
+    text: Europe's medicines committee recommended ten new medicines this week, among them the first treatment in the EU to prevent new bone forming outside the skeleton in the very rare disease fibrodysplasia ossificans progressiva, and an mRNA flu vaccine for people aged 50 and over [1]. It also backed the first treatment for a rare kidney disease, primary membranous nephropathy, that had no other approved option [1]. Each opinion now awaits a European Commission decision [1]. For a few families, a monthly committee list is the best news of the year.
+  sentence: Twelve central bankers agreed, fifty-eight lawmakers outvoted fifty, and the oil price on the screen fell while the price of a real cargo did not.
+  euros:
+    text: 'The German fuel discount that lowered the tax on petrol and diesel by almost 17 cents a litre runs out at the end of December [2]. Desk arithmetic: for a 50-litre tank, 17 cents a litre is about €8.50; at one tank a fortnight, that is about €17 a month, if pump prices otherwise stayed where they are. The fuel price cap that follows sets a ceiling, not a lower tax [2]. Meanwhile German electricity was 3.9% cheaper in November than a year earlier, and heating oil 68.8% dearer [3].'
+    note: Desk arithmetic on the cited figures.
+  small_words:
+    term: Dated Brent
+    text: The price of actual cargoes of North Sea crude due to load in the coming days and weeks, as opposed to Brent futures, which are contracts for delivery in a later month. This week the IEA noted that Dated rose towards $100 a barrel in early December while futures fell below $90 [4]. When the two drift apart, the market is telling you that oil now is scarcer than oil later.
+  sources:
+  - n: 1
+    title: Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026
+    publisher: European Medicines Agency
+    url: https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026
+    date: 11 Dec 2026
+  - n: 2
+    title: Bundestag beschließt Spritpreisbremse und kippt 12-Uhr-Regel
+    publisher: FOCUS online
+    url: https://www.focus.de/politik/deutschland/bundestag-beschliesst-spritpreisbremse-und-kippt-12-uhr-regel_9f44ae18-a8c0-4109-a1ce-d88a594ec992.html
+    date: 11 Dec 2026, 12:20
+  - n: 3
+    title: Inflation rate at +2.6% in November 2026 (press release No. 429)
+    publisher: Statistisches Bundesamt (Destatis)
+    url: https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html
+    date: 10 Dec 2026
+  - n: 4
+    title: Oil Market Report – December 2026
+    publisher: International Energy Agency
+    url: https://www.iea.org/reports/oil-market-report-december-2026
+    date: 11 Dec 2026
+articles:
+- the-sunday-long-read-12-0-58-50-and-minus-3-16
+- 73-of-73-the-ecb-s-thursday-with-two-more-commit
+- podium-vs-print-strength-with-openness-and-260-m
+- 58-to-50-israel-gets-a-minority-government-on-pu
+- the-annex-34-38-lonely-every-year-and-less-trust
+- 101-for-a-cargo-85-on-the-screen-two-brents-in-o
+- ordinary-ledger-heating-oil-68-8-electricity-3-9
+- 664-billion-promised-minus-5-billion-in-cash-ora
+- ten-new-medicines-and-an-mrna-flu-vaccine-the-em
+- the-sunday-sequence-15-december-31-december-6-ja
+- 8-000-claims-by-wednesday-a-december-hail-outbre
+epaper:
+  available: '2026-12-13T10:00:00+01:00'
+  spread_chars: 1400
+  extras:
+  - 25-315-60-the-dax-gives-back-2-32-in-a-week
+  - broadcom-10-6-tesla-15-a-week-of-dispersion
+  - scorecard-what-last-sunday-s-edition-said-about
+  - 1-5-in-tokyo-on-friday-if-all-70-economists-are
+  - sunday-in-miami-von-der-leyen-and-costa-meet-xi
+  - 271-786-tonnes-in-a-month-copper-rushes-into-the
+  - 47-against-43-for-israel-s-new-government-starts
+  - 18-december-the-fuel-price-cap-goes-to-the-bunde
+  - 2-7-times-the-odds-of-thriving-the-trusted-adult
+  - 82-ask-it-questions-33-ask-it-for-company
+  - eight-more-reactors-for-france-with-a-decision-i
+  - minus-2-7-million-barrels-a-day-the-demand-side
+  - schools-shut-to-save-gas-iran-s-winter-arithmeti
+  - almost-17-cents-a-litre-what-lapses-on-31-decemb
+  - computers-13-6-toys-5-3-the-christmas-shelf-in-f
+  - ownership-kept-and-lutnick-next-nvidia-s-week-in
+  - 303-million-shares-and-61-5-billion-the-rest-of
+  - 87-new-drug-shortages-by-september-and-the-wipes
+  - a-rare-kidney-disease-gets-its-first-approved-op
+  - four-dead-in-kyiv-25-on-two-buses-the-day-the-tr
+  - a-russian-correspondent-in-the-bargain
+  - 829-16-million-tonnes-the-world-s-wheat-harvest
+  - near-100-el-ni-o-until-march-the-season-planners
+  updates: []

@@ -1,0 +1,12 @@
+# Inside Desk chart data: de-energy-prices-13dec
+"# Source: Statistisches Bundesamt (Destatis), consumer price index for November 2026, press release No. 429 of 10 Dec 2026 · dl-de/by-2-0"
+# Licence: Statistisches Bundesamt (Destatis). Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0).
+label,value,derived_by_inside_desk,note
+Heating oil,68.8,no,
+Motor fuels,19.8,no,
+"Firewood, pellets, solid fuels",13.0,no,
+"Energy, total",9.6,no,
+All items (CPI),2.6,no,
+Core (excl. food and energy),2.2,no,
+Food,0.8,no,
+Electricity,-3.9,no,
