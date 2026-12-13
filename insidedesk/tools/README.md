@@ -3,6 +3,49 @@
 Everything Inside Desk needs lives in `InsideDesk.html` (front page, generated) and `insidedesk/`.
 Nothing here touches any other page of benjaminkoch.info. `q7c/` (the old text generator) is retired.
 
+## The Sunday weekly (since 13 December 2026) — start here
+Inside Desk is now **one issue a week, published on Sunday**. The daily morning/evening editions and their ePapers are
+retired; every one of them stays in the archive at its own address and is still rebuilt (never rewritten) by the same build.
+House guide for the issue itself (sections, word counts, quality bar): **insidedesk/WEEKLY.md**.
+
+**Files.** One folder per issue: insidedesk/content/weekly/YYYY-wNN/issue.yaml plus one <slug>.md per piece
+(front matter: title, dek, section [long-read | one-chart | podium-vs-print | room], room [money | map | engine | living],
+kicker, desk, pull, charts, sources; Podium vs Print also podium/print/verdict). Body text uses [n] source numbers and
+[[chart:<id>]] for a Desk Plate chart, exactly like the daily pieces. tools/weekly.py renders, per issue:
+insidedesk/weekly/YYYY-wNN/ index.html (issue page, every piece in full), <slug>.html (one page per piece),
+magazine.html (the magazine ePaper), inside-desk-YYYY-wNN.pdf (full text, A4, page-numbered contents) and cover.png;
+plus insidedesk/og/weekly-YYYY-wNN.png. While at least one issue is published, InsideDesk.html is the weekly front page
+(latest issue, reader note, Seven Numbers, Long Read, one chart, four rooms, weekly shelf, Ledger, daily archive).
+archive.html and epaper/index.html list weekly issues on top; feed.xml and sitemap.xml carry the issue and every piece.
+
+**Week NN, step by step** (Berlin time; run from the repo root in a clean copy of origin/main):
+```bash
+export PATH=/workspace/chs/bin:$PATH                 # build-only Chrome (PDF, PNG, OG)
+python3 insidedesk/tools/weekly.py new 2026-w51      # scaffold content/weekly/2026-w51/issue.yaml (published: PUBLISHED_AT)
+#  … write the pieces (<slug>.md) and fill issue.yaml; list every slug under pieces: in reading order …
+#  new charts: one YAML per chart in content/charts/ (Desk Plate rules below), CSV in data/
+python3 insidedesk/tools/weekly.py stamp 2026-w51    # writes the REAL release time (now, Berlin) into published:
+python3 insidedesk/tools/build.py --fetch <new-chart-ids>   # or --offline when every chart CSV is already committed
+python3 insidedesk/tools/validate.py && bash insidedesk/tools/check_paths.sh
+git status --porcelain insidedesk/data insidedesk/charts insidedesk/epaper insidedesk/og   # restore anything published that changed:
+git checkout -- <changed published CSV/SVG/PNG/ePaper files>                                 # (new files for this week stay)
+git add InsideDesk.html insidedesk && git commit -m "Update" && git push origin HEAD:main   # one push, empty body
+```
+Then confirm by direct curl: /InsideDesk.html, /insidedesk/weekly/2026-w51/, /magazine.html, the PDF, and an old daily URL.
+
+**Rules that bite.**
+* Stamp only at release. published: PUBLISHED_AT (or a time in the future) keeps an issue completely unbuilt; the
+  stamp is never edited afterwards and never backdated. The issue, its pages, the magazine, the PDF and the JSON-LD all
+  show that one real time.
+* The magazine and PDF are locked by insidedesk/weekly/YYYY-wNN/render.sha256: an unchanged issue keeps its published
+  magazine, PDF and cover. A correction to a published issue changes the lock on purpose; log it on the method page.
+* In a weekly build the "newest" charts (fetched online and given -paper variants) are the latest issue's charts;
+  older daily charts are left as published. If a build still rewrites a published CSV "Retrieved" line, restore it with git checkout.
+* --no-png rebuilds daily ePaper index.html files without the fit pass; never commit those (git checkout insidedesk/epaper/20*).
+* validate.py checks weekly issues too: template placeholders, missing files, archive/ePaper index/feed/sitemap links,
+  piece pages, chart CSV links, and the strings "Draft", "noindex", "PUBLISHED_AT" and "GitHub" in weekly pages.
+* The daily-edition sections below still describe how the archived editions were made and are still built.
+
 ## One command
 ```bash
 insidedesk/tools/publish.sh            # fetch data → charts (SVG+PNG+CSV) → pages → feed → sitemap → validate → path guard

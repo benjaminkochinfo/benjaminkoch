@@ -37,7 +37,7 @@
   function tick(){
     var d=new Date(), o=parts(d), tz=o.timeZoneName||"";
     $$("[data-clock]").forEach(function(el){el.textContent=o.weekday+" "+o.hour+":"+o.minute+" "+tz});
-    $$("[data-next]").forEach(function(el){el.textContent="Next: "+nextEdition(d)+" · Morning 08:30 · Evening 18:30 · Sunday 10:00, Berlin time"});
+    $$("[data-next]").forEach(function(el){el.textContent="Inside Desk is now a Sunday weekly · a new issue every Sunday, Berlin time"});
   }
   tick(); setInterval(tick,30000);
   // copy + native share

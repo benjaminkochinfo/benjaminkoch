@@ -4,7 +4,9 @@ Checks: internal links/assets resolve, feed + sitemap are well-formed XML, JSON-
 every article lists sources, every chart has SVG+CSV(+PNG), no unrendered shortcodes,
 no references to the retired generator (q7c/),
 and completeness: every edition, its pieces, closing section and chart CSVs are reachable from archive.html,
-feed.xml, sitemap.xml and the edition page; the front page links the latest and the previous edition."""
+feed.xml, sitemap.xml and the edition page; the front page links the latest and the previous edition.
+Weekly issues (content/weekly/): issue page, magazine, PDF, cover, piece pages, archive/ePaper index/feed/sitemap links,
+no template placeholders, no draft markers; the front page links the latest weekly issue."""
 import json, os, re, sys, xml.dom.minidom
 from html.parser import HTMLParser
 from urllib.parse import urlparse, unquote
@@ -263,6 +265,58 @@ if latest:
                     if not os.path.exists(os.path.join(ROOT, "insidedesk", "charts", _c + _suffix)):
                         problems.append(f"chart {_c}: missing charts/{_c}{_suffix} (light/paper variant for the latest edition)")
         break
+
+# ---- weekly issues (Sunday weekly since 13 Dec 2026; tools/weekly.py): complete, reachable, never a draft or a template
+import weekly as _wk
+_wroot = os.path.join(ROOT, "insidedesk", "content", "weekly")
+_front = _hrefs("InsideDesk.html")
+_ep_idx = _hrefs("insidedesk/epaper/index.html") if os.path.exists(os.path.join(ROOT, "insidedesk/epaper/index.html")) else set()
+_w_due = []
+for _k in (sorted(os.listdir(_wroot)) if os.path.isdir(_wroot) else []):
+    _yf = os.path.join(_wroot, _k, "issue.yaml")
+    if not os.path.exists(_yf): problems.append(f"weekly folder {_k}: no issue.yaml"); continue
+    _w = yaml.safe_load(open(_yf, encoding="utf-8"))
+    for _path, _ph in _wk.PLACEHOLDERS.items():
+        _v = _w
+        for _p in _path: _v = _v.get(_p) if isinstance(_v, dict) else None
+        if isinstance(_v, str) and _v.strip() == _ph: problems.append(f"weekly {_k}: issue.yaml {'.'.join(_path)} is still the template placeholder")
+    for _f in os.listdir(os.path.join(_wroot, _k)):
+        if _f.endswith(".md") and _f[:-3] not in (_w.get("pieces") or []): problems.append(f"weekly {_k}: {_f} exists but is not listed under pieces")
+    if str(_w.get("published")) == _wk.TEMPLATE: continue
+    if _dt.datetime.fromisoformat(str(_w["published"])) > _dt.datetime.now(_dt.timezone.utc): continue
+    _w_due.append((str(_dt.datetime.fromisoformat(str(_w["published"])).astimezone(_dt.timezone.utc)), _k))
+    _d = f"insidedesk/weekly/{_k}"
+    for _f in ("index.html", "magazine.html", "cover.png", f"inside-desk-{_k}.pdf"):
+        if not os.path.exists(os.path.join(ROOT, _d, _f)): problems.append(f"weekly {_k}: {_d}/{_f} missing")
+    _pdf = os.path.join(ROOT, _d, f"inside-desk-{_k}.pdf")
+    if os.path.exists(_pdf) and open(_pdf, "rb").read(5) != b"%PDF-": problems.append(f"weekly {_k}: PDF is not a PDF")
+    _ipg = f"{_d}/index.html"
+    if _ipg not in arch: problems.append(f"weekly {_k}: issue page not linked from archive.html")
+    if _ipg not in _ep_idx: problems.append(f"weekly {_k}: issue not linked from the ePaper index")
+    if BASE + _d + "/" not in smap: problems.append(f"weekly {_k}: issue page not in sitemap.xml")
+    if BASE + _d + "/" not in feed_links: problems.append(f"weekly {_k}: issue not in feed.xml")
+    _ilinks = _hrefs(_ipg) if os.path.exists(os.path.join(ROOT, _ipg)) else set()
+    for _p in _w.get("pieces") or []:
+        _mf = os.path.join(_wroot, _k, _p + ".md")
+        if not os.path.exists(_mf): problems.append(f"weekly {_k}: piece {_p}.md missing"); continue
+        _pm = _fm(_mf)
+        if not _pm.get("sources"): problems.append(f"weekly {_k}: piece {_p} has no sources")
+        _pp = f"{_d}/{_p}.html"
+        if not os.path.exists(os.path.join(ROOT, _pp)): problems.append(f"weekly {_k}: piece page {_pp} missing"); continue
+        if _pp not in _ilinks: problems.append(f"weekly {_k}: {_pp} not linked from the issue page")
+        if BASE + _pp not in smap: problems.append(f"weekly {_k}: {_pp} not in sitemap.xml")
+        if BASE + _pp not in feed_links: problems.append(f"weekly {_k}: {_pp} not in feed.xml")
+        for _c in _pm.get("charts") or []:
+            if f"insidedesk/data/{_c}.csv" not in _ilinks: problems.append(f"weekly {_k}: no CSV link for chart {_c} on the issue page")
+    for _dp2, _dn2, _fn2 in os.walk(os.path.join(ROOT, _d)):
+        for _f in _fn2:
+            if _f.endswith(".html"):
+                _t = open(os.path.join(_dp2, _f), encoding="utf-8").read()
+                for _bad in ("Draft · not published", "Draft, not published", "DRAFT", "noindex", "PUBLISHED_AT", "GitHub"):
+                    if _bad in _t: problems.append(f"weekly {_k}: {_f} contains '{_bad}'")
+if _w_due:
+    _lk = max(_w_due)[1]
+    if f"insidedesk/weekly/{_lk}/index.html" not in _front: problems.append(f"front page does not link the latest weekly issue {_lk}")
 
 print("\n".join(problems) if problems else f"✓ validate ok — {len(pages)} pages checked · {n_eds} edition(s) complete in archive, feed and sitemap · ePaper checked" + (f" · {len(_ready)} chart spec(s) prepared, not used yet: {', '.join(sorted(_ready))}" if _ready else ""))
 sys.exit(1 if problems else 0)

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Inside Desk only. The front page https://benjaminkoch.info/InsideDesk.html lives outside /insidedesk/; submit it in Search Console. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/magazine.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/the-week-the-receipts-came-due.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/two-brents-one-week.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/europes-sharpest-trade-weapon-is-a-voting-rule.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/the-ai-trade-met-its-auditor.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/three-committees-three-foregone-conclusions.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/a-truce-is-a-claim-a-prisoner-exchange-is-a-receipt.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/minority-rule-by-the-rules.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/664-billion-promised-minus-5-billion-in-hand.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/energy-is-how-long-not-how-fast.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/2-05-degrees-and-the-bill-arrives-as-a-claim-form.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/progress-by-committee.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/lonely-people-trust-the-counter-less.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://benjaminkoch.info/insidedesk/weekly/2026-w50/your-inflation-rate-depends-on-your-boiler.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://benjaminkoch.info/insidedesk/archive.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://benjaminkoch.info/insidedesk/method.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://benjaminkoch.info/insidedesk/support.html</loc><lastmod>2026-12-13</lastmod></url>

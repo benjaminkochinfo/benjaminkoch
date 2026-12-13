@@ -15,7 +15,7 @@ from email.utils import format_datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import yaml, markdown  # pip install pyyaml markdown
-import sources, charts, epaper, proc
+import sources, charts, epaper, proc, weekly
 
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))      # repo root
 # Box Chrome hangs headless since 23 Oct 2026; prefer the build-only Chrome-for-Testing copy when present.
@@ -31,7 +31,7 @@ SUPPORT_URL = "https://www.paypal.me/quietcontinuity"
 SUPPORT_HANDLE = "quietcontinuity"
 AMOUNTS = [3, 8, 25]
 AUTHOR = "Dr. Benjamin Koch"
-DESCRIPTION = ("A twice-daily brief on markets, geo-economics, politics, psychology and ordinary life. "
+DESCRIPTION = ("A free Sunday weekly on markets, geo-economics, politics, psychology and ordinary life: eleven desks, one week, counted. "
                "Optimistic by habit. Data first. Commentary, not advice.")
 PUBLISHER = dict(name="Dr. Benjamin Koch", service="Inside Desk", careOf="c/o MDC Management #1409",
                  street="Welserstraße 3", zip="87463", city="Dietmannsried",
@@ -329,6 +329,7 @@ def head(page, title, desc, canonical, og_image, og_type="website", jsonld=None,
 <div class="progress" aria-hidden="true"><span></span></div>
 '''
 
+WK = []   # weekly issues, newest first (weekly.py; filled in main)
 EP = {}   # edition key -> ePaper issue model (filled in main before any page is written)
 EP_SCHEDULE = ("Morning ePaper 06:30 (website 08:30) · Evening ePaper 18:30, updated until 22:30 · Sunday Magazine 10:00, Berlin time")
 
@@ -349,7 +350,7 @@ def masthead(page, current=""):
       <span class="logo" aria-hidden="true"><span class="cursor"></span>ID</span>
       <span class="brand-txt"><span class="name">Inside Desk</span><span class="anywhere">ANYWHERE</span></span>
     </a>
-    <p class="tag">Twice-daily brief for people who prefer incentives to applause.</p>
+    <p class="tag">The week, counted. A Sunday weekly for people who prefer incentives to applause.</p>
     <div class="mast-meta">
       <span class="chip clock" data-clock aria-live="off">Berlin time</span>
       <button class="theme-btn" type="button" data-theme-toggle title="Switch between the dark terminal and the light paper theme"><span class="sr">Switch to </span><span class="t-paper"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M3.4 12.6l1.1-1.1M11.5 4.5l1.1-1.1"/></svg><span class="lbl">Paper</span> <span class="sr">theme</span></span><span class="t-term"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z"/></svg><span class="lbl">Terminal</span> <span class="sr">theme</span></span></button>
@@ -357,7 +358,7 @@ def masthead(page, current=""):
     </div>
   </div>
   <nav class="wrap nav" aria-label="Sections">
-    {nav("Today", HOME, "home")}{nav("Archive", "insidedesk/archive.html", "archive")}{nav("ePaper", "insidedesk/epaper/index.html", "epaper")}{nav("Method", "insidedesk/method.html", "method")}{nav("Shelf", "insidedesk/shelf.html", "shelf")}{nav("Support", "insidedesk/support.html", "support")}<a href="{rel(page, 'insidedesk/feed.xml')}">RSS</a>
+    {nav("This week", HOME, "home")}{nav("Archive", "insidedesk/archive.html", "archive")}{nav("ePaper", "insidedesk/epaper/index.html", "epaper")}{nav("Method", "insidedesk/method.html", "method")}{nav("Shelf", "insidedesk/shelf.html", "shelf")}{nav("Support", "insidedesk/support.html", "support")}<a href="{rel(page, 'insidedesk/feed.xml')}">RSS</a>
   </nav>
 </header>
 '''
@@ -618,7 +619,7 @@ def edition_block(page, ed, rendered, h1=True):
   <div class="kicker">{e(ed['slot_name'])} · {e(pretty_day(ed['d']))} · {ed['pub']:%H:%M} {tzlabel(ed['pub'])}</div>
   <{tag} id="ed-h" class="edition-title">{e(ed['title'])}</{tag}>
   <p class="lede-sub">{e(ed['standfirst'])}</p>
-  <p class="meta-line"><span data-next data-latest-slot="{LATEST_SLOT}">Morning 08:30 · Evening 18:30 · Sunday 10:00, Berlin time</span></p>
+  <p class="meta-line"><span data-next data-latest-slot="{LATEST_SLOT}">Inside Desk is now a Sunday weekly · a new issue every Sunday, Berlin time</span></p>
   {f'<p class="ep-line">{ep_links(page, ed)}</p>' if ed["key"] in EP else ""}
 </section>
 <div class="layout">
@@ -728,12 +729,11 @@ def epaper_index_page():
 <p class="faint">{e(ep_status(i))} · {i["meta"]["pages"]} pages · {i["meta"]["pieces"]} pieces</p>
 <p class="ep-actions"><a class="btn btn-amber" href="{rel(page, i["dir"] + "/index.html")}">Open the ePaper</a> <a class="btn" href="{rel(page, i["dir"] + "/" + i["pdf"])}" download>Download the PDF</a>{f' <a class="btn" href="{rel(page, i["dir"] + "/index.html")}#page-3">Latest</a>' if i["ed"]["slot"] == "pm" else ""}</p></div></section>''' if i else ""
     inner = f'''<div class="kicker">ePaper</div><h1 class="headline">Inside Desk, as pages</h1>
-<p class="deck">The same edition as the website, laid out as a newspaper: every desk on its own page, interactive charts, a reading view, search, and a PDF to keep. Some pieces appear only here, and each carries the time it was added.</p>
+<p class="deck">The weekly magazine, and every daily edition laid out as a newspaper: every desk on its own page, interactive charts, a reading view, search, and a PDF to keep.</p>
 {latest}
-<section class="ep-sched" aria-labelledby="ep-s"><h2 id="ep-s" class="section-h">When it appears</h2><ul class="rhythm">
-<li><b>06:30</b> Morning ePaper. The website's morning edition follows at 08:30, built from the same pieces.</li>
-<li><b>18:30</b> Evening ePaper. It can be updated until 22:30; an “Updated” time and a Latest page show what changed and when.</li>
-<li><b>Sun 10:00</b> The Sunday Magazine. Saturday is closed.</li></ul><p class="faint">Berlin time (CET in winter, CEST in summer). Free, like everything here. After you open an issue once, it stays readable offline on that device.</p></section>
+{weekly.epaper_block(page, WK)}<section class="ep-sched" aria-labelledby="ep-s"><h2 id="ep-s" class="section-h">How it appears now</h2><ul class="rhythm">
+<li><b>Sunday</b> Inside Desk is now a Sunday weekly. Each issue comes as a magazine with the full text of every piece and a PDF to keep.</li>
+<li><b>Archive</b> The daily morning, evening and Sunday ePapers published until 13 December 2026 stay below, each at its own address, exactly as published.</li></ul><p class="faint">Berlin time (CET in winter, CEST in summer). Free, like everything here. After you open a daily issue once, it stays readable offline on that device.</p></section>
 <section aria-labelledby="ep-a"><h2 id="ep-a" class="section-h">ePaper archive</h2>{"".join(rows)}<p class="faint">Every issue stays at its own address. The website <a href="{rel(page, "insidedesk/archive.html")}">archive</a> lists them under their day, too.</p></section>'''
     return simple_page(page, "ePaper", "The Inside Desk ePaper: every edition as pages, with interactive charts, a reading view and a PDF. Free.", inner, "epaper")
 
@@ -792,12 +792,12 @@ def archive_page(eds, se=None):
         out.append(f'''<details class="ar-day-d"{" open" if d == newest_day else ""}><summary><time datetime="{d.isoformat()}">{e(pretty_day(d))}</time><span class="ar-n">{" · ".join(parts)}</span></summary><div class="ar-rows">{rows}</div></details>''')
     if month: out.append("</div></section>")
     series = f' The Ledger pieces from <a href="{rel(page, se["path"])}">{e(se["title"])}</a> sit under the day they are about.' if se else ""
-    inner = f'''<div class="kicker">Archive</div><h1 class="headline">2026, day by day</h1>
+    inner = f'''<div class="kicker">Archive</div><h1 class="headline">Every issue, every edition</h1>
 <p class="deck">Newest first. Open a day to see its editions, open an edition to see every piece.{series}</p>
 <nav class="tl-jump" aria-label="Months">{" · ".join(f'<a href="#{i}">{e(l)}</a>' for i, l in months)}</nav>
 <p class="faint">{len(eds)} edition(s) · {sum(len(ed["arts"]) for ed in eds)} edition piece(s){f' · {len(se["arts"])} Ledger piece(s)' if se else ''}{f' · {len(EP)} ePaper issue(s), all in the <a href="{rel(page, "insidedesk/epaper/index.html")}">ePaper archive</a>' if EP else ''}. Every edition stays at its own address.</p>
-<div class="archive-c">{"".join(out)}</div>'''
-    return simple_page(page, "Archive", "Every Inside Desk edition and The 2026 Ledger, day by day.", inner, "archive")
+{weekly.archive_block(page, WK)}<div class="archive-c">{"".join(out)}</div>'''
+    return simple_page(page, "Archive", "Every Inside Desk weekly issue, every daily edition and The 2026 Ledger.", inner, "archive")
 
 def ledger_page(se, rendered):
     page = se["path"]
@@ -822,7 +822,8 @@ def method_page():
 <div class="thesis-grid">{theses}</div>
 <div class="prose">
 <h2>The rhythm</h2>
-<p>Morning at 08:30, evening at 18:30, Monday to Friday; the Sunday long-read at 10:00. All times are Berlin time: CET in winter, CEST in summer. Saturday is closed. Each edition carries one lead piece and a few short desk notes. Fewer pieces, more work in each.</p>
+<p>Since 13 December 2026, Inside Desk is a Sunday weekly: one issue a week, all eleven desks in four rooms, every piece in full on the website, in the magazine and in a PDF. Each issue carries the real time it was published, Berlin time (CET in winter, CEST in summer). Until then the desk published twice a day, morning and evening on weekdays and a long-read on Sunday; every one of those editions stays in the archive at its own address.</p>
+<p><strong>The weekly issue.</strong> Seven Numbers; the Long Read, the week in the order incentives actually moved; the Week in One Chart; Podium vs Print; the Exchange Rate, official phrases converted into plain words; the four rooms (Money, Map, Engine, Living); the Scorecard, where we grade our own earlier calls; the Footnote of the Week; a short quiz; next week in dates; and the close.</p>
 <h2>Formats</h2>
 <p><strong>Lead.</strong> The one argument of the edition, with the chart that carries it. <strong>Desk note.</strong> One mechanism, one print, a few paragraphs. <strong>Podium vs Print.</strong> What was said, in the speaker’s own short words, set against what the data did. The verdict is about the gap, never about the person. <strong>Sunday long-read.</strong> The week in the order incentives actually moved.</p>
 <h2>Sources and numbers</h2>
@@ -855,7 +856,7 @@ def support_page():
 </div>
 <div class="prose">
 <h2>Where a gift goes</h2>
-<p>Into time and tools: reading primary sources before they become headlines, pulling the data, drawing the charts, checking every number, and publishing twice a day without ads or a paywall. The desk does not publish a funding target it cannot verify; when there is one, it will be shown here with the real figure.</p>
+<p>Into time and tools: reading primary sources before they become headlines, pulling the data, drawing the charts, checking every number, and publishing every week without ads or a paywall. The desk does not publish a funding target it cannot verify; when there is one, it will be shown here with the real figure.</p>
 <h2>What a gift never buys</h2>
 <p>Coverage, tone, a view, a tip, or early access. There are no paid tiers. Everyone reads the same letter.</p>
 </div>
@@ -929,7 +930,7 @@ def imprint_page():
     <div class="kicker">Imprint</div>
     <h1 class="headline">Provider identification</h1>
     <p>Information according to applicable provider-identification rules for digital editorial services.</p>
-    <p><strong>Service</strong><br>Inside Desk<br>Independent editorial letter · weekday morning and evening editions · Sunday long-read</p>
+    <p><strong>Service</strong><br>Inside Desk<br>Independent editorial magazine · weekly, every Sunday (the daily editions published until 13 December 2026 remain in the archive)</p>
     <p><strong>Publisher</strong><br>{P['name']}<br>{P['careOf']}<br>{P['street']}<br>{P['zip']} {P['city']}<br>{P['country']}</p>
     <p><strong>Responsible editor</strong><br>{P['visdp']}<br>{P['careOf']}<br>{P['street']}<br>{P['zip']} {P['city']}<br>{P['country']}</p>
     <p><strong>Contact</strong><br>Email: <a href="mailto:insidedesk@benjaminkoch.info">insidedesk@benjaminkoch.info</a><br>Post: {P['name']}, {P['careOf']}, {P['street']}, {P['zip']} {P['city']}, {P['country']}</p>
@@ -960,6 +961,7 @@ def feed_xml(eds, rendered, se=None):
     <description>{e(a.dek)}</description>
     <content:encoded><![CDATA[{content.replace("]]>", "]]&gt;")}]]></content:encoded>
   </item>''')
+    items = weekly.feed_items(WK, rendered) + items
     for i in sorted(EP.values(), key=lambda i: i["avail"], reverse=True):
         url = BASE + i["dir"] + "/"
         xs = f' Includes {len(i["extras"])} ePaper-only pieces, added {i["extras_added"]:%H:%M} {tzlabel(i["extras_added"])}.' if i["extras"] else ""
@@ -973,7 +975,7 @@ def feed_xml(eds, rendered, se=None):
     <description>{e(i["ed"]["title"] + " " + i["ed"]["standfirst"] + xs)}</description>
     <enclosure url="{url}{i["pdf"]}" length="{i.get("pdf_size", 0)}" type="application/pdf"/>
   </item>''')
-    now = format_datetime(max([eds[0]["pub"]] + [a.pub for a in eds[0]["arts"]] + ([se["pub"]] if se else []) + [i["last"] for i in EP.values()]))
+    now = format_datetime(max([eds[0]["pub"]] + [a.pub for a in eds[0]["arts"]] + ([se["pub"]] if se else []) + [i["last"] for i in EP.values()] + [w["pub"] for w in WK]))
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
@@ -990,7 +992,7 @@ def feed_xml(eds, rendered, se=None):
 '''
 
 def sitemap_xml(eds, se=None):
-    latest = max([eds[0]["pub"]] + ([se["pub"]] if se else []))
+    latest = max([eds[0]["pub"]] + ([se["pub"]] if se else []) + [w["pub"] for w in WK])
     urls = [("insidedesk/archive.html", latest), ("insidedesk/method.html", eds[0]["pub"]), ("insidedesk/support.html", eds[0]["pub"])]
     if se:
         urls.append((se["path"], se["pub"]))
@@ -1001,6 +1003,7 @@ def sitemap_xml(eds, se=None):
     if EP:
         urls.append(("insidedesk/epaper/index.html", max(i["last"] for i in EP.values())))
         urls += [(i["dir"] + "/", i["last"]) for i in EP.values()]
+    urls = weekly.sitemap_urls(WK) + urls
     body = "\n".join(f"  <url><loc>{BASE}{p}</loc><lastmod>{t.date().isoformat()}</lastmod></url>" for p, t in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<!-- Inside Desk only. The front page {BASE}{HOME} lives outside /insidedesk/; submit it in Search Console. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n'
 
@@ -1064,13 +1067,18 @@ def main():
     global LATEST_SLOT
     LATEST_SLOT = max(f"{x['d'].isoformat()} {x['slot_time']}" for x in eds)  # Berlin wall time of the newest covered slot
     se = load_ledger()
+    weekly.B = sys.modules[__name__]
+    global WK
+    WK = weekly.load_issues(now)
     used = {c for ed in eds for a in ed["arts"] for c in a.charts} | ({c for a in se["arts"] for c in a.charts} if se else set())
     # An embargoed edition's ePaper can already be out (06:30 before the 08:30 website): its charts need data too.
     used |= {c for ed in embargo for a in ed["arts"] for c in a.charts}
+    used |= weekly.charts_used(WK)
     print(f"Inside Desk build · {len(eds)} edition(s) · {sum(len(x['arts']) for x in eds)} article(s) · {len(used)} chart(s) · {dt.datetime.now().astimezone(TZ).strftime('%H:%M:%S %Z')}")
     # Online fetch scope: charts used by the newest edition, plus charts with no CSV yet. Charts that only serve
     # older pieces stay as published. --fetch a,b narrows it; --fetch-all refreshes everything.
-    newest = {c for a in eds[0]["arts"] for c in a.charts}
+    # Since the Sunday weekly (13 Dec 2026) the newest charts are the latest weekly issue's; daily charts stay as published.
+    newest = weekly.charts_used(WK[:1]) if WK else {c for a in eds[0]["arts"] for c in a.charts}
     no_csv = {c for c in used if not os.path.exists(os.path.join(DESK, "data", c + ".csv"))}
     fetch_ids = set(used) if args.fetch_all else (set(args.fetch.split(",")) if args.fetch else newest | no_csv)
     rendered = {}
@@ -1133,7 +1141,11 @@ def main():
         write(se["path"], ledger_page(se, rendered))
         if not args.no_png:
             chrome_shot(og_card(se["title"], "Inside Desk · Series", se["dek"], rendered.get("ledger-brent-2026", (None, None))[1]), os.path.join(DESK, "og", "ledger-2026.png"), 1200, 630)
-    write(HOME, home_page(eds, rendered, se))
+    if WK:   # Sunday weekly (from 13 Dec 2026): the front page is the latest issue; daily editions stay in the archive
+        weekly.write_all(WK, rendered, args.no_png)
+        write(HOME, weekly.front_page(WK, eds, rendered, se))
+    else:
+        write(HOME, home_page(eds, rendered, se))
     write("insidedesk/archive.html", archive_page(eds, se))
     write("insidedesk/method.html", method_page())
     write("insidedesk/support.html", support_page())
@@ -1170,7 +1182,7 @@ def main():
             write("insidedesk/feed.xml", feed_xml(eds, rendered, se))
     favicons(args.no_png)
     if not args.no_png:
-        chrome_shot(og_card("The twice-daily brief", "Inside Desk", "Markets, geo-economics, politics, psychology and ordinary life. Optimistic by habit. Data first. Commentary, not advice."),
+        chrome_shot(og_card("The week, counted.", "Inside Desk · Sunday weekly", "Markets, geo-economics, politics, psychology and ordinary life. Optimistic by habit. Data first. Commentary, not advice."),
                     os.path.join(DESK, "og", "default.png"), 1200, 630)
     print(f"done. · {dt.datetime.now().astimezone(TZ).strftime('%H:%M:%S %Z')}")
 

@@ -1,0 +1,365 @@
+year: 2026
+week: 50
+dates: 7–13 December 2026
+published: '2026-12-13T15:17:00+01:00'
+title: '12–0, 58–50, minus 3.16%: the week the receipts came due'
+standfirst: 'A unanimous Fed made money dearer, and everything that ran on promises was asked for proof: AI backlogs, oil futures, two governments without majorities. Also inside: November above 2°C, ten new medicines, a German energy bill split in two, and a truce you can check by the calendar.'
+sentence: Money got a price, promises were asked for receipts, and the dullest machinery in public life — committees, counts and statistics offices — did its job in plain sight.
+note:
+  title: 'A note to readers: Inside Desk is now a Sunday weekly'
+  text: 'From today, Inside Desk comes out once a week, on Sunday. There are no more morning and evening editions. The daily rhythm told you what happened. The weekly can tell you what it meant, with more checking, fewer alerts and one piece per desk worth keeping.
+
+
+    Every daily edition, every ePaper and every article stays exactly where it was, at the same address, in the archive. It is still free, still without ads or trackers, and still yours to forward. Thank you for reading us twice a day. We will try to be worth once a week. The next issue: Sunday 20 December.'
+pieces:
+- the-week-the-receipts-came-due
+- two-brents-one-week
+- europes-sharpest-trade-weapon-is-a-voting-rule
+- the-ai-trade-met-its-auditor
+- three-committees-three-foregone-conclusions
+- a-truce-is-a-claim-a-prisoner-exchange-is-a-receipt
+- minority-rule-by-the-rules
+- 664-billion-promised-minus-5-billion-in-hand
+- energy-is-how-long-not-how-fast
+- 2-05-degrees-and-the-bill-arrives-as-a-claim-form
+- progress-by-committee
+- lonely-people-trust-the-counter-less
+- your-inflation-rate-depends-on-your-boiler
+seven:
+- n: 12–0
+  text: Fed votes to raise its target range to 4%–4.25%
+  sources:
+  - title: Federal Reserve issues FOMC statement
+    publisher: Board of Governors of the Federal Reserve System
+    date: 9 Dec 2026, 14:00 ET
+    url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+- n: 58–50
+  text: Knesset votes for Gadi Eisenkot's government, with no 61-seat majority
+  sources:
+  - title: Knesset approves Eisenkot government, ousting Netanyahu
+    publisher: JNS (Akiva Van Koningsveld)
+    date: 10 Dec 2026, with live updates to 13 Dec
+    url: https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu
+- n: 44 of 83
+  text: Votes for Ulrich Siegmund in Magdeburg; his AfD holds 39 seats
+  sources:
+  - title: Ulrich Siegmund (AfD) ist Ministerpräsident
+    publisher: Landtag von Sachsen-Anhalt
+    date: 8 Dec 2026
+    url: https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident
+  - title: Ulrich Siegmund zum ersten AfD-Ministerpräsidenten Deutschlands gewählt
+    publisher: MDR Sachsen-Anhalt
+    date: 8 Dec 2026, 15:26
+    url: https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-ministerpraesident-siegmund,ministerpraesidentenwahl-naht-100.html
+- n: −3.16%
+  text: The S&P 500 over the week, to 7,066.17
+  sources:
+  - title: 'Weekly Stock Market Recap: S&P 500 Falls 3.16% to 7066.17 as Mega-Cap Tech Declines'
+    publisher: TUNCAX
+    date: 12 Dec 2026, 00:30
+    url: https://tuncax.com/en/news/weekly-stock-market-recap-s-p-500-falls-3-16-to-7066-17-as-mega-cap-tech
+- n: $664bn / −$5bn
+  text: Oracle's contracted backlog against its free cash flow last quarter
+  sources:
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+    publisher: Investing.com (Frank DeMatteo)
+    date: 11 Dec 2026
+    url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
+- n: $101.36 / $84.77
+  text: A physical Brent cargo (8 Dec) against February futures (Fri)
+  sources:
+  - title: 'Crude Oil Prices: Brent – Europe (DCOILBRENTEU)'
+    publisher: U.S. Energy Information Administration via FRED
+    date: retrieved 13 Dec 2026, 09:27 CET
+    url: https://fred.stlouisfed.org/series/DCOILBRENTEU
+  - title: 'Oil Price Today: Brent $84.77 After a 7.5% Weekly Drop'
+    publisher: FinanceFeeds
+    date: 12 Dec 2026
+    url: https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/
+- n: 2.05°C
+  text: November above pre-industrial, the first month over 2°C
+  sources:
+  - title: 'Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels'
+    publisher: Copernicus Climate Change Service
+    date: 9 Dec 2026 (Bonn, 10 Dec 2026)
+    url: https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels
+rooms:
+  money:
+  - Money Room
+  - Markets, money and the committees
+  - - markets
+    - money
+  map:
+  - Map Room
+  - Geo-economics, security and politics
+  - - geoecon
+    - security
+    - politics
+  engine:
+  - Engine Room
+  - Tech, energy and climate
+  - - tech
+    - energy
+    - climate
+  living:
+  - Living Room
+  - Health, the Annex and the Ordinary Ledger
+  - - health
+    - psych
+    - ordinary
+exchange:
+- said: “combining strength with openness”
+  plain: Duties up to two months sooner, and a lower voting bar for safeguards. The openness is in the press release; the strength is in the annex.
+  who: European Commission
+  sources:
+  - title: Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox (IP/26/2720)
+    publisher: European Commission
+    date: 9 Dec 2026
+    url: https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2720/IP_26_2720_EN.pdf
+- said: removed “a second dose of accommodation”
+  plain: 'Rates up a quarter point, with the median projection higher next year. Translation: the medicine is now the dose.'
+  who: Fed chair Kevin Warsh
+  sources:
+  - title: Transcript of Chairman Warsh's Press Conference Opening Statement (preliminary)
+    publisher: Board of Governors of the Federal Reserve System
+    date: 9 Dec 2026
+    url: https://federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf
+- said: “targeting harmful design and functionality, not banning technology for its own sake”
+  plain: 'No social-media accounts for under-16s from 26 May 2027, on around 200 services (count: BBC). It is a ban, with a design brief attached.'
+  who: UK government
+  sources:
+  - title: 'Childhood first: Government raises social media age to 16 from May 2027'
+    publisher: UK Department for Culture, Media and Sport, GOV.UK
+    date: 7 Dec 2026, 22:30 UTC
+    url: https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
+  - title: UK social media ban for under-16s to start on 26 May
+    publisher: BBC News
+    date: 7 Dec 2026, 22:30 UTC
+    url: https://www.bbc.co.uk/news/articles/c6ly59eq830po
+- said: refilled stocks “will eventually absorb a large share” of any surplus
+  plain: Next year's oil glut may partly vanish into tanks. The most bearish word in oil is “surplus”; the most important is “eventually”.
+  who: International Energy Agency
+  sources:
+  - title: Oil Market Report – December 2026
+    publisher: International Energy Agency
+    date: 11 Dec 2026
+    url: https://www.iea.org/reports/oil-market-report-december-2026
+- said: “aufmerksam und wehrhaft”
+  plain: Attentive and able to defend themselves. This one converts at par; we keep it as the control sample.
+  who: Chancellor Friedrich Merz
+  sources:
+  - title: 'Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt: Minister der neuen Regierung vereidigt'
+    publisher: Deutschlandfunk
+    date: 8 Dec 2026, retrieved 17:48 CET
+    url: https://www.deutschlandfunk.de/minister-der-neuen-regierung-vereidigt-100.html
+scorecard:
+- when: 6 Dec
+  said: Futures priced a quarter-point Fed rise to 4.00%–4.25% at between 92% and 97%.
+  happened: The Fed raised the range to 4%–4.25% by 12 votes to 0.
+  grade: Right, but cheap
+  note: We reported what the market priced. A priced event is not news when it happens.
+  sources:
+  - title: Sunday edition, 6 December 2026
+    publisher: Inside Desk
+    date: 6 Dec 2026, 10:00 CET
+    url: https://benjaminkoch.info/insidedesk/2026/12/06/sunday.html
+  - title: Federal Reserve issues FOMC statement
+    publisher: Board of Governors of the Federal Reserve System
+    date: 9 Dec 2026, 14:00 ET
+    url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+- when: 8 Dec
+  said: 42 votes needed in the first two ballots; the AfD holds 39 of 83 seats; the vote is secret.
+  happened: Ulrich Siegmund was elected with 44 votes in the second ballot.
+  grade: Framed, not forecast
+  note: We explained the arithmetic and made no call. Whose were the five votes from outside the AfD is still unknown.
+  sources:
+  - title: '42 of 83, in secret: Magdeburg votes for a premier today'
+    publisher: Inside Desk
+    date: 8 Dec 2026, 08:30 CET
+    url: https://benjaminkoch.info/insidedesk/2026/12/08/42-of-83-in-secret-magdeburg-votes-for-a-premier.html
+  - title: Ulrich Siegmund (AfD) ist Ministerpräsident
+    publisher: Landtag von Sachsen-Anhalt
+    date: 8 Dec 2026
+    url: https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident
+  - title: Ulrich Siegmund zum ersten AfD-Ministerpräsidenten Deutschlands gewählt
+    publisher: MDR Sachsen-Anhalt
+    date: 8 Dec 2026, 15:26
+    url: https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-ministerpraesident-siegmund,ministerpraesidentenwahl-naht-100.html
+- when: 1–4 Dec
+  said: German day-ahead power prices led our Energy desk in several editions running.
+  happened: Readers got one price, repeatedly, and missed the wider energy story.
+  grade: Wrong, fixed
+  note: Since 7 December the Energy desk rotates across oil, gas, nuclear, storage, grids, policy and more. German power appears only when it is the story.
+  sources:
+  - title: '558.05 for Thursday: German power at a four-year high'
+    publisher: Inside Desk
+    date: 2 Dec 2026
+    url: https://benjaminkoch.info/insidedesk/2026/12/02/558-05-for-thursday-german-power-at-a-four-year.html
+  - title: '490.98 against 124.86: power, a year apart'
+    publisher: Inside Desk
+    date: 4 Dec 2026
+    url: https://benjaminkoch.info/insidedesk/2026/12/04/490-98-against-124-86-power-a-year-apart.html
+footnote:
+  quote: Claims could rise because of damage to rooftop solar panels.
+  where: Aon's weekly catastrophe report, on the US hail outbreak of 3–7 December
+  note: One clause, a whole trend. As households put power stations on their roofs, a hailstorm becomes an energy event as well as a property one. The bill reaches insurers first and premiums later.
+  sources:
+  - title: 'Dec severe storm outbreak in US to drive insured losses in single-digit billions: Aon'
+    publisher: Reinsurance News (Saumya Jain)
+    date: 11 Dec 2026
+    url: https://www.reinsurancene.ws/dec-severe-storm-outbreak-in-us-to-drive-insured-losses-in-single-digit-billions-aon/
+quiz:
+- q: By what vote did the Fed raise rates on Wednesday?
+  options:
+  - 12–0
+  - 10–2
+  - 7–5
+  answer: 12–0
+  note: Twelve to nothing, to a range of 4% to 4.25%.
+- q: What was Oracle's free cash flow last quarter, against a $664bn backlog?
+  options:
+  - +$5bn
+  - −$5bn
+  - +$66bn
+  answer: −$5bn
+  note: A backlog is a promise; free cash flow is the receipt.
+- q: How much dearer was heating oil in Germany in November than a year earlier?
+  options:
+  - 9.6%
+  - 19.8%
+  - 68.8%
+  answer: 68.8%
+  note: Electricity was 3.9% cheaper over the same year.
+- q: How far above pre-industrial levels was November 2026, globally?
+  options:
+  - 1.16°C
+  - 1.55°C
+  - 2.05°C
+  answer: 2.05°C
+  note: 1.16°C is the gap to the 1991–2020 average.
+- q: How many votes did Gadi Eisenkot's government get in the Knesset?
+  options:
+  - '61'
+  - '58'
+  - '50'
+  answer: '58'
+  note: 58 for, 50 against, without a 61-seat majority.
+sequence:
+- when: Mon 14 Dec
+  what: Oracle results, after the US close
+  sources:
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+    publisher: Investing.com (Frank DeMatteo)
+    date: 11 Dec 2026
+    url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
+- when: Tue 15 Dec
+  what: US producer prices; up to 303 million Anthropic shares become eligible for sale
+  sources:
+  - title: 'Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss'
+    publisher: Invest Daily Pro
+    date: 12 Dec 2026
+    url: https://investdailypro.com/2026/12/12/dow-jones-48994-week-ahead-after-a-3-5-weekly-loss/
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+    publisher: Investing.com (Frank DeMatteo)
+    date: 11 Dec 2026
+    url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
+- when: 15–16 Dec
+  what: Prisoner exchange of 3,404 people, 1,702 from each side; dates given as tentative
+  sources:
+  - title: 'Russia, Ukraine agree holiday ceasefire: Will it hold?'
+    publisher: Al Jazeera (Nils Adler and AP)
+    date: 12 Dec 2026
+    url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
+- when: Wed 16 Dec
+  what: US retail sales
+  sources:
+  - title: 'Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss'
+    publisher: Invest Daily Pro
+    date: 12 Dec 2026
+    url: https://investdailypro.com/2026/12/12/dow-jones-48994-week-ahead-after-a-3-5-weekly-loss/
+- when: Thu 17 Dec
+  what: 'ECB decision: 73 of 73 economists polled expect 2.75%. Micron reports'
+  sources:
+  - title: Economists unanimously expect ECB rate hike next week – Reuters poll
+    publisher: FXStreet
+    date: 9 Dec 2026
+    url: https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+    publisher: Investing.com (Frank DeMatteo)
+    date: 11 Dec 2026
+    url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
+- when: Fri 18 Dec
+  what: 'Bank of Japan decision: 70 of 70 polled expect 1.5%. Bundesrat on the fuel price cap. Quarterly options expiry'
+  sources:
+  - title: All 70 Economists Expect BOJ December Rate Hike; Dovish Picks May Slow 2027 Tightening
+    publisher: FXBrokerTrust (summarising a Reuters poll)
+    date: 10 Dec 2026
+    url: https://www.fxbrokertrust.com/insights/all-70-economists-expect-boj-december-rate-hike-dovish-picks-may-slow-2027-tightening
+  - title: Bundestag beschließt Spritpreisbremse und kippt 12-Uhr-Regel
+    publisher: FOCUS online
+    date: 11 Dec 2026, 12:20
+    url: https://www.focus.de/politik/deutschland/bundestag-beschliesst-spritpreisbremse-und-kippt-12-uhr-regel_9f44ae18-a8c0-4109-a1ce-d88a594ec992.html
+  - title: 'Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss'
+    publisher: Invest Daily Pro
+    date: 12 Dec 2026
+    url: https://investdailypro.com/2026/12/12/dow-jones-48994-week-ahead-after-a-3-5-weekly-loss/
+- when: 31 Dec
+  what: German fuel discount of almost 17 cents a litre ends
+  sources:
+  - title: Bundestag beschließt Spritpreisbremse und kippt 12-Uhr-Regel
+    publisher: FOCUS online
+    date: 11 Dec 2026, 12:20
+    url: https://www.focus.de/politik/deutschland/bundestag-beschliesst-spritpreisbremse-und-kippt-12-uhr-regel_9f44ae18-a8c0-4109-a1ce-d88a594ec992.html
+- when: 31 Dec–2 Jan
+  what: First holiday truce, from one minute past midnight
+  sources:
+  - title: 'Russia, Ukraine agree holiday ceasefire: Will it hold?'
+    publisher: Al Jazeera (Nils Adler and AP)
+    date: 12 Dec 2026
+    url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
+- when: 6–8 Jan
+  what: Second truce, covering Orthodox Christmas
+  sources:
+  - title: 'Russia, Ukraine agree holiday ceasefire: Will it hold?'
+    publisher: Al Jazeera (Nils Adler and AP)
+    date: 12 Dec 2026
+    url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
+closing:
+  comment: 'A loud week, and a reassuring one. Every big thing that happened was decided by a count someone can check: a committee''s vote, a parliament''s tally, a statistics office''s index, a medicines committee''s list. Markets were rattled, but what rattled them was a filing, and filings are how grown-up economies argue. That is what institutions are for, and this week they did their job in plain sight. Next Sunday we count again.'
+  habit:
+    text: Once this week, read one original document in full instead of the coverage of it. The Fed's statement is nine sentences; a statistics office release is a page or two. Ten minutes, with something warm to drink. Notice how much calmer the original is than what was said about it.
+    note: A habit, not advice.
+  went_right:
+    text: Europe's medicines committee recommended ten new medicines, among them the EU's first treatment to prevent new bone forming outside the skeleton in a very rare disease, and an mRNA flu vaccine for people aged 50 and over [1]. And the WHO counted 13 endemic countries that have eliminated malaria since 2015 [2].
+  euros:
+    text: 'The German fuel discount that cut the tax on petrol and diesel by almost 17 cents a litre runs out on 31 December [3]. Desk arithmetic: about €8.50 on a 50-litre tank, about €17 a month at one tank a fortnight, if pump prices otherwise stayed where they are. The cap that follows sets a ceiling, not a lower tax [3]. Meanwhile electricity was 3.9% cheaper in November than a year earlier, and heating oil 68.8% dearer [4].'
+    note: Desk arithmetic, not a price forecast.
+  small_words:
+    term: Sidecar
+    text: A brake on a stock exchange that briefly pauses computer-driven programme orders when futures move sharply. It is not a halt of all trading. On Friday Seoul's exchange triggered a sell-side sidecar seven minutes into trading [5].
+  sources:
+  - n: 1
+    title: Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026
+    publisher: European Medicines Agency
+    date: 11 Dec 2026
+    url: https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026
+  - n: 2
+    title: Malaria gains under pressure as disease changes and progress slows
+    publisher: World Health Organization
+    date: 9 Dec 2026
+    url: https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows
+  - n: 3
+    title: Bundestag beschließt Spritpreisbremse und kippt 12-Uhr-Regel
+    publisher: FOCUS online
+    date: 11 Dec 2026, 12:20
+    url: https://www.focus.de/politik/deutschland/bundestag-beschliesst-spritpreisbremse-und-kippt-12-uhr-regel_9f44ae18-a8c0-4109-a1ce-d88a594ec992.html
+  - n: 4
+    title: Inflation rate at +2.6% in November 2026 (press release No. 429)
+    publisher: Statistisches Bundesamt (Destatis)
+    date: 10 Dec 2026
+    url: https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html
+  - n: 5
+    title: KOSPI plunges over 5% as Wall Street sell-off broadens
+    publisher: The Korea Times
+    date: 11 Dec 2026, 16:17 KST
+    url: https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens
