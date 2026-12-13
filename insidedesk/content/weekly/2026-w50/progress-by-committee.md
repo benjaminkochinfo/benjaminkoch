@@ -19,7 +19,7 @@ sources:
   url: https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows
 minutes: 2
 ---
-**The list.** At its 7–10 December meeting, the European Medicines Agency's human medicines committee recommended ten new medicines for approval and new uses for nine already on the market. That brings its positive opinions on new medicines to 89 this year [1]. The one most people will meet is mFlusiva, Moderna's mRNA flu vaccine for people aged 50 and over. Pasatru (garetosmab) would be the EU's first treatment to prevent new bone forming outside the skeleton in fibrodysplasia ossificans progressiva, a very rare disease [1]. Gazyvaro was backed for primary membranous nephropathy, a rare kidney disease with no other approved treatment [1].
+**The list.** At its 7-10 December meeting, the European Medicines Agency's human medicines committee recommended ten new medicines for approval and new uses for nine already on the market. That brings its positive opinions on new medicines to 89 this year [1]. The one most people will meet is mFlusiva, Moderna's mRNA flu vaccine for people aged 50 and over. Pasatru (garetosmab) would be the EU's first treatment to prevent new bone forming outside the skeleton in fibrodysplasia ossificans progressiva, a very rare disease [1]. Gazyvaro was backed for primary membranous nephropathy, a rare kidney disease with no other approved treatment [1].
 
 **The no.** The committee also recommended against approving Pimjetmi (pimicotinib) [1]. A committee that can say no is the reason its yes is worth something. Every opinion still awaits a European Commission decision [1].
 

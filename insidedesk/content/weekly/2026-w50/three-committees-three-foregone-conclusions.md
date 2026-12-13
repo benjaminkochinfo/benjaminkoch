@@ -8,7 +8,7 @@ desk: money
 pull: A committee that is fully expected does not move a currency. A committee that changes its second sentence does.
 sources:
 - n: 1
-  title: Economists unanimously expect ECB rate hike next week – Reuters poll
+  title: Economists unanimously expect ECB rate hike next week - Reuters poll
   publisher: FXStreet
   date: 9 Dec 2026
   url: https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403
@@ -34,7 +34,7 @@ sources:
   url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/usd.xml
 minutes: 2
 ---
-**The unanimous polls.** All 73 economists Reuters surveyed between 7 and 9 December expect the European Central Bank to raise its deposit rate by a quarter point on Thursday, to 2.75%, after two rises earlier this year [1]. In Tokyo, all 70 economists in a separate Reuters poll expect the Bank of Japan to raise its rate by a quarter point to 1.5% at its meeting ending on 18 December [2]. Add Wednesday's 12–0 at the Fed [3], and that is three committees in ten days where the decision itself is close to certain.
+**The unanimous polls.** All 73 economists Reuters surveyed between 7 and 9 December expect the European Central Bank to raise its deposit rate by a quarter point on Thursday, to 2.75%, after two rises earlier this year [1]. In Tokyo, all 70 economists in a separate Reuters poll expect the Bank of Japan to raise its rate by a quarter point to 1.5% at its meeting ending on 18 December [2]. Add Wednesday's 12-0 at the Fed [3], and that is three committees in ten days where the decision itself is close to certain.
 
 **The thesis.** When a decision is fully expected, it is no longer information. The information moves one step out. In Frankfurt, 38 of the 73 now expect a further rise to 3.00% by the end of March 2027. In November most saw December as the last move [1]. That shift is the real story. A press conference that confirms it will matter more than the vote.
 

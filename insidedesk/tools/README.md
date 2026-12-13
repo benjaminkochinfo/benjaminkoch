@@ -1,9 +1,9 @@
-# Inside Desk — publishing pipeline
+# Inside Desk - publishing pipeline
 
 Everything Inside Desk needs lives in `InsideDesk.html` (front page, generated) and `insidedesk/`.
 Nothing here touches any other page of benjaminkoch.info. `q7c/` (the old text generator) is retired.
 
-## The Sunday weekly (since 13 December 2026) — start here
+## The Sunday weekly (since 13 December 2026) - start here
 Inside Desk is now **one issue a week, published on Sunday**. The daily morning/evening editions and their ePapers are
 retired; every one of them stays in the archive at its own address and is still rebuilt (never rewritten) by the same build.
 House guide for the issue itself (sections, word counts, quality bar): **insidedesk/WEEKLY.md**.
@@ -44,6 +44,24 @@ Then confirm by direct curl: /InsideDesk.html, /insidedesk/weekly/2026-w51/, /ma
 * --no-png rebuilds daily ePaper index.html files without the fit pass; never commit those (git checkout insidedesk/epaper/20*).
 * validate.py checks weekly issues too: template placeholders, missing files, archive/ePaper index/feed/sitemap links,
   piece pages, chart CSV links, and the strings "Draft", "noindex", "PUBLISHED_AT" and "GitHub" in weekly pages.
+* Theme (14 Dec 2026): every page follows the device (prefers-color-scheme) before first paint (inline head script) and
+  live while no choice is stored. The reader's explicit choice lives in localStorage "id.theme" (paper | terminal) and is
+  stored only when it differs from the device setting (a click back to the device setting returns to automatic). The old
+  key "it.theme" is migrated once: "paper" becomes an explicit choice, "terminal" is dropped (it was the old default).
+  The ePaper viewer pages (data-theme dark | paper) read and write the same key via a MutationObserver in their head
+  script; epaper.js is untouched so published ePaper renders stay locked (render_assets normalises the head script when
+  hashing). Charts: inline plates follow data-theme through the --pl-* variables; SVG/PNG download links carry
+  data-theme-asset (term/paper) and are swapped by desk.js (and by the magazine's inline script).
+* Two PDFs per weekly issue (a PDF cannot switch theme): inside-desk-<key>.pdf is the light (paper) PDF and keeps the
+  original URL; inside-desk-<key>-dark.pdf is its dark twin, printed from a throw-away copy of magazine.html with
+  tools/weekly-pdf-dark.css (html[data-pdf="dark"]). weekly.py render_magazine writes both, fails if the page counts
+  differ, and both are covered by the render.sha256 lock. PDF links on the site use pdf_link(): href = light PDF,
+  data-paper = light, data-term = dark, swapped with the theme. The feed enclosure and the first JSON-LD encoding stay the
+  light PDF. Daily ePaper PDFs are not duplicated (published, locked).
+* Typography (13 Dec 2026): plain hyphens only - no em dash and no en dash in weekly issue text, chrome pages or the
+  front page. Use " - " where a dash separated clauses and "-" in ranges and scores (12-0, 7-13 December). validate.py
+  fails on a dash in content/weekly/<key>/ and in every generated weekly page; build.write() also normalises the front
+  page, archive, ledger, shelf, ePaper index and the site pages. Old daily article pages keep their published text.
 * The daily-edition sections below still describe how the archived editions were made and are still built.
 
 ## One command
@@ -63,18 +81,18 @@ Health & Care · Security & Order · Climate & Weather. Shape: **one lead + ten 
 * **Desk mix (owner, 26 Oct 2026):** Climate & Weather and Health & Care must rotate topics. Do not keep returning to
   the same few stories (for example Ebola, or Rhine/Kaub water levels). Prefer a wider mix of *current* and
   *forward-looking* pieces: for Climate, harvests, heat/cold snaps, storms, insurance and reinsurance costs, drought
-  and flood elsewhere, air quality, seasonal outlooks, energy–weather links, COP/adaptation policy; for Health,
+  and flood elsewhere, air quality, seasonal outlooks, energy-weather links, COP/adaptation policy; for Health,
   vaccines and seroprevalence, hospital capacity, drug shortages, occupational health, mental-health data, new
   approvals or guidelines, and non-outbreak infectious disease when it is genuinely news. A Rhine or outbreak piece
   is fine when it is the day's real story; it must not be the default.
-* Lead: 600–900 words, the day's main argument, a chart if one carries it.
-* **Charts (house rule): every edition carries at least one chart, usually 2–3**, on the pieces where data carries the
+* Lead: 600-900 words, the day's main argument, a chart if one carries it.
+* **Charts (house rule): every edition carries at least one chart, usually 2-3**, on the pieces where data carries the
   story (never decoration). Pick from `/workspace/insidedesk/charts-ready.md` or the existing dated specs
   (`*-21oct` style), or create a new open-data spec. Prefer a **new dated id** (`rates-fed-ecb-21oct`) over refreshing
   a shared one, because refreshing a shared id redraws every published page that uses it.
   Chart headlines (`title` in the spec) are at most 60 characters and must fit on one line (see
   "Chart headlines" under Charts below). `validate.py` fails the build if a new title would be truncated.
-* Notes: 3–6 short paragraphs each. A quiet desk still gets a brief note: brief is fine, empty is not.
+* Notes: 3-6 short paragraphs each. A quiet desk still gets a brief note: brief is fine, empty is not.
 * Rotating depth: the lead desk rotates (the scaffold picks one by date and slot; override with a third argument),
   so each desk leads about once a week (eleven desks, two weekday slots). Give one or two notes extra depth per edition, preferably
   desks that ran brief last time.
@@ -138,7 +156,7 @@ describes the latest value. `--fetch id1,id2` narrows the fetch; `--fetch-all` r
   - Prefer the key figures and the movement. Put extra context in the `subtitle` or the `alt` text, not
     in the title.
   - The renderer wraps a too-long title or subtitle as a last-resort safety net so nothing is ever
-    clipped, and shifts the plot down; a title that needs wrapping still fails validation — shorten it.
+    clipped, and shifts the plot down; a title that needs wrapping still fails validation - shorten it.
   - Charts published before this rule whose titles exceed the budget are grandfathered in the
     validator (`HEADLINE_GRANDFATHERED` in `charts.py`). Do not copy their titles.
 * **Source line vs the wordmark** (13 Nov 2026). The plate footer draws `source_line` in 11px
@@ -147,10 +165,10 @@ describes the latest value. `--fetch id1,id2` narrows the fetch; `--fetch-all` r
   the source stops 8px short of the amber square at x=w−140 (780px budget on a 960px plate);
   `validate.py` checks that the fitted line stays inside that budget. The full source stays in
   the figcaption and the CSV. Prefer a source_line that already fits, but a long one will not
-  fail the build — it will be ellipsised.
+  fail the build - it will be ellipsised.
 * Rules: a chart only where it carries the argument; no projections drawn as data; no Yahoo/Bloomberg/index-vendor
-  data or anything whose terms forbid redistribution; never restyle per article — change `charts.py` once.
-* Quantity: at least one chart per edition, usually 2–3 (see "Writing an edition"). The coordinator or a writer may add
+  data or anything whose terms forbid redistribution; never restyle per article - change `charts.py` once.
+* Quantity: at least one chart per edition, usually 2-3 (see "Writing an edition"). The coordinator or a writer may add
   new open-data specs at any time: new dated id, `source_line`, `licence`, `alt` written against the latest value.
 * More sources: `smard` (Bundesnetzagentur day-ahead power etc., CC BY 4.0), FRED `ECBDFR` with licence `fred-ecb`
   (the ECB Data Portal API is unreachable from the box, so prefer this for the ECB deposit rate), `static` with
@@ -187,7 +205,7 @@ Built by `build.py` (module `epaper.py`, assets in `tools/epaper/`) for every ed
   Published ePapers stay locked via `fit.sha256` (unchanged issues are not re-measured or re-rendered).
 - Detached releases on this box: source `/workspace/insidedesk-release-helper.sh` (heartbeat while waiting, `ensure`
   relaunch if a waiter is frozen after a VM fork, curl `--max-time` on the live check). The 18:25 / 06:25 safety net
-  must call `ensure` if the log has no `start` line by two minutes past the slot — a `sleep`ing waiter survives a
+  must call `ensure` if the log has no `start` line by two minutes past the slot - a `sleep`ing waiter survives a
   failed writing run, but a VM fork freezes it until wall-clock resumes.
 - Charts in the ePaper are interactive: line charts (hover/tap, series toggles, ranges) and, since 21 Oct 2026, bar
   charts (`hbar`, hover/tap/arrow keys; drawn by `epaper/assets/epaper-bars.js`, loaded only by issues that have one).

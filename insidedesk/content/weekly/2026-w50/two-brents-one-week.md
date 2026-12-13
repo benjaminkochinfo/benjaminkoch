@@ -14,12 +14,12 @@ sources:
   date: 12 Dec 2026
   url: https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/
 - n: 2
-  title: 'Crude Oil Prices: Brent – Europe (DCOILBRENTEU)'
+  title: 'Crude Oil Prices: Brent - Europe (DCOILBRENTEU)'
   publisher: U.S. Energy Information Administration via FRED
   date: retrieved 13 Dec 2026, 09:27 CET
   url: https://fred.stlouisfed.org/series/DCOILBRENTEU
 - n: 3
-  title: Oil Market Report – December 2026
+  title: Oil Market Report - December 2026
   publisher: International Energy Agency
   date: 11 Dec 2026
   url: https://www.iea.org/reports/oil-market-report-december-2026
@@ -43,7 +43,7 @@ Brent futures for February delivery settled at $84.77 a barrel on Friday, down 7
 
 **Why the cargo stays dear.** World supply fell by 2.3 million barrels a day in November, to 103.1 mb/d. Gulf exports fell to 17.8 mb/d, 28% below pre-war levels, and Russian crude output fell by 760,000 b/d [3]. Demand is weak too, set to shrink by 2.7 mb/d this year [3].
 
-**Why the screen is cheap.** Futures look forward. Traders read Israel's change of government and a House bill seeking to end the US–Iran war as lowering the risk of new fighting in the Gulf [4]. The IEA now expects a smaller surplus in 2027; OilPrice.com puts it at 2.5 mb/d, down from 3.8 mb/d [4].
+**Why the screen is cheap.** Futures look forward. Traders read Israel's change of government and a House bill seeking to end the US-Iran war as lowering the risk of new fighting in the Gulf [4]. The IEA now expects a smaller surplus in 2027; OilPrice.com puts it at 2.5 mb/d, down from 3.8 mb/d [4].
 
 **The detail that matters.** The IEA adds a dull but important caution. Refilling depleted stocks and new emergency reserves "will eventually absorb a large share" of any surplus [3]. Next year's glut may partly vanish into tanks.
 

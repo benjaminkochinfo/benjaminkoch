@@ -8,7 +8,7 @@ desk: tech
 pull: In a boom everyone counts orders. After a rate rise, people count cash.
 sources:
 - n: 1
-  title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+  title: 'Investing.com''s stocks to watch in the week ahead: December 14-18, 2026'
   publisher: Investing.com (Frank DeMatteo)
   date: 11 Dec 2026
   url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158

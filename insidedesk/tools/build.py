@@ -60,8 +60,22 @@ INSIGHTS = [
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
 # ----------------------------------------------------------------- helpers
+# House rule (13 Dec 2026): plain hyphens only; no em or en dashes in reader-visible text of the front page, archive, site pages
+# and the weekly issues. Old daily article pages keep their text as published. Applied to HTML outside <script>/<style>.
+NODASH_PAGES = {HOME, "insidedesk/archive.html", "insidedesk/shelf.html", "insidedesk/method.html", "insidedesk/imprint.html", "insidedesk/legal.html",
+                "insidedesk/support.html", "insidedesk/thanks.html", "insidedesk/epaper/index.html", "insidedesk/ledger/2026.html"}
+def nodash(text):
+    def fix(t):
+        t = re.sub(r"\s*\u2014\s*", " - ", t)
+        t = re.sub(r" +\u2013 +", " - ", t)
+        return t.replace("\u2013", "-")
+    parts = re.split(r"(<(?:script|style)\b.*?<" + "/(?:script|style)>)", text, flags=re.S)
+    return "".join(x if i % 2 else fix(x) for i, x in enumerate(parts))
+
 def write(rel_path, text):
     path = os.path.join(ROOT, rel_path)
+    if rel_path in NODASH_PAGES or rel_path.startswith("insidedesk/weekly/"):
+        if rel_path.endswith(".html"): text = nodash(text)
     assert rel_path == HOME or rel_path.startswith("insidedesk/"), "refusing to write outside Inside Desk: " + rel_path
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
@@ -161,7 +175,7 @@ def render_chart(spec, paper=False):
         labels = [s["label"] for s in spec["series"]] + ([spec["panel"]["label"]] if spec.get("panel") else [])
         allrows = sorted({d for k in keys for d, _ in cols[k]})[-6:]
         lk = {k: dict(cols[k]) for k in keys}
-        table = [("Date",) + tuple(labels)] + [(d,) + tuple((f"{lk[k][d]:g}" if d in lk[k] else "–") for k in keys) for d in allrows]
+        table = [("Date",) + tuple(labels)] + [(d,) + tuple((f"{lk[k][d]:g}" if d in lk[k] else "-") for k in keys) for d in allrows]
     standalone = svg.replace('<defs>', '<defs><style>@font-face{font-family:Newsreader;font-weight:600;src:url(../assets/fonts/newsreader-disp.woff2) format("woff2")}'
                                         '@font-face{font-family:"Familjen Grotesk";src:url(../assets/fonts/familjen.woff2) format("woff2")}'
                                         '@font-face{font-family:"JetBrains Mono";src:url(../assets/fonts/jetbrains-mono.woff2) format("woff2")}</style>', 1)
@@ -319,7 +333,7 @@ def head(page, title, desc, canonical, og_image, og_type="website", jsonld=None,
 <link rel="alternate" type="application/rss+xml" title="Inside Desk" href="{feed}">
 <link rel="preload" href="{fonts}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{fonts2}" as="font" type="font/woff2" crossorigin>
-<script>(function(){{var t;try{{t=localStorage.getItem("it.theme")}}catch(e){{}}if(t!=="paper"&&t!=="terminal"){{t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"paper":"terminal"}}document.documentElement.dataset.theme=t;if(t==="paper"){{var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="#F6F1E7"}}}})()</script>
+<script>(function(){{var d=document.documentElement,t=null;try{{var L=localStorage,s=L.getItem("id.theme"),o=L.getItem("it.theme");if(s==="paper"||s==="terminal")t=s;else if(o==="paper"){{t="paper";L.setItem("id.theme","paper")}}if(o)L.removeItem("it.theme")}}catch(e){{}}if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"paper":"terminal";d.dataset.theme=t;if(t==="paper"){{var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="#F6F1E7"}}}})()</script>
 <link rel="stylesheet" href="{css}">
 <script src="{js}" defer></script>
 {ld}{extra}
@@ -368,7 +382,7 @@ def footer(page):
     return f'''<footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <p><strong>Inside Desk</strong> is a private editorial desk, not a broker, bank, party, or intelligence service. “Inside” is a brand metaphor for a kept reading habit — never a claim of inside information.</p>
+      <p><strong>Inside Desk</strong> is a private editorial desk, not a broker, bank, party, or intelligence service. “Inside” is a brand metaphor for a kept reading habit - never a claim of inside information.</p>
       <p class="disclaimer">Commentary for information only. Not investment, legal, tax, medical or political advice. Not an offer or solicitation. Analysis may be incomplete or wrong. You decide; you comply with the law where you live. <a href="{r('insidedesk/legal.html')}">Full legal</a></p>
     </div>
     <div>
@@ -654,7 +668,7 @@ def home_page(eds, rendered, se=None):
         {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": a.url, "name": a.title} for i, a in enumerate(ed["arts"])]}]}
     prev_link = f' · <a href="{eds[1]["path"]}">Previous edition: {e(eds[1]["slot_name"])}, {e(short_day(eds[1]["d"]))}</a>' if len(eds) > 1 else ""
     theses = "".join(f'<div class="thesis"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in INSIGHTS[:4])
-    return (head(page, "Inside Desk — The twice-daily brief", DESCRIPTION, BASE + HOME, ed["arts"][0].og, "website", ld)
+    return (head(page, "Inside Desk - The twice-daily brief", DESCRIPTION, BASE + HOME, ed["arts"][0].og, "website", ld)
             + masthead(page, "home") + f'''<main id="main" class="wrap">
 {edition_block(page, ed, rendered)}
 {epaper_module(page)}
@@ -744,7 +758,7 @@ def edition_page(ed, rendered, eds=None):
             + f'<main id="main" class="wrap">{edition_block(page, ed, rendered)}{edition_data_html(page, ed, rendered)}{edition_nav(page, ed, eds or [ed])}</main>' + footer(page))
 
 def simple_page(page, title, desc, inner, current=""):
-    return (head(page, title + " — Inside Desk", desc, BASE + page, "insidedesk/og/default.png") + masthead(page, current)
+    return (head(page, title + " - Inside Desk", desc, BASE + page, "insidedesk/og/default.png") + masthead(page, current)
             + f'<main id="main" class="wrap narrow">{inner}</main>' + footer(page))
 
 def edition_pieces(page, ed):
@@ -811,7 +825,7 @@ def ledger_page(se, rendered):
 <p class="series-line">{e(se["line"])}</p>
 <ol class="tl">{items}</ol>
 <p class="faint">Commentary for information only. Not investment, legal, tax or political advice. Every figure is sourced under its piece; quotations are short and attributed.</p>'''
-    return (head(page, se["title"] + " — Inside Desk", se["dek"], BASE + page, "insidedesk/og/ledger-2026.png", "website", ld)
+    return (head(page, se["title"] + " - Inside Desk", se["dek"], BASE + page, "insidedesk/og/ledger-2026.png", "website", ld)
             + masthead(page, "archive") + f'<main id="main" class="wrap narrow">{inner}</main>' + footer(page))
 
 def method_page():
@@ -852,7 +866,7 @@ def support_page():
      (e.g. PayPal subscription button, Ko-fi, Stripe Payment Link or SEPA standing order) exists. -->
 <div class="support-box placeholder" role="note">
   <p class="support-l">Monthly support</p>
-  <p><strong>Placeholder — not yet available.</strong> A monthly option will appear here once the publisher has set one up. Until then, a one-off gift whenever an edition earns it does the same job.</p>
+  <p><strong>Placeholder - not yet available.</strong> A monthly option will appear here once the publisher has set one up. Until then, a one-off gift whenever an edition earns it does the same job.</p>
 </div>
 <div class="prose">
 <h2>Where a gift goes</h2>
@@ -860,7 +874,7 @@ def support_page():
 <h2>What a gift never buys</h2>
 <p>Coverage, tone, a view, a tip, or early access. There are no paid tiers. Everyone reads the same letter.</p>
 </div>
-<p class="muted">Processed by PayPal. The publisher does not collect card numbers here. Gifts are voluntary. No consideration is promised. No refund is due for a gift unless PayPal or mandatory law says otherwise. This is not a tax-deductible charity appeal unless a receipt from a recognised charity says so — this desk is an editorial letter, not a registered charity.</p>
+<p class="muted">Processed by PayPal. The publisher does not collect card numbers here. Gifts are voluntary. No consideration is promised. No refund is due for a gift unless PayPal or mandatory law says otherwise. This is not a tax-deductible charity appeal unless a receipt from a recognised charity says so - this desk is an editorial letter, not a registered charity.</p>
 <p class="faint">Questions: <a href="mailto:insidedesk@benjaminkoch.info">insidedesk@benjaminkoch.info</a> · <a href="thanks.html">Already gave? Read the thank-you note.</a></p>'''
     return simple_page(page, "Support", "Inside Desk is free. Voluntary support keeps it that way.", inner, "support")
 

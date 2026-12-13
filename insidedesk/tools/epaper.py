@@ -427,11 +427,15 @@ def copy_assets(cfg):
         "background_color": "#F3EEE4", "theme_color": "#F3EEE4",
         "icons": [{"src": "../assets/icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "../assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, indent=1))
 
+THEME_BOOT_OLD = '<script>try{var t=localStorage.getItem("it.epaper.theme")||({terminal:"dark",paper:"paper"})[localStorage.getItem("it.theme")];if(t)document.documentElement.dataset.theme=t}catch(e){}</script>'
+THEME_BOOT_NEW = '<script>(function(){var d=document.documentElement,t=null,mq=null,S=function(){return mq&&mq.matches?"dark":"paper"};try{mq=matchMedia("(prefers-color-scheme: dark)")}catch(e){}try{var L=localStorage,s=L.getItem("id.theme"),o=L.getItem("it.theme");t=s==="paper"?"paper":s==="terminal"?"dark":null;if(!t&&o==="paper"){t="paper";L.setItem("id.theme","paper")}if(o)L.removeItem("it.theme")}catch(e){}if(!t)t=S();d.dataset.theme=t;var cur=t;try{new MutationObserver(function(){var n=d.dataset.theme;if(n===cur||(n!=="dark"&&n!=="paper"))return;cur=n;try{if(n===S())localStorage.removeItem("id.theme");else localStorage.setItem("id.theme",n==="dark"?"terminal":"paper")}catch(e){}}).observe(d,{attributes:true,attributeFilter:["data-theme"]});var f=function(){var s=null;try{s=localStorage.getItem("id.theme")}catch(e){}if(s!=="paper"&&s!=="terminal")location.reload()};mq.addEventListener?mq.addEventListener("change",f):mq.addListener(f)}catch(e){}})()</script>'
+
 def render_assets(iss, html_txt, json_txt, cfg, n_pages, force=False):
     """Thumbnails + PDF via headless Chrome (CDP, tools/epaper/render.mjs). Skipped when the inputs have not changed."""
     root = os.path.join(cfg["ROOT"], iss["dir"])
     assets = ("epaper.css", "epaper.js", "render.mjs") + (("epaper-bars.js",) if "epaper-bars.js" in html_txt else ())
-    h = hashlib.sha256((html_txt + json_txt + "".join(open(os.path.join(ASSET_SRC, f), encoding="utf-8").read() for f in assets)).encode()).hexdigest()
+    html_txt_h = html_txt.replace(THEME_BOOT_NEW, THEME_BOOT_OLD)   # theme-boot change (14 Dec 2026) must not invalidate published renders
+    h = hashlib.sha256((html_txt_h + json_txt + "".join(open(os.path.join(ASSET_SRC, f), encoding="utf-8").read() for f in assets)).encode()).hexdigest()
     hf = os.path.join(root, "render.sha256")
     have = all(os.path.exists(os.path.join(root, "thumbs", f"p{i:02d}.png")) for i in range(1, n_pages + 1)) and os.path.exists(os.path.join(root, iss["pdf"]))
     if not force and have and os.path.exists(hf) and open(hf).read().strip() == h:

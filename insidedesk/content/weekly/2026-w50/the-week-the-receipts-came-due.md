@@ -54,7 +54,7 @@ sources:
   date: 11 Dec 2026, 11:25 ET
   url: https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears
 - n: 10
-  title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+  title: 'Investing.com''s stocks to watch in the week ahead: December 14-18, 2026'
   publisher: Investing.com (Frank DeMatteo)
   date: 11 Dec 2026
   url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
@@ -69,12 +69,12 @@ sources:
   date: 12 Dec 2026
   url: https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/
 - n: 13
-  title: 'Crude Oil Prices: Brent – Europe (DCOILBRENTEU)'
+  title: 'Crude Oil Prices: Brent - Europe (DCOILBRENTEU)'
   publisher: U.S. Energy Information Administration via FRED
   date: retrieved 13 Dec 2026, 09:27 CET
   url: https://fred.stlouisfed.org/series/DCOILBRENTEU
 - n: 14
-  title: Oil Market Report – December 2026
+  title: Oil Market Report - December 2026
   publisher: International Energy Agency
   date: 11 Dec 2026
   url: https://www.iea.org/reports/oil-market-report-december-2026

@@ -13,7 +13,7 @@
 <link rel="preload" href="../../../../../assets/fonts/newsreader-text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../../../assets/fonts/newsreader-disp.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../../../assets/epaper.css">
-<script>try{var t=localStorage.getItem("it.epaper.theme")||({terminal:"dark",paper:"paper"})[localStorage.getItem("it.theme")];if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>(function(){var d=document.documentElement,t=null,mq=null,S=function(){return mq&&mq.matches?"dark":"paper"};try{mq=matchMedia("(prefers-color-scheme: dark)")}catch(e){}try{var L=localStorage,s=L.getItem("id.theme"),o=L.getItem("it.theme");t=s==="paper"?"paper":s==="terminal"?"dark":null;if(!t&&o==="paper"){t="paper";L.setItem("id.theme","paper")}if(o)L.removeItem("it.theme")}catch(e){}if(!t)t=S();d.dataset.theme=t;var cur=t;try{new MutationObserver(function(){var n=d.dataset.theme;if(n===cur||(n!=="dark"&&n!=="paper"))return;cur=n;try{if(n===S())localStorage.removeItem("id.theme");else localStorage.setItem("id.theme",n==="dark"?"terminal":"paper")}catch(e){}}).observe(d,{attributes:true,attributeFilter:["data-theme"]});var f=function(){var s=null;try{s=localStorage.getItem("id.theme")}catch(e){}if(s!=="paper"&&s!=="terminal")location.reload()};mq.addEventListener?mq.addEventListener("change",f):mq.addListener(f)}catch(e){}})()</script>
 </head>
 <body class="nojs" data-root="../../../../" data-slot="pm" data-until="2026-11-04T22:30:00+01:00">
 <a class="skip" href="#reader">Skip to all articles in reading order</a>

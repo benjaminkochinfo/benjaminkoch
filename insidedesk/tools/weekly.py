@@ -1,11 +1,11 @@
-"""Inside Desk — the Sunday weekly (from 13 Dec 2026).
+"""Inside Desk - the Sunday weekly (from 13 Dec 2026).
 
 One folder per issue:  insidedesk/content/weekly/<YYYY>-w<NN>/issue.yaml + one <slug>.md per piece.
 build.py calls this module; it writes, per issue (dir = insidedesk/weekly/<YYYY>-w<NN>/):
   index.html          the permanent issue page (every piece in full, with charts and sources)
   <slug>.html         one page per piece (shareable, in feed + sitemap)
   magazine.html       the magazine ePaper (screen + print CSS, theme toggle)
-  inside-desk-<key>.pdf, cover.png   the full-text PDF (headless Chrome) and its cover thumbnail
+  inside-desk-<key>.pdf, inside-desk-<key>-dark.pdf, cover.png   the full-text PDF (light, headless Chrome), its dark twin and the cover thumbnail
 and, while any issue is published, the weekly front page (InsideDesk.html), plus weekly blocks for the
 archive, the ePaper index, feed.xml and sitemap.xml. See insidedesk/WEEKLY.md and tools/README.md.
 
@@ -42,14 +42,14 @@ def load_issues(now, quiet=False):
         if not os.path.exists(yf): continue
         iss = yaml.safe_load(open(yf, encoding="utf-8"))
         if str(iss.get("published")) == TEMPLATE:
-            if not quiet: print("  weekly", key, "not stamped yet (published: PUBLISHED_AT) — skipped")
+            if not quiet: print("  weekly", key, "not stamped yet (published: PUBLISHED_AT) - skipped")
             continue
         pub = dt.datetime.fromisoformat(str(iss["published"])).astimezone(B.TZ)
         if pub > now:
             if not quiet: print("  weekly", key, "not due until", pub.isoformat())
             continue
         d = f"insidedesk/weekly/{key}"
-        iss.update(key=key, pub=pub, dir=d, path=d + "/index.html", mag=d + "/magazine.html", pdf=f"inside-desk-{key}.pdf",
+        iss.update(key=key, pub=pub, dir=d, path=d + "/index.html", mag=d + "/magazine.html", pdf=f"inside-desk-{key}.pdf", pdf_dark=f"inside-desk-{key}-dark.pdf",
                    cover=d + "/cover.png", og=f"insidedesk/og/weekly-{key}.png", url=B.BASE + d + "/", label=f"Week {iss['week']}")
         arts = []
         for slug in iss["pieces"]:
@@ -111,7 +111,7 @@ def md(pid, text, page, rendered, mag=False):
     return out
 
 def src_list(pid, srcs, cls="w-src"):
-    li = "".join(f'<li id="{pid}-s{s["n"]}"><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a> — {e(s["publisher"])}, {e(s["date"])}.</li>' for s in srcs)
+    li = "".join(f'<li id="{pid}-s{s["n"]}"><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a> - {e(s["publisher"])}, {e(s["date"])}.</li>' for s in srcs)
     return f'<ol class="{cls}">{li}</ol>'
 
 def flat_src(srcs, cls="w-src-inline"):
@@ -153,6 +153,13 @@ def piece_block(page, iss, a, rendered, h="h2"):
 </article>'''
 
 # ----------------------------------------------------------------- issue sections
+def pdf_link(page, iss, cls, label):
+    """PDF link that follows the reader's theme: the light (paper) PDF keeps the original URL, the dark one is its -dark sibling.
+    desk.js / the magazine's inline script swap the href with the theme; without JS the light PDF is linked."""
+    light, dark = B.rel(page, iss["dir"] + "/" + iss["pdf"]), B.rel(page, iss["dir"] + "/" + iss["pdf_dark"])
+    c = f' class="{cls}"' if cls else ""
+    return f'<a{c} href="{light}" data-theme-asset data-paper="{light}" data-term="{dark}" download>{label}</a>'
+
 def cover_block(page, iss, h="h1", front=False):
     short, mid, full = reading_paths(iss)
     to_issue = f'<a class="btn btn-amber" href="{B.rel(page, iss["path"])}">Read the issue</a> ' if front else ""
@@ -162,7 +169,7 @@ def cover_block(page, iss, h="h1", front=False):
     <{h} id="w-cover-h" class="w-title">{e(iss["title"])}</{h}>
     <p class="lede-sub">{e(iss["standfirst"])}</p>
     <p class="w-stamp">Published <time datetime="{iss["pub"].isoformat()}">{e(stamp_txt(iss))}</time> · {len(iss["arts"])} pieces · 11 desks · about {full} minutes in full</p>
-    <p class="ep-actions">{to_issue}<a class="btn{"" if front else " btn-amber"}" href="{B.rel(page, iss["mag"])}">Open the magazine</a> <a class="btn" href="{B.rel(page, iss["dir"] + "/" + iss["pdf"])}" download>Download the PDF</a></p>
+    <p class="ep-actions">{to_issue}<a class="btn{"" if front else " btn-amber"}" href="{B.rel(page, iss["mag"])}">Open the magazine</a> {pdf_link(page, iss, "btn", "Download the PDF")}</p>
   </div>
   <a class="w-cover-img" href="{B.rel(page, iss["mag"])}"><img src="{B.rel(page, iss["cover"])}" alt="Cover of the Inside Desk magazine, {e(iss["label"])}, {e(iss["dates"])}" width="420" height="594"></a>
 </section>'''
@@ -223,7 +230,7 @@ def close_block(iss):
         head = f"<h3>{e(label)}</h3>" + (f'<p class="cl-term">{e(p["term"])}</p>' if p.get("term") else "")
         note = f'<p class="cl-note">{e(p["note"])}</p>' if p.get("note") else ""
         cards.append(f'<div class="cl-item cl-{key.replace("_", "-")}">{head}<p>{para(p["text"])}</p>{note}</div>')
-    srcs = "".join(f'<li id="wc-s{x["n"]}"><a href="{e(x["url"])}" rel="noopener">{e(x["title"])}</a> — {e(x["publisher"])}, {e(x["date"])}</li>' for x in c["sources"])
+    srcs = "".join(f'<li id="wc-s{x["n"]}"><a href="{e(x["url"])}" rel="noopener">{e(x["title"])}</a> - {e(x["publisher"])}, {e(x["date"])}</li>' for x in c["sources"])
     return f'''<section class="closing" id="close" aria-labelledby="w-cl-h">
   <div class="closing-head"><div class="kicker">End of issue</div><h2 id="w-cl-h" class="closing-title">Before you close the tab</h2></div>
   <p class="w-comment">{e(c["comment"])}</p>
@@ -251,7 +258,8 @@ def issue_ld(iss):
             "isAccessibleForFree": True, "image": [B.BASE + iss["og"]],
             "isPartOf": {"@type": "Periodical", "name": "Inside Desk", "url": B.BASE + B.HOME},
             "publisher": {"@type": "NewsMediaOrganization", "name": "Inside Desk", "url": B.BASE + B.HOME},
-            "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": iss["url"] + iss["pdf"]},
+            "encoding": [{"@type": "MediaObject", "name": "Light (paper) PDF", "encodingFormat": "application/pdf", "contentUrl": iss["url"] + iss["pdf"]},
+                         {"@type": "MediaObject", "name": "Dark PDF", "encodingFormat": "application/pdf", "contentUrl": iss["url"] + iss["pdf_dark"]}],
             "hasPart": [{"@type": "NewsArticle", "headline": a["title"], "url": a["url"], "datePublished": iss["pub"].isoformat()} for a in iss["arts"]]}
 
 def issue_page(iss, rendered, issues):
@@ -281,7 +289,7 @@ def issue_page(iss, rendered, issues):
 {nav}
 </main>
 '''
-    t = f'{iss["title"]} — Inside Desk, {iss["label"]}'
+    t = f'{iss["title"]} - Inside Desk, {iss["label"]}'
     return (B.head(page, t, iss["standfirst"], iss["url"], iss["og"], "article", issue_ld(iss),
                    extra=f'<meta property="article:published_time" content="{iss["pub"].isoformat()}">' + css_link(page))
             + B.masthead(page, "home") + inner + B.footer(page))
@@ -297,7 +305,7 @@ def piece_page(iss, a, rendered):
     pull = f'<p class="w-pull">“{e(a["pull"])}”</p>' if a.get("pull") else ""
     pv = pvp_box(a) if a["section"] == "podium-vs-print" else ""
     verdict = f'<p class="w-verdict"><b>Verdict</b> {e(a["verdict"])}</p>' if a.get("verdict") else ""
-    srcs = "".join(f'<li id="{pid}-s{s["n"]}"><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a> — {e(s["publisher"])}, {e(s["date"])}.</li>' for s in a["sources"])
+    srcs = "".join(f'<li id="{pid}-s{s["n"]}"><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a> - {e(s["publisher"])}, {e(s["date"])}.</li>' for s in a["sources"])
     body = f'''<main id="main" class="wrap article-wrap">
 <article class="article" data-article data-id="{e(a["path"])}" data-title="{e(a["title"])}" data-url="{e(B.rel(page, a["path"]))}" data-dek="{e(a["dek"])}">
   <p class="crumbs"><a href="{B.rel(page, iss["path"])}">{e(iss["label"])} · {e(iss["dates"])}</a></p>
@@ -313,14 +321,14 @@ def piece_page(iss, a, rendered):
   <section class="sources" aria-labelledby="s-h"><h2 id="s-h">Sources</h2><ol>{srcs}</ol>
     <p class="faint">Every figure in this piece traces to a source above or to the desk's own arithmetic on those sources, marked as such. Quotations are short and attributed. Spot an error? <a href="mailto:insidedesk@benjaminkoch.info?subject={e(quote('Correction: ' + a['title']))}">Write to the desk</a>; corrections are logged on the <a href="{B.rel(page, 'insidedesk/method.html')}#corrections">method page</a>.</p></section>
   <p class="notice">Commentary for information only. Not investment, legal, tax, medical or political advice. Not an offer or solicitation. Analysis may be incomplete or wrong.</p>
-  <p class="w-inissue">This piece appears in <a href="{B.rel(page, iss["path"])}">Inside Desk, {e(iss["label"])}</a> · <a href="{B.rel(page, iss["mag"])}">the magazine</a> · <a href="{B.rel(page, iss["dir"] + "/" + iss["pdf"])}" download>PDF</a></p>
+  <p class="w-inissue">This piece appears in <a href="{B.rel(page, iss["path"])}">Inside Desk, {e(iss["label"])}</a> · <a href="{B.rel(page, iss["mag"])}">the magazine</a> · {pdf_link(page, iss, "", "PDF")}</p>
   {B.support_ask(page)}
   <div class="tools">{B.share_row(a["url"], a["title"], "Pass it on")}<button class="btn btn-s" type="button" data-save>Save for later</button><button class="btn btn-s" type="button" data-print>Print</button></div>
 </article>
 <aside class="more" aria-labelledby="more-h"><h2 id="more-h" class="section-h">Also in {e(iss["label"])}</h2><ul class="more-list">{more}</ul></aside>
 </main>
 '''
-    return (B.head(page, a["title"] + " — Inside Desk", a["dek"], a["url"], iss["og"], "article", ld,
+    return (B.head(page, a["title"] + " - Inside Desk", a["dek"], a["url"], iss["og"], "article", ld,
                    extra=f'<meta property="article:published_time" content="{iss["pub"].isoformat()}"><meta property="article:section" content="{e(a["desk_name"])}">' + css_link(page))
             + B.masthead(page, "home") + body + B.footer(page))
 
@@ -333,7 +341,7 @@ def card(page, iss, a, big=False):
 
 def shelf(page, issues):
     rows = "".join(f'''<li><a class="w-shelf-c" href="{B.rel(page, i["path"])}"><img src="{B.rel(page, i["cover"])}" alt="" width="120" height="170" loading="lazy"></a><div><span class="ar-slot">{e(i["label"])} · {e(i["dates"])}</span>
-<a class="ar-title" href="{B.rel(page, i["path"])}">{e(i["title"])}</a><span class="ar-n">Published <time datetime="{i["pub"].isoformat()}">{e(stamp_txt(i))}</time> · {len(i["arts"])} pieces · <a href="{B.rel(page, i["mag"])}">Magazine</a> · <a href="{B.rel(page, i["dir"] + "/" + i["pdf"])}" download>PDF</a></span></div></li>''' for i in issues)
+<a class="ar-title" href="{B.rel(page, i["path"])}">{e(i["title"])}</a><span class="ar-n">Published <time datetime="{i["pub"].isoformat()}">{e(stamp_txt(i))}</time> · {len(i["arts"])} pieces · <a href="{B.rel(page, i["mag"])}">Magazine</a> · {pdf_link(page, i, "", "PDF")}</span></div></li>''' for i in issues)
     return f'<ol class="w-shelf">{rows}</ol>'
 
 def front_page(issues, eds, rendered, se):
@@ -391,7 +399,7 @@ def front_page(issues, eds, rendered, se):
 <section class="theses" aria-labelledby="th-h"><h2 id="th-h" class="section-h">What this desk actually believes</h2><div class="thesis-grid">{theses}</div><p><a href="{B.rel(page, "insidedesk/method.html")}">All standing theses and the method →</a></p></section>
 </main>
 '''
-    return (B.head(page, "Inside Desk — The week, counted", B.DESCRIPTION, B.BASE + B.HOME, iss["og"], "website", ld, extra=css_link(page))
+    return (B.head(page, "Inside Desk - The week, counted", B.DESCRIPTION, B.BASE + B.HOME, iss["og"], "website", ld, extra=css_link(page))
             + B.masthead(page, "home") + inner + B.footer(page))
 
 # ----------------------------------------------------------------- archive / ePaper index / feed / sitemap hooks
@@ -410,7 +418,7 @@ def feed_items(issues, rendered):
         for a in ordered(iss):
             body = re.sub(r'<figure class="plate".*?</figure>', "", md(a["slug"], a["body"], a["path"], rendered), flags=re.S)
             imgs = "".join(f'<p><img src="{B.BASE}insidedesk/charts/{c}.png" alt="{e(rendered[c][0]["alt"])}" width="960"></p>' for c in a["charts"])
-            srcs = "".join(f'<li><a href="{e(s["url"])}">{e(s["title"])}</a> — {e(s["publisher"])}</li>' for s in a["sources"])
+            srcs = "".join(f'<li><a href="{e(s["url"])}">{e(s["title"])}</a> - {e(s["publisher"])}</li>' for s in a["sources"])
             content = f"<p><em>{e(a['dek'])}</em></p>{imgs}{body}<h3>Sources</h3><ol>{srcs}</ol><p>Commentary for information only. Not advice.</p>"
             out.append(f'''  <item>
     <title>{e(a["title"])}</title>
@@ -442,6 +450,14 @@ def sitemap_urls(issues):
     return urls
 
 # ----------------------------------------------------------------- magazine + PDF
+MAG_BOOT = '<script>(function(){var d=document.documentElement,t=null;try{var L=localStorage,s=L.getItem("id.theme"),o=L.getItem("it.theme");if(s==="paper"||s==="terminal")t=s;else if(o==="paper"){t="paper";L.setItem("id.theme","paper")}if(o)L.removeItem("it.theme")}catch(e){}if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"paper":"terminal";d.dataset.theme=t})();\n' \
+    'function idSys(){try{return matchMedia("(prefers-color-scheme: light)").matches?"paper":"terminal"}catch(e){return"terminal"}}\n' \
+    'function idPdf(t){var a=document.querySelectorAll("[data-theme-asset]");for(var i=0;i<a.length;i++){var h=t==="paper"?a[i].getAttribute("data-paper"):a[i].getAttribute("data-term");if(h)a[i].setAttribute("href",h)}}\n' \
+    'function idSet(t,save){document.documentElement.dataset.theme=t;idPdf(t);if(save){try{if(t===idSys())localStorage.removeItem("id.theme");else localStorage.setItem("id.theme",t)}catch(e){}}}\n' \
+    'function idTheme(){idSet(document.documentElement.dataset.theme==="paper"?"terminal":"paper",true)}\n' \
+    'document.addEventListener("DOMContentLoaded",function(){idPdf(document.documentElement.dataset.theme);try{var mq=matchMedia("(prefers-color-scheme: light)"),f=function(){var s=null;try{s=localStorage.getItem("id.theme")}catch(e){}if(s!=="paper"&&s!=="terminal")idSet(idSys(),false)};mq.addEventListener?mq.addEventListener("change",f):mq.addListener(f)}catch(e){}});' \
+    + '<'+'/script>'
+
 def mag_html(iss, rendered, pages=None):
     page = iss["mag"]; pages = pages or {}
     pg = lambda k: str(pages.get(k) or "··")
@@ -454,11 +470,10 @@ def mag_html(iss, rendered, pages=None):
 <title>Inside Desk magazine · {e(iss["label"])} · {e(iss["title"])}</title><meta name="description" content="{e(iss["standfirst"])}">
 <link rel="canonical" href="{e(B.BASE + page)}"><meta property="og:title" content="{e(iss["title"])}"><meta property="og:image" content="{e(B.BASE + iss["og"])}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{R("insidedesk/assets/favicon.svg")}" type="image/svg+xml">
-<script>(function(){{var t;try{{t=localStorage.getItem("it.theme")}}catch(e){{}}if(t!=="paper"&&t!=="terminal"){{t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"paper":"terminal"}}document.documentElement.dataset.theme=t}})();
-function idTheme(){{var h=document.documentElement,t=h.dataset.theme==="paper"?"terminal":"paper";h.dataset.theme=t;try{{localStorage.setItem("it.theme",t)}}catch(e){{}}}}</script>
+{MAG_BOOT}
 <link rel="stylesheet" href="{R("insidedesk/assets/weekly-mag.css")}"><style>@page{{@top-right{{content:"{top}"}}}}</style></head><body>
 <div class="topbar"><a class="nm" href="{R(B.HOME)}">Inside Desk</a><span class="mt">Magazine · {e(iss["label"])} · {e(iss["dates"])} · published {e(stamp_txt(iss))}</span>
-<a class="b" href="#contents">Contents</a><a class="b" href="{R(iss["path"])}">Website</a><a class="b" href="{R(iss["dir"] + "/" + iss["pdf"])}" download>PDF</a>
+<a class="b" href="#contents">Contents</a><a class="b" href="{R(iss["path"])}">Website</a>{pdf_link(page, iss, "b", "PDF")}
 <button class="theme-btn" type="button" onclick="idTheme()" aria-label="Switch between the dark terminal and the light paper theme"><span class="t-paper">Paper</span><span class="t-term">Terminal</span></button></div>''']
     lines = [(a["slug"], SECTION[a["section"]], a) for a in (lr + oc + pv)]
     o.append(f'''<section class="sheet cover"><div class="mast"><div class="logo">Inside Desk<i></i></div><div class="tl">The week, counted.<small>The Sunday magazine · Always free</small></div></div>
@@ -559,6 +574,18 @@ def _print_pdf(html_path, pdf_path):
         shutil.rmtree(work, ignore_errors=True)
     if not os.path.exists(pdf_path): raise SystemExit("  ! weekly: Chrome wrote no PDF for " + html_path)
 
+def _dark_pdf(mag, pdf_dark, dcss):
+    """The dark twin of the print PDF: the same magazine page, printed with the terminal palette (tools/weekly-pdf-dark.css).
+    A PDF cannot switch theme, so the site links the light PDF (original URL) or this one, matching the reader's theme."""
+    src = open(mag, encoding="utf-8").read()
+    assert '<html lang="en-GB" data-theme="terminal">' in src and "</head>" in src
+    tmp = os.path.join(os.path.dirname(mag), "_dark-print.html")
+    try:
+        open(tmp, "w", encoding="utf-8").write(src.replace('<html lang="en-GB" data-theme="terminal">', '<html lang="en-GB" data-theme="terminal" data-pdf="dark">', 1).replace("</head>", "<style>" + dcss + "</style></head>", 1))
+        _print_pdf(tmp, pdf_dark)
+    finally:
+        if os.path.exists(tmp): os.unlink(tmp)
+
 def _find_pages(pdf, iss):
     n = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout).group(1))
     txt = []
@@ -580,8 +607,10 @@ def render_magazine(iss, rendered, no_png=False):
     mag = os.path.join(B.ROOT, iss["mag"]); pdf = os.path.join(d, iss["pdf"]); lock = os.path.join(d, "render.sha256"); cover = os.path.join(B.ROOT, iss["cover"])
     first = mag_html(iss, rendered)
     css = open(os.path.join(B.DESK, "assets", "weekly-mag.css"), encoding="utf-8").read()
-    key = hashlib.sha256((first + css).encode()).hexdigest()
-    if os.path.exists(lock) and open(lock).read().strip() == key and all(os.path.exists(x) for x in (mag, pdf, cover)):
+    dcss = open(os.path.join(B.DESK, "tools", "weekly-pdf-dark.css"), encoding="utf-8").read()
+    pdf_dark = os.path.join(d, iss["pdf_dark"])
+    key = hashlib.sha256((first + css + dcss).encode()).hexdigest()
+    if os.path.exists(lock) and open(lock).read().strip() == key and all(os.path.exists(x) for x in (mag, pdf, pdf_dark, cover)):
         print("  weekly", iss["key"], "magazine + PDF locked (unchanged)"); return
     if no_png:
         if not os.path.exists(mag): B.write(iss["mag"], first)
@@ -596,6 +625,9 @@ def render_magazine(iss, rendered, no_png=False):
     _print_pdf(mag, pdf)
     pages2, n2 = _find_pages(pdf, iss)
     if pages2 != pages: print("  ! weekly: page numbers shifted in pass 2:", {k: (pages.get(k), v) for k, v in pages2.items() if pages.get(k) != v})
+    _dark_pdf(mag, pdf_dark, dcss)
+    n3 = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf_dark], capture_output=True, text=True).stdout).group(1))
+    if n3 != n2: raise SystemExit(f"  ! weekly: dark PDF has {n3} pages, light PDF {n2}")
     subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-png", "-singlefile", "-scale-to", "1188", pdf, cover[:-4]], check=True)
     open(lock, "w").write(key + "\n")
     print("  weekly", iss["key"], f"magazine + PDF rendered: {n2} pages, {os.path.getsize(pdf) // 1024} KB")
@@ -619,7 +651,7 @@ def write_all(issues, rendered, no_png=False):
 # ----------------------------------------------------------------- CLI: new / stamp
 SKELETON = """year: {year}
 week: {week}
-dates: "DATES (e.g. 14–20 December 2026)"
+dates: "DATES (e.g. 14-20 December 2026)"
 published: PUBLISHED_AT
 title: ISSUE HEADLINE
 standfirst: "Two sentences: what the week did, and what is inside."
@@ -645,7 +677,7 @@ closing:
   sources: []
 """
 PLACEHOLDERS = {("title",): "ISSUE HEADLINE", ("standfirst",): "Two sentences: what the week did, and what is inside.",
-                ("sentence",): "The week in one line a non-expert could repeat at dinner.", ("dates",): "DATES (e.g. 14–20 December 2026)",
+                ("sentence",): "The week in one line a non-expert could repeat at dinner.", ("dates",): "DATES (e.g. 14-20 December 2026)",
                 ("closing", "comment"): "Closing comment: plain, positive, optimistic.",
                 ("closing", "habit", "text"): "One small, calm, practical habit for the week.",
                 ("closing", "went_right", "text"): "One sourced piece of genuinely good news from data [1].",
@@ -662,7 +694,7 @@ def cli(argv):
         d = os.path.join(root, key)
         if os.path.exists(d): raise SystemExit(f"{d} exists")
         os.makedirs(d); open(os.path.join(d, "issue.yaml"), "w", encoding="utf-8").write(SKELETON.format(year=m.group(1), week=int(m.group(2))))
-        print("created", d, "— write the pieces (see insidedesk/WEEKLY.md), then stamp at release")
+        print("created", d, " - write the pieces (see insidedesk/WEEKLY.md), then stamp at release")
     elif len(argv) >= 2 and argv[0] == "stamp":
         yf = os.path.join(root, argv[1], "issue.yaml"); t = open(yf, encoding="utf-8").read()
         now = dt.datetime.now(tz).replace(second=0, microsecond=0).isoformat()

@@ -1,4 +1,4 @@
-"""Inside Desk — primary-data fetchers.
+"""Inside Desk - primary-data fetchers.
 
 Every fetcher returns a list of (date_string 'YYYY-MM-DD', float) tuples, oldest first.
 Only open / public-domain sources are wired in on purpose. Each source carries the
@@ -19,8 +19,8 @@ LICENCES = {
     "fred-ecb": "European Central Bank deposit facility rate (ECBDFR) via FRED, Federal Reserve Bank of St. Louis. © European Central Bank; reuse permitted with source acknowledgement.",
     "smard": "Bundesnetzagentur | SMARD.de, market data. CC BY 4.0.",
     "meteofrance": "Météo-France, Données climatologiques de base quotidiennes (meteo.data.gouv.fr). Licence Ouverte / Etalab 2.0.",
-    "pegelonline": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV), PEGELONLINE. Datenlizenz Deutschland – Zero – Version 2.0.",
-    "destatis": "Statistisches Bundesamt (Destatis). Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0).",
+    "pegelonline": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV), PEGELONLINE. Datenlizenz Deutschland - Zero - Version 2.0.",
+    "destatis": "Statistisches Bundesamt (Destatis). Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0).",
     "bls": "U.S. Bureau of Labor Statistics, Current Employment Statistics. U.S. government data, public domain.",
     "ogl": "Contains public sector information licensed under the Open Government Licence v3.0 (GOV.UK).",
     "reported": "Figures as reported by the named organisations; facts cited with attribution.",

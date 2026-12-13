@@ -1,10 +1,10 @@
 year: 2026
 week: 50
-dates: 7–13 December 2026
+dates: 7-13 December 2026
 published: '2026-12-13T15:17:00+01:00'
-title: '12–0, 58–50, minus 3.16%: the week the receipts came due'
+title: '12-0, 58-50, minus 3.16%: the week the receipts came due'
 standfirst: 'A unanimous Fed made money dearer, and everything that ran on promises was asked for proof: AI backlogs, oil futures, two governments without majorities. Also inside: November above 2°C, ten new medicines, a German energy bill split in two, and a truce you can check by the calendar.'
-sentence: Money got a price, promises were asked for receipts, and the dullest machinery in public life — committees, counts and statistics offices — did its job in plain sight.
+sentence: Money got a price, promises were asked for receipts, and the dullest machinery in public life - committees, counts and statistics offices - did its job in plain sight.
 note:
   title: 'A note to readers: Inside Desk is now a Sunday weekly'
   text: 'From today, Inside Desk comes out once a week, on Sunday. There are no more morning and evening editions. The daily rhythm told you what happened. The weekly can tell you what it meant, with more checking, fewer alerts and one piece per desk worth keeping.
@@ -26,14 +26,14 @@ pieces:
 - lonely-people-trust-the-counter-less
 - your-inflation-rate-depends-on-your-boiler
 seven:
-- n: 12–0
-  text: Fed votes to raise its target range to 4%–4.25%
+- n: 12-0
+  text: Fed votes to raise its target range to 4%-4.25%
   sources:
   - title: Federal Reserve issues FOMC statement
     publisher: Board of Governors of the Federal Reserve System
     date: 9 Dec 2026, 14:00 ET
     url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
-- n: 58–50
+- n: 58-50
   text: Knesset votes for Gadi Eisenkot's government, with no 61-seat majority
   sources:
   - title: Knesset approves Eisenkot government, ousting Netanyahu
@@ -61,14 +61,14 @@ seven:
 - n: $664bn / −$5bn
   text: Oracle's contracted backlog against its free cash flow last quarter
   sources:
-  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14-18, 2026'
     publisher: Investing.com (Frank DeMatteo)
     date: 11 Dec 2026
     url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
 - n: $101.36 / $84.77
   text: A physical Brent cargo (8 Dec) against February futures (Fri)
   sources:
-  - title: 'Crude Oil Prices: Brent – Europe (DCOILBRENTEU)'
+  - title: 'Crude Oil Prices: Brent - Europe (DCOILBRENTEU)'
     publisher: U.S. Energy Information Administration via FRED
     date: retrieved 13 Dec 2026, 09:27 CET
     url: https://fred.stlouisfed.org/series/DCOILBRENTEU
@@ -140,7 +140,7 @@ exchange:
   plain: Next year's oil glut may partly vanish into tanks. The most bearish word in oil is “surplus”; the most important is “eventually”.
   who: International Energy Agency
   sources:
-  - title: Oil Market Report – December 2026
+  - title: Oil Market Report - December 2026
     publisher: International Energy Agency
     date: 11 Dec 2026
     url: https://www.iea.org/reports/oil-market-report-december-2026
@@ -154,8 +154,8 @@ exchange:
     url: https://www.deutschlandfunk.de/minister-der-neuen-regierung-vereidigt-100.html
 scorecard:
 - when: 6 Dec
-  said: Futures priced a quarter-point Fed rise to 4.00%–4.25% at between 92% and 97%.
-  happened: The Fed raised the range to 4%–4.25% by 12 votes to 0.
+  said: Futures priced a quarter-point Fed rise to 4.00%-4.25% at between 92% and 97%.
+  happened: The Fed raised the range to 4%-4.25% by 12 votes to 0.
   grade: Right, but cheap
   note: We reported what the market priced. A priced event is not news when it happens.
   sources:
@@ -185,7 +185,7 @@ scorecard:
     publisher: MDR Sachsen-Anhalt
     date: 8 Dec 2026, 15:26
     url: https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-ministerpraesident-siegmund,ministerpraesidentenwahl-naht-100.html
-- when: 1–4 Dec
+- when: 1-4 Dec
   said: German day-ahead power prices led our Energy desk in several editions running.
   happened: Readers got one price, repeatedly, and missed the wider energy story.
   grade: Wrong, fixed
@@ -201,7 +201,7 @@ scorecard:
     url: https://benjaminkoch.info/insidedesk/2026/12/04/490-98-against-124-86-power-a-year-apart.html
 footnote:
   quote: Claims could rise because of damage to rooftop solar panels.
-  where: Aon's weekly catastrophe report, on the US hail outbreak of 3–7 December
+  where: Aon's weekly catastrophe report, on the US hail outbreak of 3-7 December
   note: One clause, a whole trend. As households put power stations on their roofs, a hailstorm becomes an energy event as well as a property one. The bill reaches insurers first and premiums later.
   sources:
   - title: 'Dec severe storm outbreak in US to drive insured losses in single-digit billions: Aon'
@@ -211,10 +211,10 @@ footnote:
 quiz:
 - q: By what vote did the Fed raise rates on Wednesday?
   options:
-  - 12–0
-  - 10–2
-  - 7–5
-  answer: 12–0
+  - 12-0
+  - 10-2
+  - 7-5
+  answer: 12-0
   note: Twelve to nothing, to a range of 4% to 4.25%.
 - q: What was Oracle's free cash flow last quarter, against a $664bn backlog?
   options:
@@ -236,7 +236,7 @@ quiz:
   - 1.55°C
   - 2.05°C
   answer: 2.05°C
-  note: 1.16°C is the gap to the 1991–2020 average.
+  note: 1.16°C is the gap to the 1991-2020 average.
 - q: How many votes did Gadi Eisenkot's government get in the Knesset?
   options:
   - '61'
@@ -248,7 +248,7 @@ sequence:
 - when: Mon 14 Dec
   what: Oracle results, after the US close
   sources:
-  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14-18, 2026'
     publisher: Investing.com (Frank DeMatteo)
     date: 11 Dec 2026
     url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
@@ -259,11 +259,11 @@ sequence:
     publisher: Invest Daily Pro
     date: 12 Dec 2026
     url: https://investdailypro.com/2026/12/12/dow-jones-48994-week-ahead-after-a-3-5-weekly-loss/
-  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14-18, 2026'
     publisher: Investing.com (Frank DeMatteo)
     date: 11 Dec 2026
     url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
-- when: 15–16 Dec
+- when: 15-16 Dec
   what: Prisoner exchange of 3,404 people, 1,702 from each side; dates given as tentative
   sources:
   - title: 'Russia, Ukraine agree holiday ceasefire: Will it hold?'
@@ -280,11 +280,11 @@ sequence:
 - when: Thu 17 Dec
   what: 'ECB decision: 73 of 73 economists polled expect 2.75%. Micron reports'
   sources:
-  - title: Economists unanimously expect ECB rate hike next week – Reuters poll
+  - title: Economists unanimously expect ECB rate hike next week - Reuters poll
     publisher: FXStreet
     date: 9 Dec 2026
     url: https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403
-  - title: 'Investing.com''s stocks to watch in the week ahead: December 14–18, 2026'
+  - title: 'Investing.com''s stocks to watch in the week ahead: December 14-18, 2026'
     publisher: Investing.com (Frank DeMatteo)
     date: 11 Dec 2026
     url: https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158
@@ -310,14 +310,14 @@ sequence:
     publisher: FOCUS online
     date: 11 Dec 2026, 12:20
     url: https://www.focus.de/politik/deutschland/bundestag-beschliesst-spritpreisbremse-und-kippt-12-uhr-regel_9f44ae18-a8c0-4109-a1ce-d88a594ec992.html
-- when: 31 Dec–2 Jan
+- when: 31 Dec-2 Jan
   what: First holiday truce, from one minute past midnight
   sources:
   - title: 'Russia, Ukraine agree holiday ceasefire: Will it hold?'
     publisher: Al Jazeera (Nils Adler and AP)
     date: 12 Dec 2026
     url: https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
-- when: 6–8 Jan
+- when: 6-8 Jan
   what: Second truce, covering Orthodox Christmas
   sources:
   - title: 'Russia, Ukraine agree holiday ceasefire: Will it hold?'

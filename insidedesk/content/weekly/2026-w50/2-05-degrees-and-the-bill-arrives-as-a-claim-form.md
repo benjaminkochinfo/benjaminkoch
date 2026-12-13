@@ -7,7 +7,7 @@ kicker: Climate & Weather
 desk: climate
 pull: El Niño is a visitor. The trend is a resident.
 charts:
-- nov-temp-records-11dec-pm
+- nov-temp-records-13dec
 sources:
 - n: 1
   title: 'Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels'
@@ -31,9 +31,9 @@ sources:
   url: https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027
 minutes: 2
 ---
-**The record.** November 2026 was 2.05°C above the 1850–1900 average for the month, the first month on record more than 2°C above pre-industrial levels, the Copernicus Climate Change Service said [1]. It was 1.16°C above the 1991–2020 average and beat the previous November record by 0.30°C, the largest positive monthly anomaly on record for any month [1]. Daily global temperatures reached or passed 2°C above pre-industrial on a record 15 days, 12 of them in a row [1][2].
+**The record.** November 2026 was 2.05°C above the 1850-1900 average for the month, the first month on record more than 2°C above pre-industrial levels, the Copernicus Climate Change Service said [1]. It was 1.16°C above the 1991-2020 average and beat the previous November record by 0.30°C, the largest positive monthly anomaly on record for any month [1]. Daily global temperatures reached or passed 2°C above pre-industrial on a record 15 days, 12 of them in a row [1][2].
 
-[[chart:nov-temp-records-11dec-pm]]
+[[chart:nov-temp-records-13dec]]
 
 **What it is not.** It is not the Paris line, which is about long-term averages. "While average global temperatures reaching 2°C above pre-industrial levels is exceptional, it is not unexpected given the current warming trend, nor does it mean that the Paris Agreement's long-term threshold has been crossed," said C3S director Carlo Buontempo. The El Niño "will come and go, but the underlying, human-induced warming trend will persist," he added [1]. In our words: El Niño is a visitor. The trend is a resident.
 

@@ -286,10 +286,15 @@ for _k in (sorted(os.listdir(_wroot)) if os.path.isdir(_wroot) else []):
     if _dt.datetime.fromisoformat(str(_w["published"])) > _dt.datetime.now(_dt.timezone.utc): continue
     _w_due.append((str(_dt.datetime.fromisoformat(str(_w["published"])).astimezone(_dt.timezone.utc)), _k))
     _d = f"insidedesk/weekly/{_k}"
-    for _f in ("index.html", "magazine.html", "cover.png", f"inside-desk-{_k}.pdf"):
+    for _f in ("index.html", "magazine.html", "cover.png", f"inside-desk-{_k}.pdf", f"inside-desk-{_k}-dark.pdf"):
         if not os.path.exists(os.path.join(ROOT, _d, _f)): problems.append(f"weekly {_k}: {_d}/{_f} missing")
-    _pdf = os.path.join(ROOT, _d, f"inside-desk-{_k}.pdf")
-    if os.path.exists(_pdf) and open(_pdf, "rb").read(5) != b"%PDF-": problems.append(f"weekly {_k}: PDF is not a PDF")
+    for _pn in (f"inside-desk-{_k}.pdf", f"inside-desk-{_k}-dark.pdf"):   # light (original URL) and dark twin
+        _pdf = os.path.join(ROOT, _d, _pn)
+        if os.path.exists(_pdf) and open(_pdf, "rb").read(5) != b"%PDF-": problems.append(f"weekly {_k}: {_pn} is not a PDF")
+    # house rule (13 Dec 2026): plain hyphens only, no em or en dashes in weekly text (content files and generated pages)
+    _dash = re.compile("[\u2014\u2013]")
+    for _cf in sorted(os.listdir(os.path.join(_wroot, _k))) if os.path.isdir(os.path.join(_wroot, _k)) else []:
+        if _dash.search(open(os.path.join(_wroot, _k, _cf), encoding="utf-8").read()): problems.append(f"weekly {_k}: content/{_cf} contains an em or en dash (use a plain hyphen)")
     _ipg = f"{_d}/index.html"
     if _ipg not in arch: problems.append(f"weekly {_k}: issue page not linked from archive.html")
     if _ipg not in _ep_idx: problems.append(f"weekly {_k}: issue not linked from the ePaper index")
@@ -312,6 +317,8 @@ for _k in (sorted(os.listdir(_wroot)) if os.path.isdir(_wroot) else []):
         for _f in _fn2:
             if _f.endswith(".html"):
                 _t = open(os.path.join(_dp2, _f), encoding="utf-8").read()
+                _vis = re.sub(r"<(script|style)\b.*?<" + "/\\1>", "", _t, flags=re.S)
+                if _dash.search(_vis): problems.append(f"weekly {_k}: {_f} contains an em or en dash (use a plain hyphen)")
                 for _bad in ("Draft · not published", "Draft, not published", "DRAFT", "noindex", "PUBLISHED_AT", "GitHub"):
                     if _bad in _t: problems.append(f"weekly {_k}: {_f} contains '{_bad}'")
 if _w_due:
