@@ -149,3 +149,9 @@ sup{font:600 .62em var(--mono);color:var(--signal);margin-left:1px}
  html[data-theme="paper"] .cover .ladder div{border-bottom-color:rgba(28,26,22,.22)}
 }
 /* screen-cover:end */
+/* screen-paper:start (screen only, not part of the render lock): the light magazine on screen uses the cream of the light theme on its pages and charts too, not near-white */
+@media screen{
+ html[data-theme="paper"] .sheet{background:#F6F1E7}
+ html[data-theme="paper"]{--pl-ink:#F6F1E7}
+}
+/* screen-paper:end */

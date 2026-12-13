@@ -1,0 +1,21 @@
+/* Inside Desk weekly: the light PDF (13 Dec 2026). Inlined by weekly.py into a throw-away copy of magazine.html
+   (html[data-pdf="light"]) and printed to inside-desk-<key>.pdf. Colour only: the whole page, margins, running heads and
+   folios included, is the cream of the light theme (#F6F1E7, as on the light front page and cover-light.png), not white.
+   The cover is the light cream cover (same rules as tools/weekly-cover-light.css). Charts keep the light chart palette
+   and sit on the same cream, with no box. Layout, sizes and pagination are untouched. */
+@page{background:#F6F1E7}
+@page cover{background:#F6F1E7}
+@media print{
+ html[data-pdf="light"],html[data-pdf="light"] body{background:#F6F1E7}
+ html[data-pdf="light"][data-theme]{--bg:#F6F1E7;--bg2:#F6F1E7;--panel:#F6F1E7;--pl-ink:#F6F1E7}
+ html[data-pdf="light"] .cover,html[data-pdf="light"] .cover .tl,html[data-pdf="light"] .cover h1,html[data-pdf="light"] .cover .lines b{color:#1A1A1D}
+ html[data-pdf="light"] .cover .tl small,html[data-pdf="light"] .cover .meta{color:#4A4F57}
+ html[data-pdf="light"] .cover .sf,html[data-pdf="light"] .cover .ladder span,html[data-pdf="light"] .cover .lines div{color:#3A3F47}
+ html[data-pdf="light"] .cover .logo i,html[data-pdf="light"] .cover .mast{border-color:#9E5600}
+ html[data-pdf="light"] .cover .logo i{background:#9E5600}
+ html[data-pdf="light"] .cover .lines div{border-top-color:#9E5600}
+ html[data-pdf="light"] .cover .lines .pg,html[data-pdf="light"] .cover .ladder b{color:#9E5600}
+ html[data-pdf="light"] .cover .ladder{border-top-color:rgba(28,26,22,.22)}
+ html[data-pdf="light"] .cover .ladder div{border-bottom-color:rgba(28,26,22,.22)}
+ html[data-pdf="light"] .cover{background:#F6F1E7!important}
+}

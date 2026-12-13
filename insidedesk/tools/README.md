@@ -56,7 +56,12 @@ Then confirm by direct curl: /InsideDesk.html, /insidedesk/weekly/2026-w51/, /ma
   original URL; inside-desk-<key>-dark.pdf is its dark twin, printed from a throw-away copy of magazine.html with
   tools/weekly-pdf-dark.css (html[data-pdf="dark"]). weekly.py render_magazine writes both, fails if the page counts
   differ, and both are covered by the render.sha256 lock. PDF links on the site use pdf_link(): href = light PDF,
-  data-paper = light, data-term = dark, swapped with the theme. The feed enclosure and the first JSON-LD encoding stay the
+  data-paper = light, data-term = dark, swapped with the theme.
+* Cream light PDF (13 Dec 2026): the light PDF is printed by _light_pdf() from a throw-away copy of magazine.html with
+  tools/weekly-pdf-light.css (html[data-pdf="light"]): @page background #F6F1E7 (full bleed), light cream cover, chart
+  background --pl-ink #F6F1E7. Colour only. lcss is part of the render.sha256 key. cover.png is rasterised from page 1 of the
+  dark PDF so it stays dark. Screen-only cream for the light magazine: rules between the screen-paper markers at the end of
+  weekly-mag.css (stripped from the lock key like screen-cover). The feed enclosure and the first JSON-LD encoding stay the
   light PDF. Daily ePaper PDFs are not duplicated (published, locked).
 * Typography (13 Dec 2026): plain hyphens only - no em dash and no en dash in weekly issue text, chrome pages or the
   front page. Use " - " where a dash separated clauses and "-" in ranges and scores (12-0, 7-13 December). validate.py

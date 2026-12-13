@@ -593,6 +593,18 @@ def _dark_pdf(mag, pdf_dark, dcss):
     finally:
         if os.path.exists(tmp): os.unlink(tmp)
 
+def _light_pdf(mag, pdf, lcss):
+    """The light PDF: the same magazine page, printed with the cream light-theme palette and the light cover
+    (tools/weekly-pdf-light.css). Printed from a throw-away copy, so magazine.html itself is unchanged."""
+    src = open(mag, encoding="utf-8").read()
+    assert '<html lang="en-GB" data-theme="terminal">' in src and "</head>" in src
+    tmp = os.path.join(os.path.dirname(mag), "_light-print.html")
+    try:
+        open(tmp, "w", encoding="utf-8").write(src.replace('<html lang="en-GB" data-theme="terminal">', '<html lang="en-GB" data-theme="terminal" data-pdf="light">', 1).replace("</head>", "<style>" + lcss + "</style></head>", 1))
+        _print_pdf(tmp, pdf)
+    finally:
+        if os.path.exists(tmp): os.unlink(tmp)
+
 def _light_cover(iss, mag):
     """cover-light.png: page 1 of the magazine printed with the cover in the light paper palette (tools/weekly-cover-light.css)."""
     out = os.path.join(B.ROOT, iss["cover_light"])
@@ -629,10 +641,12 @@ def render_magazine(iss, rendered, no_png=False):
     mag = os.path.join(B.ROOT, iss["mag"]); pdf = os.path.join(d, iss["pdf"]); lock = os.path.join(d, "render.sha256"); cover = os.path.join(B.ROOT, iss["cover"])
     first = mag_html(iss, rendered)
     css = open(os.path.join(B.DESK, "assets", "weekly-mag.css"), encoding="utf-8").read()
-    css = re.sub(r"\n*/[*] screen-cover:start.*?screen-cover:end [*]/", "", css, flags=re.S)   # screen-only rules never invalidate a published render
+    css = re.sub(r"\n*/[*] screen-(?:cover|paper):start.*?screen-(?:cover|paper):end [*]/", "", css, flags=re.S)   # screen-only rules never invalidate a published render
     dcss = open(os.path.join(B.DESK, "tools", "weekly-pdf-dark.css"), encoding="utf-8").read()
+    lcss_path = os.path.join(B.DESK, "tools", "weekly-pdf-light.css")
+    lcss = open(lcss_path, encoding="utf-8").read() if os.path.exists(lcss_path) else ""
     pdf_dark = os.path.join(d, iss["pdf_dark"])
-    key = hashlib.sha256((first + css + dcss).encode()).hexdigest()
+    key = hashlib.sha256((first + css + dcss + lcss).encode()).hexdigest()
     if os.path.exists(lock) and open(lock).read().strip() == key and all(os.path.exists(x) for x in (mag, pdf, pdf_dark, cover)):
         print("  weekly", iss["key"], "magazine + PDF locked (unchanged)")
         if not os.path.exists(os.path.join(B.ROOT, iss["cover_light"])) and not no_png:
@@ -648,13 +662,13 @@ def render_magazine(iss, rendered, no_png=False):
     missing = [k for k, v in pages.items() if not v]
     if missing: print("  ! weekly: no page found for", missing)
     B.write(iss["mag"], mag_html(iss, rendered, pages))
-    _print_pdf(mag, pdf)
+    _light_pdf(mag, pdf, lcss)   # light PDF: cream pages and the light cover (colour only, same pagination)
     pages2, n2 = _find_pages(pdf, iss)
     if pages2 != pages: print("  ! weekly: page numbers shifted in pass 2:", {k: (pages.get(k), v) for k, v in pages2.items() if pages.get(k) != v})
     _dark_pdf(mag, pdf_dark, dcss)
     n3 = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf_dark], capture_output=True, text=True).stdout).group(1))
     if n3 != n2: raise SystemExit(f"  ! weekly: dark PDF has {n3} pages, light PDF {n2}")
-    subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-png", "-singlefile", "-scale-to", "1188", pdf, cover[:-4]], check=True)
+    subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-png", "-singlefile", "-scale-to", "1188", pdf_dark, cover[:-4]], check=True)   # cover.png stays the dark cover (the light PDF now opens with the light cover)
     _light_cover(iss, mag)
     open(lock, "w").write(key + "\n")
     print("  weekly", iss["key"], f"magazine + PDF rendered: {n2} pages, {os.path.getsize(pdf) // 1024} KB")

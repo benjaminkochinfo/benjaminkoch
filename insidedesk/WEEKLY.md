@@ -62,3 +62,7 @@ never cheap. Plain words for ordinary readers; explain every term once.
 * **Light and dark.** The site follows the reader's device theme and the magazine ships as two PDFs: the light one at the
   original name and a "-dark" twin. weekly.py builds both; nothing to do per issue except to check that validate.py passes
   (it requires both PDFs). New charts keep their -paper variants as before.
+* **Cream light PDF (13 Dec 2026).** The light PDF opens with the light cream cover (like cover-light.png) and every page,
+  margins, running heads and page numbers included, is the cream of the light theme (#F6F1E7), not white; charts sit on the
+  same cream. weekly.py prints it from a throw-away copy with tools/weekly-pdf-light.css (colour only, same 27-page layout).
+  cover.png stays the dark cover (taken from the dark PDF). On screen, the light magazine pages use the same cream.
