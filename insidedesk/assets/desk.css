@@ -295,3 +295,8 @@ a.ar-title{text-decoration:none} a.ar-title:hover{text-decoration:underline}
 .ep-sched{margin:28px 0}
 .ar-ep{border-left-style:solid}
 @media (max-width:560px){.ep-mod{grid-template-columns:1fr}.ep-cover{justify-self:start}.ep-cover img,.ep-mod-big .ep-cover img{width:132px}}
+
+/* theme-following weekly covers: dark cover by default, light cover on the paper theme (set before first paint) */
+html img.cv-light{display:none}
+html[data-theme="paper"] img.cv-light{display:block}
+html[data-theme="paper"] img.cv-dark{display:none}

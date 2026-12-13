@@ -134,3 +134,18 @@ sup{font:600 .62em var(--mono);color:var(--signal);margin-left:1px}
 .mverdict{font:500 15px var(--sans)}.mverdict b{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;background:var(--signal);color:var(--on-signal);padding:2px 6px;border-radius:3px;margin-right:6px}
 @media screen and (max-width:860px){.mpvp{grid-template-columns:1fr}}
 @media print{.mplate-tbl,.mplate-src a{display:none}.mpvp p{font-size:11pt}.mpvp .fig{font-size:18pt}.mplate-src{font-size:6.5pt}.mverdict{font-size:9pt}}
+
+/* screen-cover:start (not part of the render lock: screen only, print and the PDFs keep the dark cover) */
+@media screen{
+ html[data-theme="paper"] .cover{background:#F6F1E7;color:#1A1A1D;border-color:rgba(28,26,22,.22)}
+ html[data-theme="paper"] .cover .tl,html[data-theme="paper"] .cover h1,html[data-theme="paper"] .cover .lines b{color:#1A1A1D}
+ html[data-theme="paper"] .cover .tl small,html[data-theme="paper"] .cover .meta{color:#4A4F57}
+ html[data-theme="paper"] .cover .sf,html[data-theme="paper"] .cover .ladder span,html[data-theme="paper"] .cover .lines div{color:#3A3F47}
+ html[data-theme="paper"] .cover .mast{border-bottom-color:#9E5600}
+ html[data-theme="paper"] .cover .logo i{background:#9E5600}
+ html[data-theme="paper"] .cover .lines div{border-top-color:#9E5600}
+ html[data-theme="paper"] .cover .lines .pg,html[data-theme="paper"] .cover .ladder b{color:#9E5600}
+ html[data-theme="paper"] .cover .ladder{border-top-color:rgba(28,26,22,.22)}
+ html[data-theme="paper"] .cover .ladder div{border-bottom-color:rgba(28,26,22,.22)}
+}
+/* screen-cover:end */

@@ -50,7 +50,7 @@ def load_issues(now, quiet=False):
             continue
         d = f"insidedesk/weekly/{key}"
         iss.update(key=key, pub=pub, dir=d, path=d + "/index.html", mag=d + "/magazine.html", pdf=f"inside-desk-{key}.pdf", pdf_dark=f"inside-desk-{key}-dark.pdf",
-                   cover=d + "/cover.png", og=f"insidedesk/og/weekly-{key}.png", url=B.BASE + d + "/", label=f"Week {iss['week']}")
+                   cover=d + "/cover.png", cover_light=d + "/cover-light.png", og=f"insidedesk/og/weekly-{key}.png", url=B.BASE + d + "/", label=f"Week {iss['week']}")
         arts = []
         for slug in iss["pieces"]:
             fm, body = _fm(os.path.join(root, key, slug + ".md"))
@@ -160,6 +160,13 @@ def pdf_link(page, iss, cls, label):
     c = f' class="{cls}"' if cls else ""
     return f'<a{c} href="{light}" data-theme-asset data-paper="{light}" data-term="{dark}" download>{label}</a>'
 
+def cover_imgs(page, iss, attrs, alt):
+    """Two <img>: the dark cover (cover.png, the original file) and the light one (cover-light.png). CSS shows the one
+    matching data-theme, which the inline head script sets before first paint, so there is no flash and the toggle swaps live."""
+    dark, light = B.rel(page, iss["cover"]), B.rel(page, iss["cover_light"])
+    return (f'<img class="cv-dark" src="{dark}" alt="{alt}"{attrs}>'
+            f'<img class="cv-light" src="{light}" alt="" aria-hidden="true"{attrs}>')
+
 def cover_block(page, iss, h="h1", front=False):
     short, mid, full = reading_paths(iss)
     to_issue = f'<a class="btn btn-amber" href="{B.rel(page, iss["path"])}">Read the issue</a> ' if front else ""
@@ -171,7 +178,7 @@ def cover_block(page, iss, h="h1", front=False):
     <p class="w-stamp">Published <time datetime="{iss["pub"].isoformat()}">{e(stamp_txt(iss))}</time> · {len(iss["arts"])} pieces · 11 desks · about {full} minutes in full</p>
     <p class="ep-actions">{to_issue}<a class="btn{"" if front else " btn-amber"}" href="{B.rel(page, iss["mag"])}">Open the magazine</a> {pdf_link(page, iss, "btn", "Download the PDF")}</p>
   </div>
-  <a class="w-cover-img" href="{B.rel(page, iss["mag"])}"><img src="{B.rel(page, iss["cover"])}" alt="Cover of the Inside Desk magazine, {e(iss["label"])}, {e(iss["dates"])}" width="420" height="594"></a>
+  <a class="w-cover-img" href="{B.rel(page, iss["mag"])}">{cover_imgs(page, iss, ' width="420" height="594"', f"Cover of the Inside Desk magazine, {e(iss['label'])}, {e(iss['dates'])}")}</a>
 </section>'''
 
 def note_block(iss):
@@ -339,8 +346,8 @@ def card(page, iss, a, big=False):
 {f'<p class="w-pull w-pull-s">“{e(a["pull"])}”</p>' if a.get("pull") and big else ""}
 <p class="meta"><span>{e(a["desk_name"])}</span> · <span>{a["minutes"]} min</span> · <a href="{B.rel(page, a["path"])}">Read the piece →</a></p></article>'''
 
-def shelf(page, issues):
-    rows = "".join(f'''<li><a class="w-shelf-c" href="{B.rel(page, i["path"])}"><img src="{B.rel(page, i["cover"])}" alt="" width="120" height="170" loading="lazy"></a><div><span class="ar-slot">{e(i["label"])} · {e(i["dates"])}</span>
+def shelf(page, issues, swap=False):
+    rows = "".join(f'''<li><a class="w-shelf-c" href="{B.rel(page, i["path"])}">{cover_imgs(page, i, ' width="120" height="170" loading="lazy"', "") if swap else f'<img src="{B.rel(page, i["cover"])}" alt="" width="120" height="170" loading="lazy">'}</a><div><span class="ar-slot">{e(i["label"])} · {e(i["dates"])}</span>
 <a class="ar-title" href="{B.rel(page, i["path"])}">{e(i["title"])}</a><span class="ar-n">Published <time datetime="{i["pub"].isoformat()}">{e(stamp_txt(i))}</time> · {len(i["arts"])} pieces · <a href="{B.rel(page, i["mag"])}">Magazine</a> · {pdf_link(page, i, "", "PDF")}</span></div></li>''' for i in issues)
     return f'<ol class="w-shelf">{rows}</ol>'
 
@@ -393,7 +400,7 @@ def front_page(issues, eds, rendered, se):
 <section id="rooms" class="w-rooms-f" aria-labelledby="w-rooms-h"><h2 id="w-rooms-h" class="section-h">The four rooms: eleven desks, one week</h2>{"".join(rooms)}</section>
 {close}
 {B.support_ask(page)}
-<section class="w-issues" aria-labelledby="w-is-h"><h2 id="w-is-h" class="section-h">Weekly issues</h2>{shelf(page, issues)}<p class="faint">Inside Desk is published every Sunday. Every issue stays at its own address, with its magazine and PDF.</p></section>
+<section class="w-issues" aria-labelledby="w-is-h"><h2 id="w-is-h" class="section-h">Weekly issues</h2>{shelf(page, issues, swap=True)}<p class="faint">Inside Desk is published every Sunday. Every issue stays at its own address, with its magazine and PDF.</p></section>
 {B.ledger_module(page, se)}
 {daily}
 <section class="theses" aria-labelledby="th-h"><h2 id="th-h" class="section-h">What this desk actually believes</h2><div class="thesis-grid">{theses}</div><p><a href="{B.rel(page, "insidedesk/method.html")}">All standing theses and the method →</a></p></section>
@@ -586,6 +593,21 @@ def _dark_pdf(mag, pdf_dark, dcss):
     finally:
         if os.path.exists(tmp): os.unlink(tmp)
 
+def _light_cover(iss, mag):
+    """cover-light.png: page 1 of the magazine printed with the cover in the light paper palette (tools/weekly-cover-light.css)."""
+    out = os.path.join(B.ROOT, iss["cover_light"])
+    lcss = open(os.path.join(B.DESK, "tools", "weekly-cover-light.css"), encoding="utf-8").read()
+    src = open(mag, encoding="utf-8").read()
+    tmp_html = os.path.join(os.path.dirname(mag), "_light-cover.html")
+    tmp_pdf = os.path.join(tempfile.mkdtemp(prefix="wkl-"), "cover.pdf")
+    try:
+        open(tmp_html, "w", encoding="utf-8").write(src.replace("</head>", "<style>" + lcss + "</style></head>", 1))
+        _print_pdf(tmp_html, tmp_pdf)
+        subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-png", "-singlefile", "-scale-to", "1188", tmp_pdf, out[:-4]], check=True)
+    finally:
+        if os.path.exists(tmp_html): os.unlink(tmp_html)
+        shutil.rmtree(os.path.dirname(tmp_pdf), ignore_errors=True)
+
 def _find_pages(pdf, iss):
     n = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout).group(1))
     txt = []
@@ -607,11 +629,15 @@ def render_magazine(iss, rendered, no_png=False):
     mag = os.path.join(B.ROOT, iss["mag"]); pdf = os.path.join(d, iss["pdf"]); lock = os.path.join(d, "render.sha256"); cover = os.path.join(B.ROOT, iss["cover"])
     first = mag_html(iss, rendered)
     css = open(os.path.join(B.DESK, "assets", "weekly-mag.css"), encoding="utf-8").read()
+    css = re.sub(r"\n*/[*] screen-cover:start.*?screen-cover:end [*]/", "", css, flags=re.S)   # screen-only rules never invalidate a published render
     dcss = open(os.path.join(B.DESK, "tools", "weekly-pdf-dark.css"), encoding="utf-8").read()
     pdf_dark = os.path.join(d, iss["pdf_dark"])
     key = hashlib.sha256((first + css + dcss).encode()).hexdigest()
     if os.path.exists(lock) and open(lock).read().strip() == key and all(os.path.exists(x) for x in (mag, pdf, pdf_dark, cover)):
-        print("  weekly", iss["key"], "magazine + PDF locked (unchanged)"); return
+        print("  weekly", iss["key"], "magazine + PDF locked (unchanged)")
+        if not os.path.exists(os.path.join(B.ROOT, iss["cover_light"])) and not no_png:
+            _light_cover(iss, mag); print("  weekly", iss["key"], "light cover rendered")
+        return
     if no_png:
         if not os.path.exists(mag): B.write(iss["mag"], first)
         print("  weekly", iss["key"], "--no-png: magazine/PDF not rendered"); return
@@ -629,6 +655,7 @@ def render_magazine(iss, rendered, no_png=False):
     n3 = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf_dark], capture_output=True, text=True).stdout).group(1))
     if n3 != n2: raise SystemExit(f"  ! weekly: dark PDF has {n3} pages, light PDF {n2}")
     subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-png", "-singlefile", "-scale-to", "1188", pdf, cover[:-4]], check=True)
+    _light_cover(iss, mag)
     open(lock, "w").write(key + "\n")
     print("  weekly", iss["key"], f"magazine + PDF rendered: {n2} pages, {os.path.getsize(pdf) // 1024} KB")
 

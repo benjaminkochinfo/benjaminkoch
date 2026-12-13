@@ -265,3 +265,9 @@ jobs:
   Submit it and the front page `InsideDesk.html` in Google Search Console. A root `robots.txt` line is prepared in
   `insidedesk/robots-snippet.txt` but not created, because a root file affects every site on the domain.
 * RSS: `insidedesk/feed.xml` (full text, chart PNGs, sources).
+* Theme-following covers (14 Dec 2026): each weekly issue has cover.png (dark, unchanged) and cover-light.png (the cover
+  in the light paper palette, rendered by weekly.py from a throw-away copy of magazine.html with tools/weekly-cover-light.css).
+  The front page and the issue page carry both images (img.cv-dark / img.cv-light); desk.css shows the one matching data-theme,
+  which is set before first paint, so the toggle swaps live without a flash. The archive and the ePaper index keep the dark cover only.
+  The magazine cover on screen follows the theme through screen-only rules at the end of weekly-mag.css (between the
+  screen-cover markers, left out of the render lock); print and both PDFs keep the dark cover. validate.py requires cover-light.png.

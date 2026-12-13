@@ -286,7 +286,7 @@ for _k in (sorted(os.listdir(_wroot)) if os.path.isdir(_wroot) else []):
     if _dt.datetime.fromisoformat(str(_w["published"])) > _dt.datetime.now(_dt.timezone.utc): continue
     _w_due.append((str(_dt.datetime.fromisoformat(str(_w["published"])).astimezone(_dt.timezone.utc)), _k))
     _d = f"insidedesk/weekly/{_k}"
-    for _f in ("index.html", "magazine.html", "cover.png", f"inside-desk-{_k}.pdf", f"inside-desk-{_k}-dark.pdf"):
+    for _f in ("index.html", "magazine.html", "cover.png", "cover-light.png", f"inside-desk-{_k}.pdf", f"inside-desk-{_k}-dark.pdf"):
         if not os.path.exists(os.path.join(ROOT, _d, _f)): problems.append(f"weekly {_k}: {_d}/{_f} missing")
     for _pn in (f"inside-desk-{_k}.pdf", f"inside-desk-{_k}-dark.pdf"):   # light (original URL) and dark twin
         _pdf = os.path.join(ROOT, _d, _pn)

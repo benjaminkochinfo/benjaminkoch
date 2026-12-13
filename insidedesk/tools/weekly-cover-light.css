@@ -1,0 +1,15 @@
+/* Inside Desk weekly: the light cover thumbnail (cover-light.png). Inlined by weekly.py into a throw-away copy of
+   magazine.html and printed; page 1 is rasterised. The published cover.png is the dark cover and stays as it is. */
+.cover,.cover .tl,.cover h1,.cover .lines b{color:#1A1A1D}
+.cover .tl small,.cover .meta{color:#4A4F57}
+.cover .sf,.cover .ladder span,.cover .lines div{color:#3A3F47}
+.cover .logo i,.cover .mast{border-color:#9E5600}
+.cover .logo i{background:#9E5600}
+.cover .lines div{border-top-color:#9E5600}
+.cover .lines .pg,.cover .ladder b{color:#9E5600}
+.cover .ladder{border-top-color:rgba(28,26,22,.22)}
+.cover .ladder div{border-bottom-color:rgba(28,26,22,.22)}
+@media print{
+ .cover{background:#F6F1E7!important}
+}
+@page cover{background:#F6F1E7}
