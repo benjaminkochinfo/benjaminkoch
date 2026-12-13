@@ -6,9 +6,14 @@ html[data-pdf="dark"][data-theme]{--bg:#0A0C10;--bg2:#0D1015;--panel:#12161D;--p
 --pl-1:#F2A93B;--pl-2:#4CC9B0;--pl-3:#FF7A5C;--pl-4:#A99BFF;--pl-5:#C9D1D9;--pl-6:#7FB2FF;color-scheme:dark}
 html[data-pdf="dark"],html[data-pdf="dark"] body{background:#0A0C10!important;color:#ECE7DC}
 html[data-pdf="dark"] .srcs a{color:var(--muted)}
-@page{size:A4;margin:17mm 15mm 18mm 15mm;background:#0A0C10;
- @top-left{content:"INSIDE DESK \00B7  THE WEEK, COUNTED.";font:600 6.8pt "JetBrains Mono";letter-spacing:.14em;color:#F2A93B}
- @top-right{font:600 6.8pt "JetBrains Mono";letter-spacing:.12em;color:#A1A9B4}
- @bottom-left{content:"Inside Desk \00B7  free and donation-funded \00B7  benjaminkoch.info/InsideDesk.html";font:400 6.8pt "JetBrains Mono";color:#8C95A1}
- @bottom-right{content:counter(page);font:600 8pt "JetBrains Mono";color:#ECE7DC}}
-@page cover{margin:0;background:#0A0C10;@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
+@page :left{background:#0A0C10;
+ @top-left{color:#F2A93B;border-bottom-color:#F2A93B}
+ @top-right{color:#A1A9B4;border-bottom-color:#F2A93B}
+ @bottom-left{color:#ECE7DC}
+ @bottom-right{color:#8C95A1}}
+@page :right{background:#0A0C10;
+ @top-left{color:#A1A9B4;border-bottom-color:#F2A93B}
+ @top-right{color:#F2A93B;border-bottom-color:#F2A93B}
+ @bottom-left{color:#8C95A1}
+ @bottom-right{color:#ECE7DC}}
+@page cover{background:#0A0C10}

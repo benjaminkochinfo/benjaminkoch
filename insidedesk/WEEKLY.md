@@ -62,3 +62,12 @@ never cheap. Plain words for ordinary readers; explain every term once.
 * **Light and dark.** The site follows the reader's device theme and the magazine ships as two PDFs: the light one at the
   original name and a "-dark" twin. weekly.py builds both; nothing to do per issue except to check that validate.py passes
   (it requires both PDFs). New charts keep their -paper variants as before.
+
+* **Newspaper layout (14 Dec 2026).** The magazine prints like a real paper, read left to right: verso/recto pages with
+  mirrored running heads and folios (left page number bottom-left, right page number bottom-right), dense justified
+  three-column text with column rules, and stories that run on without page breaks. weekly.py fits each issue
+  automatically (vertical justification: a sheet is set slightly tighter or looser until no page ends more than ~12% empty;
+  content is never cut). A headline, its standfirst and byline always sit directly above the start of their story; the build
+  fails if any headline is stranded in either PDF. On screen, magazine.html opens with the printed edition page by page:
+  the cover alone, then spreads 2-3, 4-5 ... on wide screens, single pages on phones (arrows, arrow keys, swipe), in the
+  reader's theme; the full text edition follows below. Nothing to do by hand: just build and look at the PDF.
