@@ -271,16 +271,3 @@ jobs:
   which is set before first paint, so the toggle swaps live without a flash. The archive and the ePaper index keep the dark cover only.
   The magazine cover on screen follows the theme through screen-only rules at the end of weekly-mag.css (between the
   screen-cover markers, left out of the render lock); print and both PDFs keep the dark cover. validate.py requires cover-light.png.
-
-* Newspaper layout (14 Dec 2026). Print CSS: the "newspaper print layout" block in assets/weekly-mag.css (@page :left/:right
-  with mirrored margins and margin boxes; the issue line goes to the inner top box via the inline style in mag_html) and the
-  matching :left/:right colours in tools/weekly-pdf-dark.css (margins must stay identical, or the PDFs differ in page count).
-  Headline groups are wrapped (.ahead on articles, with the Podium vs Print box inside; .shead on back sections) and kept with
-  the start of their story by break-inside:avoid plus a padding/negative-margin reserve. render_magazine now runs:
-  pass 1 (page numbers) -> _fit() (prints trial PDFs and sets per-sheet leading factors --k from FIT_STEPS so no page ends
-  more than 12% empty; WK_FIT_DEBUG=1 prints every trial) -> numbered pass -> final light PDF -> magazine.html with the page
-  viewer (viewer_block, screen only, CSS between "screen-only:start/end" markers, which the render lock ignores) -> dark PDF
-  -> _stranded() on both PDFs (build fails if a heading is not on the same page as the first words after it) -> warning for
-  pages over 15% empty -> _page_images(): pages/pNN.jpg and pNN-dark.jpg at 100 dpi (page 1 light uses cover-light.png).
-  validate.py requires the viewer and one light and one dark image per PDF page. Chrome cannot set per-page section names in
-  the running heads (no string-set/running() support), so the heads carry the brand and the issue line.

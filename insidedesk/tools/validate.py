@@ -291,15 +291,6 @@ for _k in (sorted(os.listdir(_wroot)) if os.path.isdir(_wroot) else []):
     for _pn in (f"inside-desk-{_k}.pdf", f"inside-desk-{_k}-dark.pdf"):   # light (original URL) and dark twin
         _pdf = os.path.join(ROOT, _d, _pn)
         if os.path.exists(_pdf) and open(_pdf, "rb").read(5) != b"%PDF-": problems.append(f"weekly {_k}: {_pn} is not a PDF")
-    # the left-to-right page viewer (14 Dec 2026): one light and one dark image per PDF page, and the viewer on the magazine
-    _mp = os.path.join(ROOT, _d, "magazine.html"); _lp = os.path.join(ROOT, _d, f"inside-desk-{_k}.pdf")
-    if os.path.exists(_mp) and os.path.exists(_lp):
-        _np = len(re.findall(rb"/Type\s*/Page[^s]", open(_lp, "rb").read()))
-        _mag = open(_mp, encoding="utf-8").read()
-        if 'id="paper"' not in _mag or f'data-n="{_np}"' not in _mag: problems.append(f"weekly {_k}: magazine.html has no page viewer for its {_np} PDF pages")
-        for _i in range(1, _np + 1):
-            for _sx in ("", "-dark"):
-                if not os.path.exists(os.path.join(ROOT, _d, "pages", f"p{_i:02d}{_sx}.jpg")): problems.append(f"weekly {_k}: pages/p{_i:02d}{_sx}.jpg missing")
     # house rule (13 Dec 2026): plain hyphens only, no em or en dashes in weekly text (content files and generated pages)
     _dash = re.compile("[\u2014\u2013]")
     for _cf in sorted(os.listdir(os.path.join(_wroot, _k))) if os.path.isdir(os.path.join(_wroot, _k)) else []:

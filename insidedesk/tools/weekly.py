@@ -12,7 +12,7 @@ archive, the ePaper index, feed.xml and sitemap.xml. See insidedesk/WEEKLY.md an
 issue.yaml 'published' is the REAL release time (ISO 8601 with offset), stamped by 'weekly.py stamp <key>'
 at release. 'PUBLISHED_AT' (the template value) or a future time keeps the issue unbuilt.
 """
-import datetime as dt, glob, hashlib, html, html.parser, json, os, re, shutil, subprocess, tempfile
+import datetime as dt, glob, hashlib, html, json, os, re, shutil, subprocess, tempfile
 from urllib.parse import quote
 import yaml, markdown
 
@@ -465,9 +465,8 @@ MAG_BOOT = '<script>(function(){var d=document.documentElement,t=null;try{var L=
     'document.addEventListener("DOMContentLoaded",function(){idPdf(document.documentElement.dataset.theme);try{var mq=matchMedia("(prefers-color-scheme: light)"),f=function(){var s=null;try{s=localStorage.getItem("id.theme")}catch(e){}if(s!=="paper"&&s!=="terminal")idSet(idSys(),false)};mq.addEventListener?mq.addEventListener("change",f):mq.addListener(f)}catch(e){}});' \
     + '<'+'/script>'
 
-def mag_html(iss, rendered, pages=None, fit=None, viewer=0):
-    """fit: per-sheet leading factors from _fit() (print only); viewer: page count, adds the left-to-right page viewer (screen only)."""
-    page = iss["mag"]; pages = pages or {}; fit = fit or {}
+def mag_html(iss, rendered, pages=None):
+    page = iss["mag"]; pages = pages or {}
     pg = lambda k: str(pages.get(k) or "··")
     R = lambda p: B.rel(page, p)
     arts = ordered(iss)
@@ -479,11 +478,10 @@ def mag_html(iss, rendered, pages=None, fit=None, viewer=0):
 <link rel="canonical" href="{e(B.BASE + page)}"><meta property="og:title" content="{e(iss["title"])}"><meta property="og:image" content="{e(B.BASE + iss["og"])}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{R("insidedesk/assets/favicon.svg")}" type="image/svg+xml">
 {MAG_BOOT}
-<link rel="stylesheet" href="{R("insidedesk/assets/weekly-mag.css")}"><style>@page :left{{@top-right{{content:"{top}"}}}}@page :right{{@top-left{{content:"{top}"}}}}{"".join(f"#{k}{{--k:{v}}}" for k, v in sorted(fit.items()))}</style></head><body>
+<link rel="stylesheet" href="{R("insidedesk/assets/weekly-mag.css")}"><style>@page{{@top-right{{content:"{top}"}}}}</style></head><body>
 <div class="topbar"><a class="nm" href="{R(B.HOME)}">Inside Desk</a><span class="mt">Magazine · {e(iss["label"])} · {e(iss["dates"])} · published {e(stamp_txt(iss))}</span>
 <a class="b" href="#contents">Contents</a><a class="b" href="{R(iss["path"])}">Website</a>{pdf_link(page, iss, "b", "PDF")}
 <button class="theme-btn" type="button" onclick="idTheme()" aria-label="Switch between the dark terminal and the light paper theme"><span class="t-paper">Paper</span><span class="t-term">Terminal</span></button></div>''']
-    if viewer: o.append(viewer_block(page, iss, viewer))
     lines = [(a["slug"], SECTION[a["section"]], a) for a in (lr + oc + pv)]
     o.append(f'''<section class="sheet cover"><div class="mast"><div class="logo">Inside Desk<i></i></div><div class="tl">The week, counted.<small>The Sunday magazine · Always free</small></div></div>
 <div class="meta"><span>{e(iss["label"])} · {e(iss["dates"])}</span><span>Published {e(stamp_txt(iss))}</span></div>
@@ -494,14 +492,12 @@ def mag_html(iss, rendered, pages=None, fit=None, viewer=0):
              + '<div><b>11</b><span>desks in four rooms, every piece in full inside</span></div></div></section>')
     # contents
     o.append(f'<section class="sheet" id="contents"><div class="toc"><div><div class="kick">{e(iss["label"])} · Contents</div><h2>In this issue</h2><ol>')
-    toc = []   # in page order once the page numbers are known, so the contents read front to back like a paper's
     for a in arts:
         s = SECTION.get(a["section"]) or f'{iss["rooms"][a["room"]][0]} · {a["kicker"]}'
-        toc.append((pages.get(a["slug"]) or 0, f'<li><span class="p">{pg(a["slug"])}</span><span><span class="s">{e(s)}</span><br><a class="t" href="#{a["slug"]}">{e(a["title"])}</a></span></li>'))
+        o.append(f'<li><span class="p">{pg(a["slug"])}</span><span><span class="s">{e(s)}</span><br><a class="t" href="#{a["slug"]}">{e(a["title"])}</a></span></li>')
     for k, s, t in (("exchange", "The Exchange Rate", "Official phrases, at today's rate"), ("scorecard", "The Scorecard", "What we said, what happened"),
                     ("footnote", "Footnote of the Week", "One clause, a whole trend"), ("sequence", "The Sunday Sequence", "Next week in dates"), ("close", "Before you close the tab", "The weekly close")):
-        toc.append((pages.get(k) or 0, f'<li><span class="p">{pg(k)}</span><span><span class="s">{e(s)}</span><br><a class="t" href="#{k}">{e(t)}</a></span></li>'))
-    o.extend(h for _, h in (sorted(toc, key=lambda x: x[0]) if all(p for p, _ in toc) else toc))
+        o.append(f'<li><span class="p">{pg(k)}</span><span><span class="s">{e(s)}</span><br><a class="t" href="#{k}">{e(t)}</a></span></li>')
     note = iss.get("note")
     o.append(f'''</ol></div><div>{f'<div class="kick">To our readers</div><p class="note"><b>{e(note["title"])}.</b> {e(str(note["text"]).split(chr(10)+chr(10))[0])}</p>' if note else ""}
 <div class="kick">How to read it</div><div class="paths3"><div><b>{short} MINUTES</b> · Seven Numbers (below), the Week in One Chart (p. {pg(oc[0]["slug"]) if oc else "··"}) and the close (p. {pg("close")})</div>
@@ -530,11 +526,11 @@ def mag_html(iss, rendered, pages=None, fit=None, viewer=0):
         verdict = f'<p class="mverdict"><b>Verdict</b> {e(a["verdict"])}</p>' if a.get("verdict") else ""
         srcs = "".join(f'<li id="{pid}-s{s["n"]}">{e(s["publisher"])}, “{e(s["title"])}”, {e(s["date"])}. <a href="{e(s["url"])}">{e(s["url"])}</a></li>' for s in a["sources"])
         kick = f'{SECTION[a["section"]]} · {a["desk_name"]}' if a["section"] in SECTION else f'{a.get("room_name", "")} · {a["kicker"]}'
-        return (f'<article class="sheet art" id="{a["slug"]}"><header class="ahead">{band}<div class="kick">{e(kick)}</div><h1>{e(a["title"])}</h1><p class="dek">{e(a["dek"])}</p>'
-                f'<div class="by">Inside Desk · {e(iss["label"])} · {a["minutes"]} min read</div>{pvb}</header><div class="body">{body}{verdict}</div>'
+        return (f'<article class="sheet art" id="{a["slug"]}">{band}<div class="kick">{e(kick)}</div><h1>{e(a["title"])}</h1><p class="dek">{e(a["dek"])}</p>'
+                f'<div class="by">Inside Desk · {e(iss["label"])} · {a["minutes"]} min read</div>{pvb}<div class="body">{body}{verdict}</div>'
                 f'<div class="srcs"><h4>Sources</h4><ol>{srcs}</ol></div></article>')
     for a in lr + oc + pv: o.append(article(a))
-    o.append(f'<section class="sheet flow" id="exchange"><div class="shead"><div class="kick">The Exchange Rate</div><h2 class="page-h">Official phrases, at today\'s rate</h2><p class="lede">The quotes are real and sourced. The conversions are the desk\'s reading.</p></div><table class="t"><tr><th>They said</th><th>In plain words</th><th>Who</th></tr>'
+    o.append(f'<section class="sheet flow" id="exchange"><div class="kick">The Exchange Rate</div><h2 class="page-h">Official phrases, at today\'s rate</h2><p class="lede">The quotes are real and sourced. The conversions are the desk\'s reading.</p><table class="t"><tr><th>They said</th><th>In plain words</th><th>Who</th></tr>'
              + "".join(f'<tr><td><i>{e(x["said"])}</i></td><td>{e(x["plain"])}</td><td>{e(x["who"])}<br><span class="inv">{" · ".join(e(s["publisher"]) + ", " + e(s["date"]) for s in x["sources"])}</span></td></tr>' for x in iss["exchange"]) + "</table></section>")
     for r in ROOM_ORDER:
         for a in room_arts(iss, r): o.append(article(a))
@@ -543,184 +539,33 @@ def mag_html(iss, rendered, pages=None, fit=None, viewer=0):
         for s in srcs:
             if s["url"] not in [u["url"] for u in uniq]: uniq.append(s)
         return '<div class="srcs"><h4>Sources</h4><ol>' + "".join(f'<li>{e(s["publisher"])}, “{e(s["title"])}”, {e(s["date"])}. <a href="{e(s["url"])}">{e(s["url"])}</a></li>' for s in uniq) + "</ol></div>"
-    o.append('<section class="sheet" id="scorecard"><div class="shead"><div class="kick">The Scorecard</div><h2 class="page-h">What we said, what happened</h2><p class="lede">Grades: Right · Right, but cheap · Framed, not forecast · Wrong, fixed. We grade ourselves first.</p></div><table class="t"><tr><th>When</th><th>We said</th><th>What happened</th><th>Grade</th></tr>'
+    o.append('<section class="sheet" id="scorecard"><div class="kick">The Scorecard</div><h2 class="page-h">What we said, what happened</h2><p class="lede">Grades: Right · Right, but cheap · Framed, not forecast · Wrong, fixed. We grade ourselves first.</p><table class="t"><tr><th>When</th><th>We said</th><th>What happened</th><th>Grade</th></tr>'
              + "".join(f'<tr><td class="grade">{e(x["when"])}</td><td>{e(x["said"])}</td><td>{e(x["happened"])}</td><td><span class="grade">{e(x["grade"])}</span><br><span class="inv">{e(x["note"])}</span></td></tr>' for x in iss["scorecard"])
              + "</table>" + srcblock([s for x in iss["scorecard"] for s in x["sources"]]) + "</section>")
     f = iss["footnote"]
-    o.append(f'<section class="sheet flow foot" id="footnote"><div class="shead"><div class="kick">Footnote of the Week</div><h2 class="page-h">One clause, a whole trend</h2></div><blockquote>“{e(f["quote"])}”</blockquote><p class="lede" style="margin-top:12px">{e(f["where"])}.</p><p class="note">{e(f["note"])}</p>{srcblock(f["sources"])}</section>')
-    o.append('<section class="sheet" id="sequence"><div class="two"><div><div class="shead"><div class="kick">The Sunday Sequence</div><h2 class="page-h">Next week in dates</h2><p class="lede">What is scheduled, never what will happen. Polls are polls.</p></div><table class="t">'
+    o.append(f'<section class="sheet flow foot" id="footnote"><div class="kick">Footnote of the Week</div><h2 class="page-h">One clause, a whole trend</h2><blockquote>“{e(f["quote"])}”</blockquote><p class="lede" style="margin-top:12px">{e(f["where"])}.</p><p class="note">{e(f["note"])}</p>{srcblock(f["sources"])}</section>')
+    o.append('<section class="sheet" id="sequence"><div class="two"><div><div class="kick">The Sunday Sequence</div><h2 class="page-h">Next week in dates</h2><p class="lede">What is scheduled, never what will happen. Polls are polls.</p><table class="t">'
              + "".join(f'<tr><td class="grade" style="white-space:nowrap">{e(x["when"])}</td><td>{e(x["what"])}</td></tr>' for x in iss["sequence"]) + "</table>"
              + srcblock([s for x in iss["sequence"] for s in x["sources"]])
-             + '</div><div class="quizp" id="quiz"><div class="shead"><div class="kick">The Count Quiz</div><h2 class="page-h">Five questions on the week</h2><p class="lede">Every answer is somewhere in this issue.</p></div><ol>'
+             + '</div><div class="quizp" id="quiz"><div class="kick">The Count Quiz</div><h2 class="page-h">Five questions on the week</h2><p class="lede">Every answer is somewhere in this issue.</p><ol>'
              + "".join(f'<li>{e(q["q"])}<div class="o">' + " · ".join(f"({chr(97 + i)}) {e(x)}" for i, x in enumerate(q["options"])) + "</div></li>" for q in iss["quiz"])
              + '</ol><div class="ans">Answers: ' + " · ".join(f'{i + 1}. {e(q["answer"])}' for i, q in enumerate(iss["quiz"])) + "</div></div></div></section>")
     c = iss["closing"]
     para = lambda t: re.sub(r"\[(\d+)\]", lambda m: f"<sup>{m.group(1)}</sup>", e(t))
-    o.append(f'<section class="sheet closing" id="close"><div class="shead"><div class="band"><b>Before you close the tab</b><i>The weekly close</i></div></div><p class="comment">{e(c["comment"])}</p><div class="c5">'
+    o.append(f'<section class="sheet closing" id="close"><div class="band"><b>Before you close the tab</b><i>The weekly close</i></div><p class="comment">{e(c["comment"])}</p><div class="c5">'
              f'<div class="wide"><h4>The week in one sentence</h4><p>{e(iss["sentence"])}</p></div>'
              f'<div><h4>One thing you can do this week</h4><p>{para(c["habit"]["text"])} <i>{e(c["habit"].get("note", ""))}</i></p></div>'
              f'<div><h4>What went right this week</h4><p>{para(c["went_right"]["text"])}</p></div>'
              f'<div><h4>In euros at home</h4><p>{para(c["euros"]["text"])} <i>{e(c["euros"].get("note", ""))}</i></p></div>'
              f'<div><h4>Small words · {e(c["small_words"]["term"])}</h4><p>{para(c["small_words"]["text"])}</p></div></div>'
              '<div class="srcs"><h4>Sources for the close</h4><ol>' + "".join(f'<li>{e(s["publisher"])}, “{e(s["title"])}”, {e(s["date"])}. <a href="{e(s["url"])}">{e(s["url"])}</a></li>' for s in c["sources"]) + "</ol></div></section>")
-    o.append(f'''<section class="sheet flow colo" id="colo"><div class="shead"><div class="kick">About this issue</div><h2 class="page-h">Method, licences and the small print</h2></div>
+    o.append(f'''<section class="sheet flow colo" id="colo"><div class="kick">About this issue</div><h2 class="page-h">Method, licences and the small print</h2>
 <h3>How we count</h3><p>Every figure carries a source number that points to the list at the end of its article. Our own sums are labelled desk arithmetic. Expectations are reported as polls, with who was asked; nothing here is a forecast of ours. Nothing here is investment advice. Commentary for information only; not investment, legal, tax, medical or political advice.</p>
 <h3>Charts</h3><p>Every chart is drawn by Inside Desk from openly licensed or public-domain data; the source and licence sit under each chart, and the data can be downloaded as CSV from the website edition. On screen, charts follow your terminal or paper theme.</p>
 <h3>Published</h3><p>{e(iss["label"])}, {e(iss["dates"])}. Published {e(stamp_txt(iss))}. Web edition: {e(iss["url"])}</p>
 <h3>Free, for good</h3><p>Inside Desk has no paywall, no ads and no trackers. It is funded by readers who choose to support it: {e(B.BASE)}insidedesk/support.html. Imprint: {e(B.BASE)}insidedesk/imprint.html · Terms: {e(B.BASE)}insidedesk/legal.html · Privacy: {e(B.BASE)}privacy.html</p></section>''')
     o.append("</body></html>")
     return "".join(o)
-
-def viewer_block(page, iss, n):
-    """The printed edition page by page, left to right like a newspaper (screen only; hidden in print).
-    Wide screens: the cover alone, then spreads 2-3, 4-5 ... (even pages left, odd pages right). Phones: one page at a time.
-    Page images come from both PDFs (pages/pNN.jpg light, pNN-dark.jpg dark) and follow the reader's theme."""
-    R = lambda p: B.rel(page, p)
-    figs = "".join(f'<figure class="ev-pg" data-p="{i}"{"" if i == 1 else " hidden"}><img class="ev-l" src="{R(iss["cover_light"] if i == 1 else iss["dir"] + f"/pages/p{i:02d}.jpg")}" width="827" height="1169" loading="lazy" alt="Page {i} of the printed edition">'
-                   f'<img class="ev-d" src="{R(iss["dir"] + f"/pages/p{i:02d}-dark.jpg")}" width="827" height="1169" loading="lazy" alt="Page {i} of the printed edition"></figure>' for i in range(1, n + 1))
-    opts = "".join(f'<option value="{i}">Page {i}</option>' for i in range(1, n + 1))
-    js = ('(function(){var v=document.getElementById("paper");if(!v)return;var n=+v.getAttribute("data-n"),ps=v.querySelectorAll(".ev-pg"),at=v.querySelector(".ev-at"),go=v.querySelector(".ev-go"),S=[],i=0;'
-          'function wide(){return window.matchMedia&&matchMedia("(min-width: 900px)").matches}'
-          'function spreads(){var s=[],p;if(!wide()){for(p=1;p<=n;p++)s.push([p]);return s}s.push([1]);for(p=2;p<=n;p+=2)s.push(p+1<=n?[p,p+1]:[p]);return s}'
-          'function find(p){for(var k=0;k<S.length;k++)if(S[k].indexOf(p)>=0)return k;return 0}'
-          'function warm(k){if(k<0||k>=S.length)return;for(var j=0;j<S[k].length;j++){var im=ps[S[k][j]-1].querySelectorAll("img");for(var q=0;q<im.length;q++)im[q].loading="eager"}}'
-          'function show(k,keep){S=spreads();i=Math.max(0,Math.min(S.length-1,k));var on=S[i];for(var j=0;j<ps.length;j++){var x=on.indexOf(j+1);ps[j].hidden=x<0;ps[j].className="ev-pg"+(on.length==2?(x==0?" ev-v":" ev-r"):" ev-1")}'
-          'at.textContent=(on.length==2?"Pages "+on[0]+"-"+on[1]:"Page "+on[0])+" of "+n;go.value=on[0];warm(i+1);warm(i-1);if(!keep)try{history.replaceState(null,"","#p"+on[0])}catch(e){}}'
-          'function turn(d){show(i+d)}'
-          'v.querySelector(".ev-prev").onclick=function(){turn(-1)};v.querySelector(".ev-next").onclick=function(){turn(1)};go.onchange=function(){S=spreads();show(find(+go.value))};'
-          'v.querySelector(".ev-stage").addEventListener("click",function(ev){if(ev.target.closest("a"))return;var r=this.getBoundingClientRect();turn(ev.clientX<r.left+r.width/2?-1:1)});'
-          'document.addEventListener("keydown",function(ev){var t=ev.target.tagName;if(t==="INPUT"||t==="SELECT"||t==="TEXTAREA")return;if(ev.key==="ArrowLeft"){turn(-1)}else if(ev.key==="ArrowRight"){turn(1)}});'
-          'var x0=null,y0=0;v.addEventListener("touchstart",function(ev){x0=ev.touches[0].clientX;y0=ev.touches[0].clientY},{passive:true});'
-          'v.addEventListener("touchend",function(ev){if(x0===null)return;var dx=ev.changedTouches[0].clientX-x0,dy=ev.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))turn(dx<0?1:-1)},{passive:true});'
-          'var t0;window.addEventListener("resize",function(){clearTimeout(t0);t0=setTimeout(function(){var c=S[i]?S[i][0]:1;S=spreads();show(find(c),true)},120)});'
-          'var h=/^#p(\\d+)$/.exec(location.hash);S=spreads();show(h?find(+h[1]):0,true)})();')
-    return (f'<section class="ev" id="paper" data-n="{n}" aria-label="The printed edition, page by page"><div class="ev-bar">'
-            f'<button class="ev-prev" type="button" aria-label="Previous page">&#8249;</button><span class="ev-at" aria-live="polite">Page 1 of {n}</span>'
-            f'<select class="ev-go" aria-label="Go to page">{opts}</select><button class="ev-next" type="button" aria-label="Next page">&#8250;</button>'
-            f'<a class="ev-txt" href="#contents">Text edition</a></div><div class="ev-stage">{figs}</div>'
-            f'<p class="ev-hint">Turn the page with the arrows, the arrow keys or a swipe. Every piece follows below in full as the text edition.</p></section>'
-            f'<script>{js}' + '<' + '/script>')
-
-FIT_STEPS = (0.95, 1.0, 1.06, 1.12)    # leading factors tried per sheet: tighter first (saves a page), then feathered (fills a page)
-
-def _ink_gaps(pdf):
-    """Per page, the share (%) of the type block left empty at the bottom (no ink above the page background)."""
-    work = tempfile.mkdtemp(prefix="wkg-")
-    try:
-        subprocess.run(["pdftoppm", "-r", "20", "-gray", pdf, os.path.join(work, "g")], check=True)
-        out = []
-        for f in sorted(glob.glob(os.path.join(work, "g-*.pgm"))):
-            raw = open(f, "rb").read()
-            m = re.match(rb"P5\s+(\d+)\s+(\d+)\s+(\d+)\s", raw)
-            w, h = int(m.group(1)), int(m.group(2)); px = raw[m.end():]
-            bg = px[3 * w + w // 2]; top, bot = int(h * .06), int(h * .93); last = top
-            for y in range(bot, top, -1):
-                row = px[y * w + int(w * .06): y * w + int(w * .94)]
-                if any(abs(c - bg) > 20 for c in row): last = y; break
-            out.append(round(100 * (bot - last) / (bot - top)))
-        return out
-    finally:
-        shutil.rmtree(work, ignore_errors=True)
-
-def _sheet_order(iss):
-    lr = by_section(iss, "long-read"); oc = by_section(iss, "one-chart"); pv = by_section(iss, "podium-vs-print")
-    return (["contents"] + [a["slug"] for a in lr + oc + pv] + ["exchange"] + [a["slug"] for r in ROOM_ORDER for a in room_arts(iss, r)]
-            + ["scorecard", "footnote", "sequence", "close", "colo"])
-
-def _fit(iss, rendered, mag, pages):
-    """Vertical justification, the way a newspaper sets a page: where a page ends more than 12% empty because the next
-    headline (with the start of its story) did not fit, the sheet that ends on that page is set a little tighter (so the
-    next story moves up) or a little looser (so it fills its page). Every trial is printed and kept only if it closes the
-    gap without opening a new one or adding a page. Content is never cut or changed."""
-    work = tempfile.mkdtemp(prefix="wkf-"); tmp = os.path.join(work, "fit.pdf"); order = _sheet_order(iss)
-    def trial(f):
-        B.write(iss["mag"], mag_html(iss, rendered, pages, f)); _print_pdf(mag, tmp)
-        st, n = _find_pages(tmp, iss); st["contents"] = 2
-        return _ink_gaps(tmp), st, n
-    try:
-        fit = {}; gaps, st, n = trial(fit); tries = 1; done = set()
-        if gaps[n - 1] > 25:   # a mostly empty last page: try the whole issue a touch tighter, one page shorter
-            f = {k: FIT_STEPS[0] for k in order}; g2, s2, n2 = trial(f); tries += 1
-            if n2 < n: fit, gaps, st, n = f, g2, s2, n2
-        while tries < 16:
-            bad = [p for p in range(1, n - 1) if gaps[p] > 12 and p not in done]
-            if not bad: break
-            p = bad[0]; done.add(p)
-            cand = [k for k in order if (st.get(k) or 99) <= p + 1]
-            if not cand: continue
-            k = cand[-1]
-            opts = [{k: s} for s in FIT_STEPS if fit.get(k) != s] + [{c: v for c in cand[-m:]} for v in (FIT_STEPS[0], FIT_STEPS[2]) for m in (2, 3) if len(cand) >= m]
-            best = None
-            for o in opts:
-                f = dict(fit); f.update(o)
-                g2, s2, n2 = trial(f); s2["contents"] = 2; tries += 1
-                if os.environ.get("WK_FIT_DEBUG"): print("    fit try p.", p + 1, o, n2, g2)
-                if n2 <= n and g2[p] <= gaps[p] - 3 and all(g2[q] <= max(12, gaps[q]) for q in range(1, min(p, n2))) and (best is None or g2[p] < best[1][p]):
-                    best = (f, g2, s2, n2)
-                    if g2[p] <= 12: break
-            if best: fit, gaps, st, n = best
-        if gaps[n - 1] > 25:   # the last page: feather the back sections that share it
-            tail = [k for k in order if (st.get(k) or 0) == n] or order[-1:]
-            for step in FIT_STEPS[2:]:
-                f = dict(fit); f.update({k: step for k in tail})
-                g2, s2, n2 = trial(f); tries += 1
-                if n2 == n and g2[n - 1] < gaps[n - 1]: fit, gaps = f, g2
-        print("  weekly", iss["key"], f"fitted in {tries} prints:", fit or "no adjustments", "| empty bottoms %:", gaps)
-        return fit
-    finally:
-        shutil.rmtree(work, ignore_errors=True)
-
-class _Heads(html.parser.HTMLParser):
-    """Each headline group (.ahead / .shead) with its heading text and the first words that follow it."""
-    def __init__(self):
-        super().__init__(); self.stack = []; self.cur = None; self.out = []; self.want = None; self.inh = 0
-    def handle_starttag(self, tag, attrs):
-        c = dict(attrs).get("class") or ""
-        if tag in ("script", "style", "th"): self.stack.append((tag, "skip")); return
-        if self.cur is None and c.split()[:1] and c.split()[0] in ("ahead", "shead"):
-            self.cur = {"head": "", "band": "", "after": ""}; self.stack.append((tag, "group")); return
-        self.stack.append((tag, "h" if self.cur is not None and tag in ("h1", "h2") else "b" if self.cur is not None and tag == "b" else ""))
-    def handle_endtag(self, tag):
-        while self.stack:
-            t, k = self.stack.pop()
-            if k == "group":
-                if not self.cur["head"].strip(): self.cur["head"] = self.cur["band"]
-                self.want = self.cur; self.out.append(self.cur); self.cur = None
-            if t == tag: break
-    def handle_data(self, d):
-        if any(k == "skip" for _, k in self.stack): return
-        if self.cur is not None and any(k == "h" for _, k in self.stack): self.cur["head"] += d
-        elif self.cur is not None and any(k == "b" for _, k in self.stack): self.cur["band"] += d
-        elif self.cur is None and self.want is not None and d.strip():
-            self.want["after"] += d
-            if len(re.sub(r"[\W_]+", "", self.want["after"])) > 40: self.want = None
-
-def _stranded(pdf, mag):
-    """Headlines never stranded: each heading must sit on the same page as the first words of what follows it."""
-    p = _Heads(); p.feed(open(mag, encoding="utf-8").read())
-    n = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout).group(1))
-    pg = [re.sub(r"[\W_]+", "", subprocess.run(["pdftotext", "-f", str(i), "-l", str(i), pdf, "-"], capture_output=True, text=True).stdout).lower() for i in range(1, n + 1)]
-    bad = []
-    for g in p.out:
-        h = re.sub(r"[\W_]+", "", html.unescape(g["head"])).lower()[:36]; a = re.sub(r"[\W_]+", "", html.unescape(g["after"])).lower()[2:24]
-        if not h or not a: continue
-        a2 = re.sub(r"[\W_]+", "", html.unescape(g["after"])).lower()[:12]
-        hp = [i for i in range(2, n) if h in pg[i]]
-        if not hp or not (a in pg[hp[0]] or a2 in pg[hp[0]]):
-            ap = [i + 1 for i in range(2, n) if a in pg[i] or a2 in pg[i]]
-            bad.append(f'{g["head"].strip()[:50]} (head p.{hp[0] + 1 if hp else "?"}, text p.{ap[:3] or "?"})')
-    return bad, len(p.out)
-
-def _page_images(pdf, d, suffix):
-    pgd = os.path.join(d, "pages"); os.makedirs(pgd, exist_ok=True)
-    for f in glob.glob(os.path.join(pgd, f"p[0-9][0-9]{suffix}.jpg")): os.unlink(f)
-    work = tempfile.mkdtemp(prefix="wki-")
-    try:
-        subprocess.run(["pdftoppm", "-r", "100", "-jpeg", "-jpegopt", "quality=74,progressive=y", pdf, os.path.join(work, "p")], check=True)
-        for f in glob.glob(os.path.join(work, "p-*.jpg")):
-            shutil.move(f, os.path.join(pgd, f"p{int(re.search(r'-(\d+)[.]jpg$', f).group(1)):02d}{suffix}.jpg"))
-    finally:
-        shutil.rmtree(work, ignore_errors=True)
 
 def _chrome():
     return shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
@@ -770,7 +615,7 @@ def _find_pages(pdf, iss):
         t = subprocess.run(["pdftotext", "-f", str(p), "-l", str(p), pdf, "-"], capture_output=True, text=True).stdout
         txt.append(re.sub(r"[\W_]+", "", t).lower())
     keys = {a["slug"]: a["title"] for a in iss["arts"]}
-    keys.update({"exchange": "Official phrases, at today", "scorecard": "What we said, what happened", "footnote": "One clause, a whole trend", "sequence": "Next week in dates", "close": "The weekly close", "colo": "Method, licences and the small print"})
+    keys.update({"exchange": "Official phrases, at today", "scorecard": "What we said, what happened", "footnote": "One clause, a whole trend", "sequence": "Next week in dates", "close": "The weekly close"})
     out = {}
     for k, t in keys.items():
         needle = re.sub(r"[\W_]+", "", t).lower()[:24]
@@ -784,11 +629,11 @@ def render_magazine(iss, rendered, no_png=False):
     mag = os.path.join(B.ROOT, iss["mag"]); pdf = os.path.join(d, iss["pdf"]); lock = os.path.join(d, "render.sha256"); cover = os.path.join(B.ROOT, iss["cover"])
     first = mag_html(iss, rendered)
     css = open(os.path.join(B.DESK, "assets", "weekly-mag.css"), encoding="utf-8").read()
-    css = re.sub(r"\n*/[*] screen-(?:cover|only):start.*?screen-(?:cover|only):end [*]/", "", css, flags=re.S)   # screen-only rules never invalidate a published render
+    css = re.sub(r"\n*/[*] screen-cover:start.*?screen-cover:end [*]/", "", css, flags=re.S)   # screen-only rules never invalidate a published render
     dcss = open(os.path.join(B.DESK, "tools", "weekly-pdf-dark.css"), encoding="utf-8").read()
     pdf_dark = os.path.join(d, iss["pdf_dark"])
     key = hashlib.sha256((first + css + dcss).encode()).hexdigest()
-    if os.path.exists(lock) and open(lock).read().strip() == key and all(os.path.exists(x) for x in (mag, pdf, pdf_dark, cover, os.path.join(d, "pages", "p01.jpg"), os.path.join(d, "pages", "p01-dark.jpg"))):
+    if os.path.exists(lock) and open(lock).read().strip() == key and all(os.path.exists(x) for x in (mag, pdf, pdf_dark, cover)):
         print("  weekly", iss["key"], "magazine + PDF locked (unchanged)")
         if not os.path.exists(os.path.join(B.ROOT, iss["cover_light"])) and not no_png:
             _light_cover(iss, mag); print("  weekly", iss["key"], "light cover rendered")
@@ -802,25 +647,13 @@ def render_magazine(iss, rendered, no_png=False):
     pages, n1 = _find_pages(tmp, iss)
     missing = [k for k, v in pages.items() if not v]
     if missing: print("  ! weekly: no page found for", missing)
-    fit = _fit(iss, rendered, mag, pages)
-    B.write(iss["mag"], mag_html(iss, rendered, pages, fit)); _print_pdf(mag, tmp)
-    pages, n1 = _find_pages(tmp, iss)                      # page numbers after fitting
-    B.write(iss["mag"], mag_html(iss, rendered, pages, fit))
+    B.write(iss["mag"], mag_html(iss, rendered, pages))
     _print_pdf(mag, pdf)
     pages2, n2 = _find_pages(pdf, iss)
     if pages2 != pages: print("  ! weekly: page numbers shifted in pass 2:", {k: (pages.get(k), v) for k, v in pages2.items() if pages.get(k) != v})
-    B.write(iss["mag"], mag_html(iss, rendered, pages, fit, viewer=n2))   # the page viewer is screen-only: print output is unchanged
     _dark_pdf(mag, pdf_dark, dcss)
     n3 = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf_dark], capture_output=True, text=True).stdout).group(1))
     if n3 != n2: raise SystemExit(f"  ! weekly: dark PDF has {n3} pages, light PDF {n2}")
-    for f, lab in ((pdf, "light"), (pdf_dark, "dark")):
-        bad, ng = _stranded(f, mag)
-        if bad: raise SystemExit(f"  ! weekly: {lab} PDF strands a headline away from its story: " + "; ".join(bad))
-    print("  weekly", iss["key"], f"headline check: {ng} heads, none stranded (light + dark)")
-    gaps = _ink_gaps(pdf)
-    loose = [i + 1 for i, g in enumerate(gaps[1:-1], 1) if g > 15]
-    if loose: print("  ! weekly: pages ending more than 15% empty:", {p: gaps[p - 1] for p in loose})
-    _page_images(pdf, d, ""); _page_images(pdf_dark, d, "-dark")
     subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-png", "-singlefile", "-scale-to", "1188", pdf, cover[:-4]], check=True)
     _light_cover(iss, mag)
     open(lock, "w").write(key + "\n")
