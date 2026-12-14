@@ -1,9 +1,9 @@
 {
   "_readme": "WMT landing content. Edit weekly. Briefs marked status:'sample' render with a SAMPLE tag until replaced with real editorial. thisWeek: real scheduled events only, each with date (YYYY-MM-DD), region, related WMT models and a source URL; items render on the matching date of the current week. Elections: verify each date against the official source before publishing.",
   "edition": {
-    "week": "2026-W50",
-    "label": "Week 50 · 7–13 Dec 2026",
-    "updated": "2026-12-07",
+    "week": "2026-W51",
+    "label": "Week 51 · 14–20 Dec 2026",
+    "updated": "2026-12-14",
     "status": "sample"
   },
   "briefs": [
@@ -129,6 +129,17 @@
       "source": "worldelect.online"
     },
     {
+      "date": "2027-02-07",
+      "country": "Cameroon",
+      "iso": "CMR",
+      "type": "Parliamentary + municipal",
+      "lat": 3.87,
+      "lon": 11.52,
+      "watch": "After two years of postponements",
+      "source": "Presidential decree via RFI",
+      "url": "https://www.rfi.fr/fr/afrique/20261109-cameroun-paul-biya-fixe-les-l%C3%A9gislatives-et-municipales-au-7-f%C3%A9vrier-2027-apr%C3%A8s-plus-de-deux-ans-de-report"
+    },
+    {
       "date": "2027-02-11",
       "country": "South Sudan",
       "iso": "SSD",
@@ -138,6 +149,17 @@
       "watch": "Postponed from 22 Dec 2026",
       "source": "National Elections Commission via QNA / Gulf Times",
       "url": "https://www.gulf-times.com/article/738173/international/africa/south-sudan-postpones-general-election-to-february-2027"
+    },
+    {
+      "date": "2027-02-25",
+      "country": "Mongolia",
+      "iso": "MNG",
+      "type": "Extraordinary presidential",
+      "lat": 47.92,
+      "lon": 106.92,
+      "watch": "Overseas voting 13–14 Feb",
+      "source": "MONTSAME",
+      "url": "https://montsame.mn/en/article/A_w-LQrcSjiZFsq_nglRz"
     },
     {
       "date": "2027-02-28",
@@ -170,6 +192,17 @@
       "source": "StanfordVotes (to confirm)"
     },
     {
+      "date": "2027-04-18",
+      "country": "Finland",
+      "iso": "FIN",
+      "type": "Parliamentary",
+      "lat": 60.17,
+      "lon": 24.94,
+      "watch": "NATO frontline state",
+      "source": "Finnish Ministry of Justice (vaalit.fi)",
+      "url": "https://vaalit.fi/en/schedule-in-the-parliamentary-elections"
+    },
+    {
       "date": "2027-07-18",
       "country": "Haiti",
       "iso": "HTI",
@@ -183,153 +216,212 @@
   ],
   "thisWeek": [
     {
-      "date": "2026-12-08",
-      "day": "Tue",
-      "tag": "RATES",
-      "region": "APAC · Australia",
+      "date": "2026-12-14",
+      "day": "Mon",
+      "tag": "POLICY",
+      "region": "Americas · United States",
       "models": [
-        "ROR",
-        "KMRI"
-      ],
-      "text": "RBA decision, 14:30 AEDT (04:30 Berlin). Cash rate at 4.85% after five hikes this year; ASX pricing puts a hold at 97%.",
-      "source": {
-        "name": "Mortgage Professional Australia",
-        "url": "https://www.mpamag.com/au/news/general/rbas-final-call-of-2026-what-to-expect/600033"
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "day": "Tue",
-      "tag": "TRADE",
-      "region": "APAC · China",
-      "models": [
-        "CPR",
+        "GSI",
         "TRI"
       ],
-      "text": "China's November trade balance and import/export growth: the first hard read on external demand into year-end.",
+      "text": "President Trump hosts the G20 Leaders' Summit in Miami, 14–15 Dec, pitched as a return to growth and economic security.",
       "source": {
-        "name": "Lundgreen's Investor Insights",
-        "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/"
+        "name": "U.S. Department of State",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/media-logistics-for-the-g20-leaders-summit-in-miami-florida"
       }
     },
     {
-      "date": "2026-12-09",
-      "day": "Wed",
-      "tag": "INFLATION",
-      "region": "APAC · China",
+      "date": "2026-12-14",
+      "day": "Mon",
+      "tag": "MACRO",
+      "region": "APAC · Japan",
       "models": [
-        "CPR",
-        "ERI"
+        "KMRI",
+        "ROR"
       ],
-      "text": "China November CPI and PPI, 09:30 Beijing (02:30 Berlin). October CPI ran at 0.7% and PPI at a year-high 5.7% on oil and coal.",
+      "text": "BoJ Tankan for Q4: Japanese business sentiment at its highest since 1991, four days before the BoJ decides.",
       "source": {
-        "name": "Lundgreen's Investor Insights",
-        "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/"
+        "name": "Reuters via Euronext",
+        "url": "https://live.euronext.com/en/financial-news/dollar-firms-traders-await-slew-key-central-bank-decisions"
       }
     },
     {
-      "date": "2026-12-09",
-      "day": "Wed",
-      "tag": "RATES",
+      "date": "2026-12-14",
+      "day": "Mon",
+      "tag": "INFLATION",
       "region": "Americas · Canada",
       "models": [
         "ROR",
         "KMRI"
       ],
-      "text": "Bank of Canada decision, 09:45 ET (15:45 Berlin). A Reuters poll sees a second straight 25 bp hike to 2.75%.",
+      "text": "Canada November CPI. Headline held at 3.1% in October, above the 2% target; the BoC hiked to 2.75% last week.",
       "source": {
-        "name": "Bank of Canada",
-        "url": "https://www.bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/"
+        "name": "Dow Jones via Morningstar",
+        "url": "https://www.morningstar.com/news/dow-jones/20261213764/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus"
       }
     },
     {
-      "date": "2026-12-09",
-      "day": "Wed",
-      "tag": "RATES",
-      "region": "Americas · United States",
+      "date": "2026-12-15",
+      "day": "Tue",
+      "tag": "MACRO",
+      "region": "APAC · China",
       "models": [
-        "KMRI",
-        "ROR"
-      ],
-      "text": "FOMC decision, 14:00 ET (20:00 Berlin), press conference 14:30 ET. Markets price a 25 bp hike to 4.00–4.25% despite November's −6,000 payrolls.",
-      "source": {
-        "name": "Federal Reserve",
-        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "day": "Wed",
-      "tag": "RATES",
-      "region": "Americas · Brazil",
-      "models": [
-        "ROR",
-        "SPI"
-      ],
-      "text": "Copom decision after the close (22:30 Berlin). Selic at 13.75%; the Focus median expects a second straight hold with IPCA at 4.63%, above the 4.5% ceiling.",
-      "source": {
-        "name": "Rankia Brasil",
-        "url": "https://rankia.com.br/copom-9-dezembro-2026-selic-13-75-cenarios-renda-fixa/"
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "day": "Thu",
-      "tag": "RATES",
-      "region": "Europe · Switzerland",
-      "models": [
-        "ROR",
+        "CPR",
         "KMRI"
       ],
-      "text": "SNB monetary policy assessment, 09:30 Berlin, news conference 10:00. Policy rate at 0%; ING expects no change.",
+      "text": "China November industrial output, retail sales and fixed-asset investment, plus an NBS briefing. Retail sales seen picking up to 1% y/y from 0.4%.",
       "source": {
-        "name": "SNB",
-        "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule"
+        "name": "Lundgreen's Investor Insights",
+        "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-14-18-december-2026/"
       }
     },
     {
-      "date": "2026-12-10",
-      "day": "Thu",
+      "date": "2026-12-15",
+      "day": "Tue",
       "tag": "INFLATION",
       "region": "Americas · United States",
       "models": [
         "KMRI",
         "CPR"
       ],
-      "text": "US CPI for November, 08:30 ET (14:30 Berlin), the day after the Fed. October rose 0.4% m/m, core 0.3%, both above forecast.",
+      "text": "US PPI for November, 08:30 ET (14:30 Berlin), the first pipeline-price read since the Fed hiked to 4.00–4.25%.",
       "source": {
         "name": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
       }
     },
     {
-      "date": "2026-12-10",
-      "day": "Thu",
-      "tag": "POLICY",
-      "region": "Europe · Oslo",
+      "date": "2026-12-16",
+      "day": "Wed",
+      "tag": "INFLATION",
+      "region": "Europe · United Kingdom",
       "models": [
-        "GSI",
-        "SPI"
+        "ROR",
+        "KMRI"
       ],
-      "text": "Nobel Peace Prize ceremony at Oslo City Hall, 13:00 Berlin: Navi Pillay honoured for her work for peace and international law.",
+      "text": "UK CPI for November, 07:00 London (08:00 Berlin), the day before the BoE; October GDP was flat.",
       "source": {
-        "name": "NobelPrize.org",
-        "url": "https://www.nobelprize.org/ceremonies/nobel-peace-prize-award-ceremony-2026/"
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026timeseries"
       }
     },
     {
-      "date": "2026-12-11",
-      "day": "Fri",
+      "date": "2026-12-16",
+      "day": "Wed",
+      "tag": "RATES",
+      "region": "Europe · Sweden",
+      "models": [
+        "ROR"
+      ],
+      "text": "Riksbank decision, 09:30 Berlin. Expected to hold at 2% after November's hike, with another increase priced by March.",
+      "source": {
+        "name": "Dow Jones via Morningstar",
+        "url": "https://www.morningstar.com/news/dow-jones/20261213764/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Wed",
       "tag": "MACRO",
-      "region": "APAC · China",
+      "region": "Global",
       "models": [
         "KMRI",
-        "CPR"
+        "ROR"
       ],
-      "text": "China November credit data: M2, total social financing and new yuan loans; government bonds keep carrying aggregate financing.",
+      "text": "Flash December PMIs for the eurozone, UK and US. US consensus: services 54.5, manufacturing 54.0.",
       "source": {
-        "name": "Lundgreen's Investor Insights",
-        "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/"
+        "name": "Econoday",
+        "url": "https://us.econoday.com/byevent?fid=715596&cust=us&wiconly=1&lid=0&year=2026"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Wed",
+      "tag": "MACRO",
+      "region": "Americas · United States",
+      "models": [
+        "KMRI",
+        "ROR"
+      ],
+      "text": "US November retail sales, 08:30 ET (14:30 Berlin), with Fed industrial production the same day.",
+      "source": {
+        "name": "U.S. Census Bureau",
+        "url": "https://www.census.gov/retail/release_schedule.html"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "tag": "RATES",
+      "region": "Europe · Norway",
+      "models": [
+        "ROR",
+        "ERI"
+      ],
+      "text": "Norges Bank decision and Monetary Policy Report, 10:00 Berlin. Policy rate at 4.50%; seen on hold.",
+      "source": {
+        "name": "Norges Bank",
+        "url": "https://www.norges-bank.no/en/news-events/calendar/policy-rate-decisions/26-12-17/"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "tag": "RATES",
+      "region": "Europe · United Kingdom",
+      "models": [
+        "ROR",
+        "KMRI"
+      ],
+      "text": "BoE decision and minutes, 12:00 London (13:00 Berlin). Markets price a 75% chance of a hike from 4.00% to 4.25% despite flat October GDP.",
+      "source": {
+        "name": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "tag": "RATES",
+      "region": "Europe · Euro area",
+      "models": [
+        "KMRI",
+        "ROR"
+      ],
+      "text": "ECB decision, 14:15 Berlin, press conference after. Deposit rate at 2.5%; a 25 bp hike to 2.75% is nearly fully priced at Lagarde's penultimate meeting.",
+      "source": {
+        "name": "ECB",
+        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "tag": "RATES",
+      "region": "Americas · Mexico",
+      "models": [
+        "ROR",
+        "SPI"
+      ],
+      "text": "Banxico decision. Rate at 6.25% after November's split cut, flagged as one-off; Capital Economics sees a hold through 2028.",
+      "source": {
+        "name": "Dow Jones via Morningstar",
+        "url": "https://www.morningstar.com/news/dow-jones/20261213764/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Fri",
+      "tag": "RATES",
+      "region": "APAC · Japan",
+      "models": [
+        "ROR",
+        "KMRI"
+      ],
+      "text": "BoJ decision closes the 17–18 Dec meeting. A hike is expected, with the yen at 161 per dollar, deep in intervention-watch territory.",
+      "source": {
+        "name": "Reuters via Euronext",
+        "url": "https://live.euronext.com/en/financial-news/dollar-firms-traders-await-slew-key-central-bank-decisions"
       }
     }
   ],
